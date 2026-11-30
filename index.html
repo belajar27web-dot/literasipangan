@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Literasi Pangan — Membaca Piring, Memahami Sawah, Menertawakan Ironi Pangan</title>
+  <title>Teripang (Literasi Pangan) — Dari Pangan, Lahir Kesadaran</title>
 
-  <!-- Google Fonts: Newsreader & Fraunces untuk judul editorial, Plus Jakarta Sans untuk antarmuka & bacaan -->
+  <!-- Google Fonts: Poppins & Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap"
     rel="stylesheet"
   />
 
@@ -20,20 +20,22 @@
       theme: {
         extend: {
           colors: {
-            paper: '#FAF8F5',
-            paperAlt: '#F2EFE9',
-            ink: '#1C1B18',
-            muted: '#5C584F',
-            line: '#E3DDD2',
-            brick: '#B92B27',
-            brickDark: '#96201D',
-            mustard: '#D49A2A',
-            forest: '#234E3D'
+            resistance: '#0F2C59',
+            resistanceDark: '#091B38',
+            resistanceSoft: '#EEF3FA',
+            paper: '#FFFFFF',
+            paperAlt: '#F4F6F9',
+            ink: '#0F172A',
+            muted: '#475569',
+            line: '#CBD5E1',
+            alertRed: '#D91E2A',
+            alertRedDark: '#A8121C',
+            accentYellow: '#FACC15',
+            accentYellowDark: '#EAB308'
           },
           fontFamily: {
-            display: ['Fraunces', 'Georgia', 'serif'],
-            serifBody: ['Newsreader', 'Georgia', 'serif'],
-            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif']
+            display: ['Montserrat', 'Poppins', 'system-ui', 'sans-serif'],
+            sans: ['Poppins', 'Montserrat', 'system-ui', 'sans-serif']
           }
         }
       }
@@ -41,83 +43,66 @@
   </script>
 
   <style>
-    /* Pengaturan dasar nuansa kertas koran modern & tipografi nyaman */
     html {
       scroll-behavior: smooth;
-      background-color: #FAF8F5;
-      color: #1C1B18;
+      background-color: #FFFFFF;
+      color: #0F172A;
     }
 
     body {
-      background-color: #FAF8F5;
-      color: #1C1B18;
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-family: 'Poppins', system-ui, sans-serif;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
+      background-image: radial-gradient(rgba(15, 44, 89, 0.08) 1px, transparent 1px);
+      background-size: 20px 20px;
     }
 
-    /* Lebar kolom baca artikel ideal (~65-70 karakter) */
     .reader-measure {
-      max-width: 68ch;
+      max-width: 72ch;
     }
 
-    /* Gaya isi esai bernuansa majalah/esai panjang */
     .essay-prose p {
-      font-family: 'Newsreader', Georgia, serif;
-      font-size: 1.1875rem;
-      line-height: 1.82;
-      color: #1C1B18;
-      margin-bottom: 1.45rem;
+      font-size: 1.0625rem;
+      line-height: 1.85;
+      color: #0F172A;
+      margin-bottom: 1.35rem;
     }
 
     @media (min-width: 768px) {
       .essay-prose p {
-        font-size: 1.25rem;
-        line-height: 1.86;
+        font-size: 1.125rem;
+        line-height: 1.9;
       }
     }
 
-    /* Drop cap elegan pada paragraf pertama artikel */
     .essay-prose p.lead-dropcap::first-letter {
-      font-family: 'Fraunces', Georgia, serif;
+      font-family: 'Montserrat', sans-serif;
       float: left;
-      font-size: 3.65rem;
-      line-height: 0.85;
-      padding-top: 0.25rem;
-      padding-right: 0.65rem;
-      padding-bottom: 0.1rem;
-      font-weight: 800;
-      color: #B92B27;
+      font-size: 3.4rem;
+      line-height: 0.9;
+      padding-top: 0.2rem;
+      padding-right: 0.6rem;
+      font-weight: 900;
+      color: #D91E2A;
     }
 
     .essay-prose blockquote {
-      border-left: 3px solid #B92B27;
-      background-color: #F2EFE9;
+      border-left: 4px solid #D91E2A;
+      background-color: #FACC15;
       padding: 1rem 1.25rem;
       margin: 1.75rem 0;
-      border-radius: 0 0.5rem 0.5rem 0;
-      font-family: 'Fraunces', Georgia, serif;
-      font-style: italic;
-      font-size: 1.15rem;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
       line-height: 1.65;
-      color: #1C1B18;
+      color: #0F2C59;
     }
 
-    /* Efek garis bawah satir/editorial */
-    .editorial-link {
-      background-image: linear-gradient(to right, #B92B27, #B92B27);
-      background-position: 0 100%;
-      background-repeat: no-repeat;
-      background-size: 0% 2px;
-      transition: background-size 0.25s ease, color 0.2s ease;
+    .sharp-badge {
+      clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
     }
 
-    .editorial-link:hover {
-      background-size: 100% 2px;
-      color: #B92B27;
-    }
-
-    /* Sembunyikan scrollbar horizontal pada navigasi kanal mobile */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -127,51 +112,75 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col selection:bg-brick selection:text-white">
+<body class="min-h-screen flex flex-col selection:bg-accentYellow selection:text-resistance">
 
-  <!-- Toast / Notifikasi Melayang (pengganti alert) -->
+  <!-- Toast / Notifikasi -->
   <div
     id="toast-container"
     class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm w-full px-4 sm:px-0"
     aria-live="polite"
   ></div>
 
-  <!-- HEADER & NAVIGASI KANAL -->
-  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-sm border-b border-line">
+  <!-- HEADER & NAVIGASI -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b-2 border-resistance">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Baris Atas: Brand + Tagline + Pencarian Cepat -->
-      <div class="py-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3 border-b border-line/70">
-        <div class="flex flex-col">
-          <button
-            id="brand-home-btn"
-            type="button"
-            class="text-left group focus:outline-none inline-flex items-baseline gap-2.5 w-fit"
-            title="Kembali ke Beranda Literasi Pangan"
+      <!-- Baris Atas: Logo Tajam (Buku, Daun, L & P) + Brand + Pencarian -->
+      <div class="py-3.5 flex flex-col md:flex-row md:items-center md:justify-between gap-3 border-b border-line">
+        <button
+          id="brand-home-btn"
+          type="button"
+          class="text-left group focus:outline-none inline-flex items-center gap-3 w-fit"
+          title="Beranda Teripang (Literasi Pangan)"
+        >
+          <!-- Logo SVG: Buku, Daun, L & P tajam ke atas dan ke bawah -->
+          <svg
+            class="w-11 h-11 shrink-0 transition-transform duration-200 group-hover:scale-105"
+            viewBox="0 0 64 64"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
           >
-            <span class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-ink group-hover:text-brick transition-colors">
-              Literasi Pangan
-            </span>
-            <span class="inline-block w-2.5 h-2.5 rounded-full bg-brick translate-y-[-2px]" aria-hidden="true"></span>
-          </button>
-          <p class="text-xs sm:text-sm text-muted font-medium mt-0.5">
-            Membaca Piring, Memahami Sawah, Menertawakan Ironi Pangan
-          </p>
-        </div>
+            <!-- Siluet tajam atas & bawah (diamond/spiked frame) -->
+            <polygon points="32,2 56,20 48,32 56,44 32,62 8,44 16,32 8,20" fill="#0F2C59" />
+            <!-- Buku terbuka bagian bawah -->
+            <path d="M18 39L32 34L46 39V47L32 42L18 47V39Z" fill="#FFFFFF" />
+            <!-- Daun kritis aksen kuning & merah -->
+            <path d="M32 10C41 15 44 23 32 32C20 23 23 15 32 10Z" fill="#FACC15" />
+            <path d="M32 13V32" stroke="#D91E2A" stroke-width="2" stroke-linecap="round" />
+            <!-- Huruf L & P tajam -->
+            <path d="M21 21V31H28" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="square" />
+            <path d="M37 31V21H43C45.2 21 46.5 22.3 46.5 24.2C46.5 26.1 45.2 27.4 43 27.4H37" stroke="#D91E2A" stroke-width="2.6" stroke-linecap="square" />
+          </svg>
 
-        <!-- Kotak Pencarian Topik / Judul -->
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-black text-xl sm:text-2xl tracking-tight text-resistance uppercase">
+                Teripang
+              </span>
+              <span class="sharp-badge bg-alertRed text-white font-display font-extrabold text-[11px] px-2.5 py-0.5 uppercase tracking-wider">
+                Literasi Pangan
+              </span>
+            </div>
+            <p class="text-[11px] sm:text-xs font-semibold text-muted mt-0.5">
+              Dari Pangan, Lahir Kesadaran &bull; Kenyang Ide, Sehat Pikiran
+            </p>
+          </div>
+        </button>
+
+        <!-- Pencarian Cepat -->
         <div class="relative w-full md:w-72 lg:w-80">
-          <label for="search-input" class="sr-only">Cari esai atau topik pangan</label>
+          <label for="search-input" class="sr-only">Cari topik sawit, padi, geopolitik, kebijakan</label>
           <input
             id="search-input"
             type="search"
-            placeholder="Cari cabai, beras, petani, label..."
-            class="w-full rounded-lg bg-paperAlt border border-line pl-9 pr-8 py-2 text-sm text-ink placeholder:text-muted/80 focus:outline-none focus:border-brick focus:bg-white transition-colors"
+            placeholder="Cari sawit, padi, jagung, geopolitik, PSN..."
+            class="w-full rounded-lg bg-paperAlt border-2 border-line pl-9 pr-8 py-2 text-xs sm:text-sm text-ink placeholder:text-muted/80 focus:outline-none focus:border-resistance focus:bg-white transition-colors"
           />
           <svg
-            class="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
+            class="w-4 h-4 text-resistance absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
             fill="none"
             stroke="currentColor"
-            stroke-width="2"
+            stroke-width="2.2"
             viewBox="0 0 24 24"
             aria-hidden="true"
           >
@@ -182,577 +191,652 @@
             id="clear-search-btn"
             type="button"
             title="Bersihkan pencarian"
-            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-muted hover:text-brick p-1 rounded"
+            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-muted hover:text-alertRed font-bold px-1"
           >
             &times;
           </button>
         </div>
       </div>
 
-      <!-- Baris Bawah: Navigasi Kanal -->
-      <nav aria-label="Kanal Editorial" class="flex items-center justify-between gap-2 py-2.5 overflow-x-auto no-scrollbar">
-        <div id="channel-nav" class="flex items-center gap-1 sm:gap-2 shrink-0">
-          <!-- Tombol kanal dirender oleh JS -->
+      <!-- Baris Bawah: Navigasi Utama & Sub-Kanal Opini -->
+      <nav aria-label="Navigasi Utama Teripang" class="flex items-center justify-between gap-2 py-2.5 overflow-x-auto no-scrollbar">
+        <div id="main-nav" class="flex items-center gap-1.5 shrink-0">
+          <!-- Dirender oleh JS -->
         </div>
 
         <button
-          id="about-nav-btn"
+          id="cta-kirim-btn"
           type="button"
-          class="shrink-0 text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full border border-line text-ink hover:border-brick hover:text-brick transition-colors"
+          class="shrink-0 text-xs font-display font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-lg bg-accentYellow text-resistance border border-resistance hover:bg-alertRed hover:text-white hover:border-alertRed transition-colors"
         >
-          Tentang Kami
+          Kirim Opini &amp; Kolaborasi
         </button>
       </nav>
     </div>
   </header>
 
-  <!-- KONTEN UTAMA DINAMIS -->
+  <!-- KONTEN UTAMA -->
   <main id="app-root" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-    <!-- Tampilan Beranda / Daftar Artikel -->
+    <!-- TAMPILAN BERANDA / KANAL -->
     <div id="home-view">
-      <!-- Bagian Utama (Hero / Highlight) -->
-      <section id="hero-section" aria-label="Artikel Pilihan Utama" class="mb-10 sm:mb-12">
-        <!-- Dirender melalui JavaScript -->
-      </section>
+      <!-- Hero Section Provokatif -->
+      <section id="hero-section" aria-label="Sorotan Utama Teripang" class="mb-10"></section>
 
-      <!-- Indikator Filter Aktif / Pencarian (muncul saat difilter atau mencari) -->
-      <div id="active-filter-bar" class="hidden mb-6 p-3.5 rounded-xl bg-paperAlt border border-line flex flex-wrap items-center justify-between gap-3">
-        <div id="filter-summary-text" class="text-sm text-ink"></div>
+      <!-- Sub-filter Kanal Opini (muncul saat di kanal Opini atau Semua) -->
+      <div id="subchannel-bar" class="mb-6 flex flex-wrap items-center justify-between gap-3 bg-paperAlt border border-line rounded-xl p-3">
+        <div class="flex items-center gap-1.5 flex-wrap" id="opini-subfilters">
+          <!-- Dirender oleh JS -->
+        </div>
         <button
           id="reset-filters-btn"
           type="button"
-          class="text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg bg-ink text-white hover:bg-brick transition-colors"
+          class="hidden text-xs font-display font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg bg-resistance text-white hover:bg-alertRed transition-colors"
         >
           Reset Filter
         </button>
       </div>
 
-      <!-- Grid Utama: Feed Artikel (kiri/utama) + Sidebar Terpopuler & Kutipan Pilihan (kanan) -->
+      <!-- Grid Utama: Feed Konten + Sidebar -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
-        <!-- Feed Artikel Terbaru -->
-        <section aria-label="Daftar Esai dan Tulisan" class="lg:col-span-8">
-          <div class="flex items-baseline justify-between border-b-2 border-ink pb-2.5 mb-6">
-            <h2 id="feed-heading" class="font-display text-xl sm:text-2xl font-bold text-ink">
-              Tulisan Terbaru
+        <!-- Feed Utama -->
+        <section aria-label="Daftar Konten Teripang" class="lg:col-span-8">
+          <div class="flex items-baseline justify-between border-b-2 border-resistance pb-2.5 mb-6">
+            <h2 id="feed-heading" class="font-display text-xl sm:text-2xl font-extrabold text-resistance uppercase tracking-tight">
+              Wacana Terkini
             </h2>
-            <span id="feed-count" class="text-xs font-semibold text-muted uppercase tracking-wider"></span>
+            <span id="feed-count" class="text-xs font-bold text-alertRed uppercase tracking-wider"></span>
           </div>
 
-          <div id="article-list" class="divide-y divide-line">
-            <!-- Daftar artikel dirender oleh JS -->
+          <div id="content-feed" class="space-y-6">
+            <!-- Dirender oleh JS -->
           </div>
 
-          <!-- Pesan bila hasil pencarian/filter kosong -->
-          <div id="empty-state" class="hidden text-center py-14 px-6 rounded-2xl bg-paperAlt border border-line my-6">
-            <p class="font-display text-xl font-bold text-ink mb-2">
-              Dapurnya lagi kosong buat kata kunci itu.
+          <!-- Empty State -->
+          <div id="empty-state" class="hidden text-center py-14 px-6 rounded-2xl bg-paperAlt border-2 border-dashed border-resistance/40 my-6">
+            <p class="font-display text-xl font-extrabold text-resistance mb-2">
+              Belum ada wacana untuk kata kunci tersebut.
             </p>
             <p class="text-sm text-muted max-w-md mx-auto mb-5">
-              Coba cari kata lain seperti <em>cabai</em>, <em>beras</em>, <em>petani</em>, atau kembali ke semua kanal agar piring bacaanmu penuh lagi.
+              Coba cari topik seperti <em>sawit</em>, <em>padi</em>, <em>geopolitik</em>, <em>PSN</em>, atau kembali ke semua kanal.
             </p>
             <button
               id="empty-reset-btn"
               type="button"
-              class="px-4 py-2 rounded-lg bg-brick text-white text-sm font-semibold hover:bg-brickDark transition-colors"
+              class="px-4 py-2 rounded-lg bg-alertRed text-white text-sm font-bold hover:bg-alertRedDark transition-colors"
             >
-              Tampilkan Semua Tulisan
+              Tampilkan Semua Konten
             </button>
           </div>
         </section>
 
-        <!-- Sidebar Pendukung -->
+        <!-- Sidebar -->
         <aside aria-label="Kolom Pendukung" class="lg:col-span-4 space-y-8 lg:sticky lg:top-28">
-          <!-- Kotak Terpopuler -->
-          <div class="rounded-2xl bg-paperAlt border border-line p-5 sm:p-6">
-            <div class="flex items-center justify-between border-b border-line pb-3 mb-4">
-              <h2 class="font-display text-lg font-bold text-ink flex items-center gap-2">
-                <span class="w-2 h-5 bg-brick rounded-sm inline-block" aria-hidden="true"></span>
-                Terpopuler
+          <!-- Fokus Isu Strategis -->
+          <div class="rounded-2xl bg-resistance text-white p-6 border-2 border-resistance shadow-sm">
+            <div class="flex items-center justify-between border-b border-white/15 pb-3 mb-4">
+              <h2 class="font-display text-base font-extrabold uppercase tracking-wider text-accentYellow">
+                Radar Isu Pangan
               </h2>
-              <span class="text-[11px] font-bold uppercase tracking-wider text-muted">Paling Dibaca</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-alertRed text-white uppercase">
+                Faktual &bull; Tajam
+              </span>
             </div>
-            <ol id="popular-list" class="space-y-4">
-              <!-- Daftar terpopuler dirender oleh JS -->
-            </ol>
+            <ul id="radar-list" class="space-y-3 text-sm">
+              <!-- Dirender JS -->
+            </ul>
           </div>
 
-          <!-- Kotak Kutipan Pilihan (Quote Card) -->
-          <div class="rounded-2xl bg-ink text-paper p-6 relative overflow-hidden shadow-sm">
+          <!-- Kutipan Provokatif / Manifesto -->
+          <div class="rounded-2xl bg-paperAlt border-2 border-resistance p-6">
             <div class="flex items-center justify-between mb-3">
-              <span class="text-[11px] font-bold uppercase tracking-widest text-mustard">
-                Kutipan Pilihan
+              <span class="text-[11px] font-display font-extrabold uppercase tracking-widest bg-alertRed text-white px-2.5 py-0.5 rounded">
+                Seruan Pangan
               </span>
-              <span id="quote-index-badge" class="text-xs text-paper/60 font-mono">1 / 6</span>
+              <span id="quote-index-badge" class="text-xs text-resistance font-mono font-bold">1 / 5</span>
             </div>
 
-            <blockquote id="quote-text" class="font-display italic text-lg sm:text-xl leading-snug text-paper mb-4">
-              <!-- Kutipan dirender JS -->
+            <blockquote id="quote-text" class="font-display font-bold text-base sm:text-lg leading-snug text-resistance mb-4">
+              <!-- Dirender JS -->
             </blockquote>
 
-            <div class="flex items-center justify-between pt-3 border-t border-paper/15 gap-2">
-              <p id="quote-author" class="text-xs text-paper/75 font-medium"></p>
+            <div class="flex items-center justify-between pt-3 border-t border-line gap-2">
+              <p id="quote-author" class="text-xs text-muted font-semibold"></p>
               <div class="flex items-center gap-1.5 shrink-0">
                 <button
                   id="prev-quote-btn"
                   type="button"
                   title="Kutipan sebelumnya"
-                  class="px-2.5 py-1 rounded-md bg-paper/10 hover:bg-paper/20 text-xs font-semibold text-paper transition-colors"
+                  class="px-2.5 py-1 rounded-md bg-white border border-line hover:border-resistance text-xs font-bold text-resistance transition-colors"
                 >
                   &larr;
                 </button>
                 <button
                   id="next-quote-btn"
                   type="button"
-                  title="Ganti kutipan"
-                  class="px-3 py-1 rounded-md bg-brick hover:bg-brickDark text-xs font-semibold text-white transition-colors"
+                  title="Ganti seruan"
+                  class="px-3 py-1 rounded-md bg-accentYellow border border-resistance hover:bg-alertRed hover:text-white hover:border-alertRed text-xs font-display font-extrabold text-resistance transition-colors"
                 >
-                  Ganti Kutipan
+                  Ganti
                 </button>
               </div>
             </div>
           </div>
 
-          <!-- Catatan Redaksi Singkat -->
-          <div class="rounded-2xl border border-dashed border-line p-5 bg-white/60">
-            <p class="text-xs font-bold uppercase tracking-wider text-brick mb-1.5">
-              Catatan Pinggir Piring
+          <!-- Kotak Kirim Opini untuk Mahasiswa & Akademisi -->
+          <div class="rounded-2xl bg-white border-2 border-alertRed p-5">
+            <span class="text-[11px] font-display font-extrabold uppercase tracking-wider text-alertRed block mb-1">
+              Ruang Publikasi &amp; Analisis
+            </span>
+            <h3 class="font-display font-extrabold text-base text-resistance mb-2">
+              Punya Analisis Isu Pangan &amp; Pertanian?
+            </h3>
+            <p class="text-xs text-muted leading-relaxed mb-4">
+              Mahasiswa pertanian, peneliti, dan akademisi bisa mengirim opini kritis berbasis riset untuk dikurasi menjadi artikel dan <strong>10-Slide</strong> ringkas.
             </p>
-            <p class="text-xs sm:text-sm text-muted leading-relaxed">
-              Literasi Pangan tidak menjual obat pelangsing ajaib maupun kursus cepat kaya dari kebun hidroponik. Kami cuma suka mengurai alasan kenapa lauk di warung makin mahal sementara petani tetap menimbang nasib.
-            </p>
+            <button
+              id="sidebar-about-btn"
+              type="button"
+              class="w-full py-2 px-4 rounded-lg bg-resistance text-white font-display font-bold text-xs uppercase tracking-wider hover:bg-alertRed transition-colors"
+            >
+              Lihat Pedoman &amp; Kolaborasi &rarr;
+            </button>
           </div>
         </aside>
       </div>
     </div>
 
-    <!-- Tampilan Baca Artikel (Article Reader View) -->
+    <!-- TAMPILAN BACA OPINI (DENGAN MODE PENUH & MODE 10-SLIDE) -->
     <article id="reader-view" class="hidden">
-      <!-- Tombol Kembali -->
       <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
         <button
           id="back-to-list-btn"
           type="button"
-          class="inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-brick transition-colors py-1.5 px-3 rounded-lg bg-paperAlt border border-line"
+          class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-resistance hover:text-alertRed transition-colors py-1.5 px-3.5 rounded-lg bg-paperAlt border border-resistance"
         >
           <span>&larr;</span>
-          <span>Kembali ke Daftar Tulisan</span>
+          <span>Kembali ke Kanal</span>
         </button>
 
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Toggle Mode Baca: Esai Penuh vs 10 Slide -->
+          <div class="inline-flex rounded-lg border-2 border-resistance overflow-hidden bg-white">
+            <button
+              id="mode-full-btn"
+              type="button"
+              class="px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-resistance text-white transition-colors"
+            >
+              Esai Penuh
+            </button>
+            <button
+              id="mode-slides-btn"
+              type="button"
+              class="px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-accentYellow text-resistance hover:bg-alertRed hover:text-white transition-colors"
+            >
+              Mode 10 Slide
+            </button>
+          </div>
+
           <button
             id="share-article-btn"
             type="button"
-            class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-lg bg-brick text-white hover:bg-brickDark transition-colors"
+            class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-lg bg-alertRed text-white hover:bg-alertRedDark transition-colors"
           >
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
-            </svg>
             <span>Salin Tautan</span>
           </button>
         </div>
       </div>
 
-      <!-- Kontainer Artikel dengan Lebar Bacaan Ideal -->
       <div class="reader-measure mx-auto">
-        <div id="reader-meta-top" class="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm mb-4">
-          <!-- Kanal & Tanggal -->
-        </div>
+        <div id="reader-meta-top" class="flex flex-wrap items-center gap-2 text-xs mb-4"></div>
 
-        <h1 id="reader-title" class="font-display text-3xl sm:text-4xl md:text-[2.7rem] font-extrabold leading-[1.16] tracking-tight text-ink mb-4">
-          <!-- Judul Artikel -->
-        </h1>
+        <h1 id="reader-title" class="font-display text-2xl sm:text-4xl font-black leading-[1.15] tracking-tight text-resistance mb-4"></h1>
 
-        <p id="reader-lead" class="font-serifBody italic text-lg sm:text-xl text-muted leading-relaxed mb-6 pb-6 border-b border-line">
-          <!-- Lead / Ringkasan -->
-        </p>
+        <p id="reader-lead" class="text-base sm:text-lg font-medium text-muted leading-relaxed mb-6 pb-6 border-b-2 border-resistance"></p>
 
-        <!-- Baris Penulis & Waktu Baca -->
-        <div id="reader-author-box" class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-line">
-          <!-- Metadata Penulis -->
-        </div>
+        <div id="reader-author-box" class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-line"></div>
 
-        <!-- Isi Paragraf Esai -->
-        <div id="reader-body" class="essay-prose">
-          <!-- Paragraf Artikel -->
-        </div>
+        <!-- Mode Esai Penuh -->
+        <div id="reader-body" class="essay-prose"></div>
 
-        <!-- Kotak Penutup & Bagikan Ulang -->
-        <div class="mt-10 pt-6 border-t border-line flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-paperAlt p-5 rounded-2xl">
-          <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-brick">Setuju atau malah makin lapar?</p>
-            <p class="text-sm text-muted mt-0.5">Kirim tautan esai ini ke grup keluarga atau teman ngopi yang hobi bahas harga makanan.</p>
+        <!-- Mode Ringkasan 10 Slide (1 Judul, 8 Isi, 1 Referensi/Kesimpulan) -->
+        <div id="reader-slides-view" class="hidden space-y-5">
+          <div class="flex items-center justify-between bg-resistance text-white px-4 py-3 rounded-xl">
+            <span class="text-xs font-display font-extrabold uppercase tracking-wider text-accentYellow">
+              Ringkasan Kurasi 10 Slide
+            </span>
+            <span id="slide-counter-label" class="text-xs font-mono font-bold">Slide 1 / 10</span>
           </div>
-          <button
-            id="share-article-bottom-btn"
-            type="button"
-            class="shrink-0 px-4 py-2 rounded-lg bg-ink text-white text-sm font-semibold hover:bg-brick transition-colors"
-          >
-            Bagikan Esai Ini
-          </button>
+
+          <div id="slide-card" class="rounded-2xl bg-white border-2 border-resistance p-6 sm:p-8 shadow-sm min-h-[260px] flex flex-col justify-between">
+            <!-- Isi slide dirender JS -->
+          </div>
+
+          <div class="flex items-center justify-between gap-3">
+            <button
+              id="prev-slide-btn"
+              type="button"
+              class="px-4 py-2 rounded-lg border-2 border-resistance bg-white text-resistance font-display font-bold text-xs uppercase hover:bg-paperAlt transition-colors"
+            >
+              &larr; Slide Sebelumnya
+            </button>
+
+            <div id="slide-dots" class="flex items-center gap-1.5 flex-wrap justify-center">
+              <!-- Indikator 1-10 dirender JS -->
+            </div>
+
+            <button
+              id="next-slide-btn"
+              type="button"
+              class="px-4 py-2 rounded-lg bg-alertRed text-white font-display font-bold text-xs uppercase hover:bg-alertRedDark transition-colors"
+            >
+              Slide Berikutnya &rarr;
+            </button>
+          </div>
         </div>
       </div>
 
-      <!-- Rekomendasi Artikel Terkait -->
-      <section aria-label="Tulisan Terkait" class="mt-14 pt-10 border-t-2 border-ink">
-        <h2 class="font-display text-2xl font-bold text-ink mb-6">
-          Baca Juga Sebelum Piringmu Dingin
+      <!-- Rekomendasi Terkait -->
+      <section aria-label="Konten Terkait" class="mt-14 pt-10 border-t-2 border-resistance">
+        <h2 class="font-display text-xl sm:text-2xl font-extrabold text-resistance uppercase mb-6">
+          Wacana Terkait Lainnya
         </h2>
-        <div id="related-articles-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <!-- Rekomendasi dirender JS -->
-        </div>
+        <div id="related-items-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
       </section>
     </article>
 
-    <!-- Tampilan Khusus: Tentang Kami -->
+    <!-- TAMPILAN TENTANG & KOLABORASI -->
     <section id="about-view" class="hidden">
       <div class="mb-6">
         <button
           id="about-back-btn"
           type="button"
-          class="inline-flex items-center gap-2 text-sm font-semibold text-ink hover:text-brick transition-colors py-1.5 px-3 rounded-lg bg-paperAlt border border-line"
+          class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-resistance hover:text-alertRed transition-colors py-1.5 px-3.5 rounded-lg bg-paperAlt border border-resistance"
         >
           <span>&larr;</span>
           <span>Kembali ke Beranda</span>
         </button>
       </div>
 
-      <div class="reader-measure mx-auto bg-white/75 border border-line rounded-2xl p-6 sm:p-10 shadow-2xs">
-        <span class="inline-block text-xs font-bold uppercase tracking-widest text-brick mb-2">
-          Manifesto Redaksi
+      <div class="reader-measure mx-auto bg-white border-2 border-resistance rounded-2xl p-6 sm:p-10 shadow-sm">
+        <span class="sharp-badge inline-block bg-accentYellow text-resistance font-display font-extrabold text-xs uppercase tracking-wider px-3 py-1 mb-3">
+          Brand Positioning &amp; Manifesto
         </span>
-        <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-ink mb-4">
-          Tentang Literasi Pangan
+        <h1 class="font-display text-2xl sm:text-4xl font-black text-resistance mb-3">
+          Teripang (Literasi Pangan)
         </h1>
-        <p class="font-serifBody italic text-xl text-muted mb-6 pb-6 border-b border-line">
-          "Membaca Piring, Memahami Sawah, Menertawakan Ironi Pangan"
+        <p class="font-display font-bold text-base sm:text-lg text-alertRed mb-6 pb-6 border-b-2 border-resistance">
+          "Wacana, Daulat, Pangan — Dari Pangan, Lahir Kesadaran"
         </p>
 
         <div class="essay-prose">
           <p class="lead-dropcap">
-            Kita semua makan setiap hari, tetapi sering kali berhenti berpikir tepat di batas sendok. Begitu nasi masuk mulut atau sambal menyentuh lidah, ceritanya dianggap selesai—padahal di balik satu piring makan siang tersimpan perjalanan panjang cuaca yang makin tak menentu, pupuk yang harganya bikin menghela napas, tengkulak yang kadang lebih lincah dari kurir ekspedisi, sampai kebijakan yang terdengar gagah di atas kertas tetapi gamang di pematang.
+            Teripang (Literasi Pangan) hadir sebagai media intelektual, kritis, dan tajam yang mengupas isu pangan, pertanian, agribisnis, geopolitik perdagangan, hingga <em>food processing</em>—dari lahan sampai meja makan. Kami menyasar mahasiswa pertanian, akademisi, dan insan intelektual dengan bahasa yang lugas, faktual, dan tidak kaku.
           </p>
           <p>
-            <strong>Literasi Pangan</strong> lahir sebagai ruang baca yang santai namun tidak asal bunyi. Kami percaya persoalan pangan tidak harus melulu disampaikan lewat bahasa laporan tahunan yang penuh akronim, norak dengan grafik yang membingungkan, atau teriakan panik menjelang tanggal merah. Humor dan satir justru sering membantu kita melihat ironi yang sudah terlalu lama dianggap wajar.
+            Dari konsumen pangan yang pasif, kami mengajak pembaca bergerak menjadi konsumen dan warga yang kritis terhadap kebijakan pangan, rantai pasok, serta dinamika komoditas strategis seperti sawit, padi, jagung, hingga program strategis nasional.
           </p>
           <blockquote>
-            "Kadang yang bikin perut keroncongan bukan cuma telat makan, melainkan membaca alasan kenapa pangan melimpah tapi kantong tetap seret."
+            "Pangan, tumbuhlah melawan. Kenyang ide, sehat pikiran."
           </blockquote>
-          <p>
-            Di sini, kami mengulas kedaulatan pangan, pertanian lokal, rantai pasok, label nutrisi, hingga kebiasaan makan sehari-hari dengan kacamata kritis sekaligus membumi. Kami menghormati keringat petani di ladang dan kebun, sekaligus memahami dilema warga kota yang harus menghitung pengeluaran tiap akhir bulan.
-          </p>
-          <p>
-            Selamat membaca. Semoga setelah mampir ke halaman ini, Anda bukan cuma makin paham apa yang ada di atas meja makan, tetapi juga punya bahan obrolan bermutu saat menyeruput kopi.
-          </p>
         </div>
 
-        <!-- Struktur Kanal & Kontak Redaksi -->
-        <div class="mt-8 pt-6 border-t border-line grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-          <div class="p-4 rounded-xl bg-paperAlt">
-            <h2 class="font-bold text-ink mb-1">Rubrik & Kanal</h2>
-            <p class="text-muted text-xs leading-relaxed">
-              Esai, Kolom, Wawancara, Riset Ringan, dan Sawah &amp; Pasar—dirancang untuk dibaca tuntas tanpa gangguan iklan berkedip.
-            </p>
+        <!-- Pilar Program -->
+        <div class="mt-8 pt-6 border-t border-line grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+          <div class="p-4 rounded-xl bg-paperAlt border border-line">
+            <h2 class="font-display font-extrabold text-resistance uppercase mb-1.5">Opini</h2>
+            <p class="text-muted leading-relaxed">Historis, kritik program pemerintah, serta pangan &amp; tantangan masa depan.</p>
           </div>
-          <div class="p-4 rounded-xl bg-paperAlt">
-            <h2 class="font-bold text-ink mb-1">Meja Redaksi</h2>
-            <p class="text-muted text-xs leading-relaxed">
-              Kirim gagasan esai, cerita lapangan, atau keluhan soal harga pecel lele ke <span class="font-semibold text-ink">redaksi@literasipangan.id</span>.
-            </p>
+          <div class="p-4 rounded-xl bg-paperAlt border border-line">
+            <h2 class="font-display font-extrabold text-resistance uppercase mb-1.5">Podcast</h2>
+            <p class="text-muted leading-relaxed">Geopolitik &amp; perdagangan, agribisnis, serta <em>food processing</em> bersama akademisi.</p>
           </div>
+          <div class="p-4 rounded-xl bg-paperAlt border border-line">
+            <h2 class="font-display font-extrabold text-resistance uppercase mb-1.5">Konferensi &amp; Event</h2>
+            <p class="text-muted leading-relaxed">Seminar, diskusi terbuka, kampanye kampus/Ormawa, dan kolaborasi akademis.</p>
+          </div>
+        </div>
+
+        <!-- Form / Info Pengiriman Opini & Kolaborasi -->
+        <div class="mt-8 pt-6 border-t-2 border-resistance bg-resistanceSoft rounded-2xl p-5 sm:p-6">
+          <h2 class="font-display font-extrabold text-lg text-resistance mb-1">
+            Kirim Naskah Opini atau Ajukan Kolaborasi
+          </h2>
+          <p class="text-xs sm:text-sm text-muted mb-4">
+            Alur kurasi Teripang: <strong>Tulisan masuk &rarr; Penyuntingan/Kurasi &rarr; 10 Slide &amp; Desain &rarr; Publikasi</strong>. Kirimkan ringkasan gagasan Anda di bawah ini.
+          </p>
+
+          <form id="pitch-form" class="space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="pitch-name" class="block text-xs font-bold text-resistance mb-1">Nama &amp; Afiliasi (Kampus/Instansi)</label>
+                <input id="pitch-name" type="text" required placeholder="Contoh: Raka — Mahasiswa Pertanian" class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance" />
+              </div>
+              <div>
+                <label for="pitch-channel" class="block text-xs font-bold text-resistance mb-1">Kanal / Fokus Isu</label>
+                <select id="pitch-channel" class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance">
+                  <option value="Opini — Kritik Program Pemerintah">Opini — Kritik Program Pemerintah</option>
+                  <option value="Opini — Historis">Opini — Historis</option>
+                  <option value="Opini — Pangan & Tantangan Masa Depan">Opini — Pangan &amp; Tantangan Masa Depan</option>
+                  <option value="Podcast / Diskusi">Podcast / Diskusi Akademis</option>
+                  <option value="Kolaborasi Event / Kampus">Kolaborasi Event / Kampus / Ormawa</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="pitch-idea" class="block text-xs font-bold text-resistance mb-1">Judul / Ringkasan Gagasan</label>
+              <textarea id="pitch-idea" rows="3" required placeholder="Tuliskan sudut pandang utama, data/isu yang disorot, atau rencana kolaborasi..." class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance"></textarea>
+            </div>
+            <button type="submit" class="px-5 py-2.5 rounded-lg bg-alertRed text-white font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRedDark transition-colors">
+              Siapkan Draf Kiriman Redaksi
+            </button>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-ink text-paper/90 border-t-4 border-brick mt-16">
+  <footer class="bg-resistance text-white border-t-4 border-accentYellow mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-paper/15">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/15">
         <div class="md:col-span-5">
-          <div class="flex items-baseline gap-2 mb-2">
-            <span class="font-display font-extrabold text-2xl text-white">Literasi Pangan</span>
-            <span class="w-2 h-2 rounded-full bg-mustard inline-block" aria-hidden="true"></span>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="font-display font-black text-2xl uppercase text-white">Teripang</span>
+            <span class="text-xs font-bold px-2 py-0.5 rounded bg-alertRed text-white uppercase">Literasi Pangan</span>
           </div>
-          <p class="text-xs italic text-mustard mb-3">
-            "Membaca Piring, Memahami Sawah, Menertawakan Ironi Pangan"
+          <p class="text-xs font-bold text-accentYellow mb-3">
+            "Dari Pangan, Lahir Kesadaran &bull; Wacana, Daulat, Pangan"
           </p>
-          <p class="text-sm text-paper/75 leading-relaxed">
-            Media esai dan literasi publik yang mengupas pertanian lokal, rantai pasok, pola konsumsi, dan kebijakan pangan Indonesia dengan gaya satir-reflektif yang membumi.
+          <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
+            Media analisis isu pangan, pertanian, agribisnis, geopolitik perdagangan, dan <em>food processing</em> dari lahan sampai meja makan.
           </p>
         </div>
 
         <div class="md:col-span-4">
-          <h3 class="text-xs font-bold uppercase tracking-widest text-paper/55 mb-3">Kanal Tulisan</h3>
-          <ul id="footer-channel-links" class="grid grid-cols-2 gap-y-2 gap-x-4 text-sm">
-            <!-- Tautan kanal dirender JS -->
+          <h3 class="text-xs font-display font-extrabold uppercase tracking-widest text-accentYellow mb-3">Kanal &amp; Program</h3>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            <li><button type="button" data-footer-nav="Opini" class="text-white/85 hover:text-accentYellow font-medium">Opini (Historis, Kritik Kebijakan, Masa Depan)</button></li>
+            <li><button type="button" data-footer-nav="Podcast" class="text-white/85 hover:text-accentYellow font-medium">Podcast (Geopolitik, Agribisnis, Food Processing)</button></li>
+            <li><button type="button" data-footer-nav="Konferensi & Event" class="text-white/85 hover:text-accentYellow font-medium">Konferensi, Seminar &amp; Diskusi Terbuka</button></li>
+            <li><button type="button" data-footer-nav="Tentang" class="text-white/85 hover:text-accentYellow font-medium">Tentang Teripang &amp; Kolaborasi</button></li>
           </ul>
         </div>
 
         <div class="md:col-span-3">
-          <h3 class="text-xs font-bold uppercase tracking-widest text-paper/55 mb-3">Redaksi</h3>
-          <p class="text-xs text-paper/75 leading-relaxed mb-2">
-            Ruang baca independen untuk urusan sawah, pasar, dapur, dan meja makan.
+          <h3 class="text-xs font-display font-extrabold uppercase tracking-widest text-accentYellow mb-3">Komunitas &amp; Redaksi</h3>
+          <p class="text-xs text-white/80 leading-relaxed mb-3">
+            Ruang diskusi mahasiswa pertanian, akademisi, dan pegiat kedaulatan pangan.
           </p>
           <button
-            id="footer-about-btn"
+            id="footer-collab-btn"
             type="button"
-            class="text-xs font-bold text-mustard hover:underline"
+            class="text-xs font-display font-extrabold uppercase tracking-wider bg-accentYellow text-resistance px-3 py-1.5 rounded-lg hover:bg-alertRed hover:text-white transition-colors"
           >
-            Baca Manifesto Tentang Kami &rarr;
+            Kirim Opini &rarr;
           </button>
         </div>
       </div>
 
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-paper/60">
-        <p>&copy; <span id="current-year">2026</span> Literasi Pangan. Seluruh hak cipta dilindungi.</p>
-        <p>Dibuat dengan niat baik, secangkir kopi hitam, dan rasa ingin tahu soal isi piring.</p>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/65">
+        <p>&copy; <span id="current-year">2026</span> Teripang (Literasi Pangan). Kenyang Ide, Sehat Pikiran.</p>
+        <p>Dari lahan sampai meja makan.</p>
       </div>
     </div>
   </footer>
 
-  <!-- APLIKASI JAVASCRIPT INTERAKTIF -->
   <script>
     (function () {
       'use strict';
 
-      // Daftar kanal resmi
-      const CHANNELS = [
-        'Semua Kanal',
-        'Esai',
-        'Kolom',
-        'Wawancara',
-        'Riset Ringan',
-        'Sawah & Pasar'
+      const MAIN_NAV_ITEMS = ['Semua', 'Opini', 'Podcast', 'Konferensi & Event', 'Tentang'];
+      const OPINI_SUBCHANNELS = [
+        'Semua Opini',
+        'Historis',
+        'Kritik Program Pemerintah',
+        'Pangan & Tantangan Masa Depan'
       ];
 
-      // Data dummy 8 artikel esai & jurnalistik reflektif-satir seputar pangan Indonesia
-      const ARTICLES = [
-        {
-          id: 'harga-cabai-lebih-dramatis-daripada-sinetron',
-          isHero: true,
-          popularRank: 1,
-          channel: 'Esai',
-          title: 'Mengapa Harga Cabai Selalu Lebih Dramatis daripada Sinetron Sore',
-          lead: 'Baru hujan salah musim sedikit atau jalan lintas kabupaten berlubang sepuluh senti, harga cabai rawit merah sudah sanggup menguji kesabaran tukang bakso dan emak-emak se-RT.',
-          author: 'Bramantyo Wicaksono',
-          role: 'Kontributor Esai Pangan',
-          date: '28 November 2026',
-          readTime: '6 menit baca',
-          tags: ['cabai', 'harga pangan', 'inflasi', 'rantai pasok', 'kuliner'],
-          paragraphs: [
-            'Kalau ada yang mengira konflik paling emosional di layar kaca adalah perebutan warisan di sinetron pukul lima sore, jelas orang tersebut belum pernah mengantar anggota keluarga belanja cabai rawit merah ketika harga sedang naik daun. Di dapur rumah tangga kita, cabai bukan sekadar bumbu pelengkap. Ia adalah barometer emosi kolektif.',
-            'Anehnya, pola drama cabai ini nyaris selalu sama dari tahun ke tahun. Musim kemarau datang, bunga cabai rontok, pasokan menipis. Musim hujan tiba-tiba turun deras, tanaman kebanjiran atau terserang patek, pasokan kembali menipis. Seolah-olah cabai kita punya jadwal khusus untuk merajuk di dua musim sekaligus.',
-            'Padahal di ladang, petani sudah bekerja keras merawat tanaman yang rentan ini dengan modal yang tidak kecil. Masalahnya sering kali menumpuk di tengah jalan: rantai distribusi yang panjang, biaya angkut yang naik turun, serta minimnya fasilitas pengolahan pascapanen saat panen raya justru datang bersamaan.',
-            'Akibatnya, ketika panen melimpah, harga di tingkat petani bisa jatuh sampai bikin nelangsa. Sebaliknya, ketika pasokan seret, harga di pasar ritel melonjak dan membuat pedagang gorengan terpaksa memperkecil ukuran cabai atau mengurangi jumlahnya di plastik.',
-            'Literasi pangan mengajak kita melihat bahwa lonjakan harga cabai bukan sekadar ulah "oknum" yang mudah dijadikan kambing hitam sesaat. Ia adalah cermin rapuhnya ketahanan pasokan, ketergantungan pada cuaca ekstrem, dan kurangnya ruang penyangga ketika hasil panen tidak sempat diolah.',
-            'Jadi, kalau besok pagi porsi sambal di warung langganan terasa lebih pelit dari biasanya, jangan buru-buru marah pada penjualnya. Tarik napas dalam-dalam, lalu ingat bahwa di balik sepiring nasi hangat, ada ekosistem pangan yang sedang berjuang menjaga keseimbangannya.'
-          ]
-        },
-        {
-          id: 'beras-mahal-petani-masih-menimbang-utang',
-          isHero: false,
-          popularRank: 2,
-          channel: 'Kolom',
-          title: 'Beras Mahal di Kota, Petani Tetap Menimbang Utang di Sawah',
-          lead: 'Paradoks klasik yang sering bikin kepala pening: konsumen mengeluh harga beras di rak minimarket, sementara di kampung halaman petani masih menghitung sisa hasil panen setelah bayar sewa dan pupuk.',
-          author: 'Nadia Kusumawardhani',
-          role: 'Kolumnis Agraria & Konsumsi',
-          date: '24 November 2026',
-          readTime: '5 menit baca',
-          tags: ['beras', 'petani', 'nilai tukar', 'gabah', 'kebijakan pangan'],
-          paragraphs: [
-            'Banyak perdebatan soal perberasan berakhir pada dua kubu yang sama-sama merasa paling tertekan. Di kota, warga menatap label harga karung beras dengan mata menyipit karena pengeluaran bulanan makin sesak. Di desa, petani menatap hamparan bulir padi yang mulai menguning sambil berharap cuaca tidak ngambek menjelang panen.',
-            'Sekilas terdengar janggal: kalau harga pangan naik, bukankah pihak yang menanam seharusnya ikut tersenyum lebar? Dalam teori buku teks ekonomi mungkin begitu. Di lapangan, kenyataannya jauh lebih berliku.',
-            'Biaya produksi pertanian belakangan ini tidak ramah bagi kantong kecil. Harga sarana produksi, upah tenaga kerja, hingga ongkos pengeringan dan penggilingan ikut menekan margin. Sering kali, petani menjual gabah saat butuh uang tunai mendesak—tepat ketika harga belum berada di puncak atau ketika pembeli menekan harga dengan alasan kadar air.',
-            'Di sisi lain, masyarakat perkotaan yang upahnya pas-pasan juga tidak bisa disalahkan bila mengeluh. Makanan pokok bukanlah barang mewah yang bisa ditunda konsumsinya sampai ada diskon gajian.',
-            'Maka, menyalahkan satu pihak saja ibarat menyalahkan satu roda becak yang oleng padahal jalannya memang bergelombang. Memperbaiki tata niaga pangan menuntut keberanian menata rantai pasok, memperkuat akses permodalan dan penyimpanan petani, sekaligus menjaga daya beli warga.',
-            'Tanpa literasi pangan yang jujur, kita akan terus terjebak pada diskusi permukaan: ribut soal angka impor atau operasi pasar, tetapi lupa bertanya bagaimana nasib orang yang menanam benihnya sejak awal.'
-          ]
-        },
-        {
-          id: 'pangan-lokal-bukan-menu-kelas-dua',
-          isHero: false,
-          popularRank: 3,
-          channel: 'Esai',
-          title: 'Kenapa Singkong, Sorgum, dan Sagu Sering Diperlakukan Seperti Menu Cadangan?',
-          lead: 'Kita rajin mengkampanyekan diversifikasi pangan, tetapi gengsi makan dan selera pasar sering kali masih setia pada satu sumber karbohidrat tunggal.',
-          author: 'Raka Pratama',
-          role: 'Editor Literasi Pangan',
-          date: '20 November 2026',
-          readTime: '6 menit baca',
-          tags: ['pangan lokal', 'singkong', 'sagu', 'sorgum', 'diversifikasi'],
-          paragraphs: [
-            'Indonesia punya kekayaan sumber karbohidrat dan bahan pangan lokal yang luar biasa: singkong, sagu, jagung, sorgum, talas, hingga berbagai umbi dan kacang-kacangan daerah. Namun, dalam percakapan sehari-hari, pangan lokal kerap diperlakukan bak pemain cadangan yang baru diturunkan kalau tim utama cedera.',
-            'Padahal secara ekologis, banyak pangan lokal justru jauh lebih adaptif terhadap lahan kering, tanah gambut, atau kondisi iklim yang tidak menentu. Sagu, misalnya, tumbuh subur di ekosistem rawa dan menyimpan potensi besar tanpa harus membabat hutan baru secara serampangan.',
-            'Masalahnya, mengubah kebiasaan makan tidak semudah mengubah slogan di spanduk. Nasi putih sudah telanjur menyatu dengan rasa kenyang, standar jamuan, bahkan simbol "sudah makan" dalam budaya kita. Menggantinya dengan bahan lain sering dianggap turun kelas.',
-            'Selain faktor gengsi dan kebiasaan, ketersediaan serta pengolahan pangan lokal juga belum merata. Tepung mocaf, olahan sorgum, atau sagu kemasan kadang kalah praktis dan kalah konsisten kualitasnya dibanding produk industri yang sudah mapan.',
-            'Jika literasi pangan ingin relevan, ia harus membantu mengangkat martabat pangan lokal bukan dengan nada menggurui, melainkan lewat cerita rasa, kemudahan olah, dan ekosistem pasar yang adil bagi produsen daerah.',
-            'Pangan lokal seharusnya bukan opsi darurat saat harga beras melonjak. Ia adalah identitas sekaligus tabungan ketahanan kita sendiri.'
-          ]
-        },
-        {
-          id: 'ngobrol-dengan-penjual-sayur-keliling',
-          isHero: false,
-          popularRank: 4,
-          channel: 'Wawancara',
-          title: 'Jam Empat Pagi di Lapak Induk: Cerita Tukang Sayur soal Selera Warga',
-          lead: 'Dari balik tumpukan bayam, tempe, dan daun kemangi sebelum matahari terbit, pedagang sayur keliling membaca perubahan gaya hidup kota lebih cepat daripada survei.',
-          author: 'Siti Rahmawati',
-          role: 'Jurnalis Lapangan',
-          date: '16 November 2026',
-          readTime: '5 menit baca',
-          tags: ['wawancara', 'pasar', 'sayur', 'konsumsi', 'pedagang'],
-          paragraphs: [
-            '"Kalau hari Senin sampai Rabu, yang laku keras itu sayur bening, tahu, tempe, sama ikan asin. Masuk Jumat sore atau Sabtu, orang mulai cari daging, ayam, atau bahan bakaran," ujar Pak Darman sambil menyusun ikatan kangkung di atas gerobak motornya.',
-            'Sudah hampir empat belas tahun Pak Darman berbelanja di pasar induk menjelang subuh lalu berkeliling ke kompleks perumahan. Baginya, gerobak sayur adalah ruang observasi sosial paling jujur.',
-            'Ia bercerita bahwa pola belanja warga kini makin terpecah. Ada yang membeli dalam jumlah kecil untuk sekali masak karena kulkas penuh atau ingin bahan segar setiap hari, tetapi ada juga yang makin sering memesan makanan siap saji sehingga belanja bahan mentah berkurang.',
-            'Ketika ditanya soal fluktuasi harga, Pak Darman tersenyum tipis. "Kalau harga naik, pembeli sering tanya, \'Kok mahal banget, Pak?\' Padahal saya juga nangis waktu bayar di lapak grosir. Kalau untungnya ditekan terus, ya capek juga."',
-            'Menariknya, ia juga memperhatikan munculnya minat pada sayur organik atau sayuran daun tertentu di kalangan keluarga muda, meski harganya masih membuat sebagian warga menimbang-nimbang.',
-            'Dari perbincangan singkat di udara pagi itu, satu hal terasa jelas: literasi pangan tidak hanya hidup di ruang seminar, tetapi berdenyut nyata di antara timbangan, plastik bening, dan tawar-menawar yang akrab.'
-          ]
-        },
-        {
-          id: 'membaca-label-gizi-tanpa-panik-berlebihan',
-          isHero: false,
-          popularRank: 5,
-          channel: 'Riset Ringan',
-          title: 'Membaca Label Gizi di Kemasan: Antara Paham Angka dan Takut Berlebihan',
-          lead: 'Tabel informasi nilai gizi sering kali dilewati begitu saja, atau justru dibaca dengan penuh rasa cemas. Padahal kuncinya ada pada konteks porsi dan kebiasaan harian.',
-          author: 'dr. Hendra Wijaya',
-          role: 'Penulis Kesehatan & Pangan',
-          date: '12 November 2026',
-          readTime: '5 menit baca',
-          tags: ['label gizi', 'gula garam lemak', 'pola makan', 'kesehatan'],
-          paragraphs: [
-            'Jujur saja, berapa banyak dari kita yang benar-benar membaca tabel "Informasi Nilai Gizi" sebelum memasukkan camilan atau minuman kemasan ke keranjang? Sebagian besar mungkin hanya melirik gambar depan, klaim besar seperti "rendah lemak" atau "sumber vitamin", lalu langsung bayar di kasir.',
-            'Di sisi lain, ada pula fase ketika seseorang baru mulai peduli kesehatan lalu mendadak panik melihat angka natrium, gula, atau lemak jenuh pada tiap bungkus makanan. Sedikit-sedikit merasa bersalah, padahal makan seharusnya tetap menenangkan.',
-            'Dalam riset ringan mengenai kebiasaan membaca label pangan, jebakan paling umum justru terletak pada ukuran saji. Sebuah kemasan mungkin terlihat kecil, tetapi angka gizi yang tertera bisa jadi mengacu pada setengah kemasan atau per sajian tertentu.',
-            'Membaca label gizi bukan berarti kita harus berubah menjadi kalkulator berjalan setiap kali ingin minum teh kemasan atau makan biskuit. Tujuannya sederhana: memberi kita kesadaran agar asupan gula, garam, dan lemak tidak menumpuk tanpa disadari.',
-            'Klaim pemasaran di bagian depan kemasan sering kali menonjolkan satu keunggulan kecil sambil menyembunyikan gambaran besar. Membiasakan diri melirik komposisi bahan dan takaran saji membantu kita mengambil keputusan yang lebih sadar.',
-            'Pada akhirnya, makan sehat bukan soal sempurna di setiap suapan, melainkan keseimbangan yang bisa dijalani terus-menerus tanpa bikin stres.'
-          ]
-        },
-        {
-          id: 'food-waste-dari-pesta-prasmanan-sampai-sisa-kulkas',
-          isHero: false,
-          popularRank: 6,
-          channel: 'Esai',
-          title: 'Sisa Makanan di Piring Kita: Saat Perut Kenyang dan Nurani Agak Nyangkut',
-          lead: 'Makanan yang terbuang bukan cuma soal piring tak habis, melainkan juga air, energi, dan tenaga petani yang ikut menguap percuma.',
-          author: 'Bramantyo Wicaksono',
-          role: 'Kontributor Esai Pangan',
-          date: '08 November 2026',
-          readTime: '6 menit baca',
-          tags: ['food waste', 'sisa makanan', 'konsumsi', 'lingkungan'],
-          paragraphs: [
-            'Ada pemandangan yang sering kita temui di acara hajatan, rapat kantor, atau bahkan di kulkas rumah sendiri: makanan yang diambil berlebihan karena takut kurang, lalu berakhir menjadi sisa yang tak tersentuh atau membusuk di pojok rak.',
-            'Budaya "lebih baik sisa daripada malu kurang" memang lahir dari niat baik—yakni menjamu tamu dengan layak dan memastikan semua orang kebagian. Namun, ketika porsi berlebihan terjadi terus-menerus, dampaknya menumpuk.',
-            'Setiap suap makanan yang terbuang membawa jejak tersembunyi. Ada air yang dipakai menyiram tanaman, pupuk yang ditebarkan, bahan bakar transportasi, serta waktu dan tenaga manusia yang mengolahnya.',
-            'Ironisnya, sisa makanan sering terjadi beriringan dengan kabar bahwa sebagian keluarga masih harus mengencangkan ikat pinggang untuk memenuhi kebutuhan makan sehari-hari.',
-            'Mengurangi sisa makanan tidak harus dimulai dari gerakan besar yang rumit. Ia bisa dimulai dari hal paling sederhana: mengambil secukupnya, berani menambah kalau memang masih lapar, merencanakan belanja mingguan, dan mengolah sisa bahan makanan dengan kreatif.',
-            'Menghabiskan makanan di piring—selama memang sesuai kebutuhan tubuh—adalah bentuk terima kasih paling praktis kepada siapa pun yang telah menumbuhkan dan menyiapkannya.'
-          ]
-        },
-        {
-          id: 'pasar-tradisional-vs-belanja-kilat-aplikasi',
-          isHero: false,
-          popularRank: 7,
-          channel: 'Sawah & Pasar',
-          title: 'Belanja Kilat Sekali Klik vs Tawar-Menawar di Lorong Pasar Basah',
-          lead: 'Kemudahan memesan bahan pangan dari sofa memang menggiurkan, tetapi ada kehangatan interaksi dan kepekaan terhadap musim yang pelan-pelan ikut bergeser.',
-          author: 'Nadia Kusumawardhani',
-          role: 'Kolumnis Agraria & Konsumsi',
-          date: '03 November 2026',
-          readTime: '5 menit baca',
-          tags: ['pasar tradisional', 'belanja online', 'sawah dan pasar', 'komunitas'],
-          paragraphs: [
-            'Sekarang belanja ikan segar, daging, sampai bumbu dapur bisa dilakukan sambil rebahan, dan kurir akan mengantarnya ke depan pintu dalam hitungan jam. Kemudahan ini jelas membantu, terutama bagi pekerja dengan jam padat atau keluarga yang sedang repot.',
-            'Namun, berjalan kaki menyusuri lorong pasar tradisional menawarkan pengalaman literasi pangan yang sulit digantikan layar ponsel. Kita bisa melihat langsung warna daun, mencium aroma rempah, bertanya mana ikan yang baru mendarat, dan tahu kapan suatu komoditas sedang langka.',
-            'Di pasar tradisional, transaksi juga memuat percakapan sosial. Sapaan hangat, bonus daun bawang sejumput, atau saran cara memasak dari pedagang sering kali menjadi pengetahuan praktis yang tidak tertulis di aplikasi.',
-            'Tentu saja, modernisasi rantai pasok pangan tetap diperlukan agar distribusi lebih efisien dan transparan. Persoalannya bukan memilih salah satu secara kaku seolah yang lain harus punah.',
-            'Yang penting adalah bagaimana teknologi dan pasar rakyat bisa saling menguatkan, sehingga petani dan pedagang kecil tidak terpinggirkan oleh model bisnis yang hanya mengejar efisiensi sesaat.',
-            'Kapan pun kita berbelanja—baik lewat gawai maupun menenteng tas belanja ke pasar—kesadaran akan asal-usul makanan tetap menjadi bekal utama.'
-          ]
-        },
-        {
-          id: 'makan-bersama-dan-ingatan-kolektif-di-meja',
-          isHero: false,
-          popularRank: 8,
-          channel: 'Kolom',
-          title: 'Kenapa Makan Bersama Selalu Menyimpan Cerita yang Lebih Lama daripada Resepnya?',
-          lead: 'Resep masakan bisa dicari di internet dalam dua detik, tetapi obrolan di sekitar meja makan sering kali menjadi arsip ingatan keluarga dan kampung halaman.',
-          author: 'Siti Rahmawati',
-          role: 'Jurnalis Lapangan',
-          date: '29 Oktober 2026',
-          readTime: '4 menit baca',
-          tags: ['tradisi makan', 'keluarga', 'budaya pangan', 'cerita'],
-          paragraphs: [
-            'Kalau Anda lupa takaran garam atau komposisi bumbu masakan khas daerah, internet bisa menjawabnya dalam sekejap. Tetapi kalau Anda ingin mengingat suasana lebaran di rumah nenek, tawa kawan lama di warung tenda, atau obrolan panjang setelah panen, mesin pencari tidak punya arsipnya.',
-            'Makan bersama sejak lama menjadi perekat sosial yang paling membumi. Di meja makan, perbedaan usia, kesibukan, bahkan kadang perbedaan pendapat sementara mereda demi menyamakan ritme menyuap.',
-            'Di banyak daerah di Indonesia, tradisi makan bersama juga punya nilai gotong royong yang kuat. Bahan makanan dikumpulkan patungan, dimasak bersama, lalu dinikmati tanpa sekat kaku.',
-            'Di tengah ritme hidup modern yang serba cepat—di mana tiap anggota keluarga bisa makan di jam dan tempat yang berbeda—momen duduk bersama menjadi makin berharga sekaligus makin jarang.',
-            'Literasi pangan sering kali berbicara soal angka, gizi, dan sistem distribusi. Namun, di akarnya, pangan juga soal kebersamaan dan ingatan yang kita rawat bersama.',
-            'Tidak perlu menunggu menu mewah untuk berkumpul. Sepiring lauk sederhana yang dinikmati bersama orang-orang terdekat sering kali terasa jauh lebih lengkap.'
-          ]
-        }
+      const RADAR_TOPICS = [
+        { label: 'Sawit & Geopolitik Dagang', query: 'sawit' },
+        { label: 'Padi, Jagung & Swasembada', query: 'padi' },
+        { label: 'Program Strategis Nasional Pangan', query: 'PSN' },
+        { label: 'Food Processing & Nilai Tambah', query: 'processing' },
+        { label: 'Politik & Kebijakan Pangan', query: 'kebijakan' }
       ];
 
-      // Daftar kutipan satir & reflektif seputar pangan
       const QUOTES = [
         {
-          text: 'Di negeri yang tanahnya subur, drama terbesar sering kali bukan soal gagal panen—melainkan soal harga yang keburu lari sebelum sempat sampai ke piring.',
-          author: 'Catatan Redaksi, Literasi Pangan'
+          text: 'Dari pangan, lahir kesadaran; dari meja makan, kita membaca siapa yang diuntungkan dan siapa yang menanggung risiko.',
+          author: 'Manifesto Teripang'
         },
         {
-          text: 'Katanya lagi diet gula dan karbohidrat, tapi begitu lewat warung kopi dan melihat pisang goreng hangat, prinsip hidup mendadak fleksibel.',
-          author: 'Kolom Pinggir Dapur'
+          text: 'Pangan, tumbuhlah melawan—melawan ketergantungan semu, rantai pasok timpang, dan kebijakan yang abai pada lahan.',
+          author: 'Wacana, Daulat, Pangan'
         },
         {
-          text: 'Menghargai pangan bukan berarti tidak boleh mengeluh saat harga melambung; artinya tahu ke mana keluhan itu seharusnya diarahkan.',
-          author: 'Bramantyo Wicaksono'
+          text: 'Kenyang ide, sehat pikiran: memahami sawah dan geopolitik perdagangan tidak kalah penting dari menghitung kalori.',
+          author: 'Redaksi Teripang (Literasi Pangan)'
         },
         {
-          text: 'Label gizi di kemasan itu ibarat spion motor: bukan buat bikin kita takut melaju, tapi supaya kita sadar apa yang ada di belakang.',
-          author: 'dr. Hendra Wijaya'
+          text: 'Target besar di atas kertas harus diuji dengan daya dukung lahan, kesejahteraan petani, dan keberlanjutan ekosistem.',
+          author: 'Kanal Kritik Kebijakan Pangan'
         },
         {
-          text: 'Sawah tidak pernah meminta dipuji lewat pidato panjang; yang paling dibutuhkan hanyalah kepastian usaha dan harga yang masuk akal.',
-          author: 'Nadia Kusumawardhani'
-        },
-        {
-          text: 'Makanan yang paling enak sering kali bukan yang paling mahal, melainkan yang dimasak dengan cukup waktu dan dimakan tanpa terburu-buru.',
-          author: 'Siti Rahmawati'
+          text: 'Tanpa food processing dan penguatan agribisnis lokal, hasil panen melimpah sering kali kalah cepat oleh penurunan mutu.',
+          author: 'Riset & Analisis Teripang'
         }
       ];
 
-      // State aplikasi
+      const ITEMS = [
+        {
+          id: 'psn-pangan-dan-realitas-lahan',
+          type: 'Opini',
+          subchannel: 'Kritik Program Pemerintah',
+          isHero: true,
+          title: 'Program Strategis Nasional Pangan: Antara Ambisi Skala Besar dan Daya Dukung Lahan',
+          lead: 'Pembukaan lahan skala luas dan target swasembada kerap digaungkan sebagai jalan pintas, tetapi sejarah agraria mengingatkan bahwa kedaulatan pangan tidak cukup dibangun dengan beton dan seremoni.',
+          author: 'Dewan Redaksi Teripang',
+          role: 'Analisis Kebijakan Pangan',
+          date: '29 November 2026',
+          readTime: '6 menit baca',
+          tags: ['PSN', 'kebijakan pangan', 'padi', 'lahan', 'swasembada'],
+          paragraphs: [
+            'Narasi ketahanan dan swasembada pangan selalu punya daya tarik politik yang kuat. Setiap kali harga komoditas bergejolak atau pasokan tersendat, proyek berskala besar sering diajukan sebagai jawaban paling cepat dan paling terlihat.',
+            'Namun, dalam kacamata ilmu pertanian dan tata ruang, pangan bukan sekadar urusan mencetak luasan. Karakter tanah, ketersediaan air, akses infrastruktur pascapanen, serta kesiapan sumber daya manusia di lapangan menentukan apakah sebuah proyek akan tumbuh subur atau justru mangkrak.',
+            'Kritik terhadap program strategis pangan bukan berarti menolak upaya peningkatan produksi. Justru sebaliknya: agar anggaran publik dan tenaga petani tidak terbuang percuma, setiap kebijakan wajib diuji dengan transparansi data, kajian ekologis, dan pelibatan petani lokal sejak tahap perencanaan.',
+            'Ketika kebijakan pangan terlalu top-down dan mengabaikan realitas sosial-ekonomi desa, petani berisiko menjadi penonton di lahannya sendiri sementara rantai pasok tetap dikuasai aktor bermodal besar.',
+            'Literasi pangan menuntut kita membaca kebijakan melampaui judul berita. Kita perlu bertanya: siapa yang diuntungkan, bagaimana dampak lingkungannya, dan apakah ini benar-benar memperkuat kedaulatan pangan jangka panjang?'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'PSN Pangan: Ambisi Besar vs Daya Dukung Lahan', body: 'Membongkar logika proyek pangan skala besar dari kacamata agraria, ekologi, dan keberlanjutan petani.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Pangan Bukan Sekadar Angka Luasan', body: 'Target hektare tidak otomatis menjadi pangan tersedia tanpa kesesuaian tanah, irigasi, dan iklim mikro.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Jebakan Pendekatan Top-Down', body: 'Kebijakan yang disusun jauh dari pematang sering kali luput membaca kebutuhan nyata petani di lapangan.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Rantai Pasok & Pascapanen', body: 'Menambah produksi tanpa memperkuat pengeringan, penyimpanan, dan akses pasar hanya memindahkan masalah.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Dampak Ekologis Jangka Panjang', body: 'Konversi lahan dan tekanan ekosistem berpotensi memicu krisis baru bila mengabaikan daya dukung lingkungan.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Siapa yang Menikmati Nilai Tambah?', body: 'Perlu kejelasan posisi petani agar tidak sekadar menjadi buruh atau objek proyek tanpa kedaulatan ekonomi.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Pentingnya Transparansi & Riset', body: 'Data lapangan yang jujur dan kajian akademis harus menjadi pijakan sebelum proyek digeber masif.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Dari Konsumen Pasif ke Kritis', body: 'Warga dan mahasiswa perlu mengawal anggaran serta arah kebijakan pangan agar tepat sasaran.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Kedaulatan Bukan Slogan', body: 'Kedaulatan pangan terwujud saat petani sejahtera, lahan lestari, dan akses pangan adil.' },
+            { tag: 'SLIDE 10 • KESIMPULAN & REFERENSI', heading: 'Kesimpulan & Rujukan Kajian', body: 'Evaluasi kritis kebijakan agraria, studi tata ruang pertanian, dan data rantai pasok pangan nasional menjadi kunci utama.' }
+          ]
+        },
+        {
+          id: 'sawit-geopolitik-perdagangan-dan-hilirisasi',
+          type: 'Opini',
+          subchannel: 'Pangan & Tantangan Masa Depan',
+          isHero: false,
+          title: 'Sawit di Persimpangan Geopolitik Dagang: Tekanan Regulasi dan Peluang Food Processing',
+          lead: 'Komoditas sawit terus berada di pusaran negosiasi dagang global, standar keberlanjutan, sekaligus kebutuhan hilirisasi pangan dan energi di dalam negeri.',
+          author: 'Bagas Prakoso',
+          role: 'Peneliti Agribisnis & Perdagangan',
+          date: '25 November 2026',
+          readTime: '5 menit baca',
+          tags: ['sawit', 'geopolitik', 'perdagangan', 'food processing', 'agribisnis'],
+          paragraphs: [
+            'Di panggung perdagangan global, minyak nabati—khususnya sawit—bukan sekadar komoditas ekonomi, melainkan instrumen geopolitik. Standar lingkungan, tarif, dan regulasi lintas negara sering kali berkelindan dengan kepentingan dagang.',
+            'Bagi Indonesia, tantangan utamanya adalah menjaga posisi tawar sekaligus memastikan tata kelola yang kredibel di tingkat hulu hingga hilir. Penguatan pendataan pekebun rakyat, ketertelusuran rantai pasok, dan kepatuhan standar keberlanjutan menjadi fondasi penting.',
+            'Di sisi lain, pengembangan food processing dan produk turunan bernilai tambah tinggi membuka ruang inovasi agar ketergantungan tidak melulu pada ekspor bahan mentah.',
+            'Memahami geopolitik perdagangan pangan membuat kita melihat bahwa sebotol minyak goreng di dapur terhubung langsung dengan dinamika diplomasi dan pasar global.'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Sawit dalam Pusaran Geopolitik Dagang', body: 'Menelaah tekanan regulasi global, tata kelola hulu, dan arah hilirisasi pangan.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Komoditas & Diplomasi', body: 'Isu sawit sering bersinggungan dengan standar dagang, persaingan minyak nabati, dan narasi keberlanjutan.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Posisi Petani Swadaya', body: 'Petani rakyat memegang porsi besar produksi sehingga akses legalitas, benih, dan pendampingan sangat krusial.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Ketertelusuran Rantai Pasok', body: 'Data yang transparan dan terverifikasi membantu menjawab keraguan pasar sekaligus memperbaiki tata kelola.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Peran Food Processing', body: 'Pengolahan dan diversifikasi produk turunan bernilai tambah memperluas daya saing industri pangan.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Stabilitas Harga Dalam Negeri', body: 'Keseimbangan pasokan domestik dan ekspor perlu dijaga agar masyarakat tidak menanggung gejolak harga.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Tantangan Iklim & Produktivitas', body: 'Peningkatan produktivitas berkelanjutan lebih strategis daripada sekadar memperluas areal.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Literasi Publik yang Berimbang', body: 'Membaca isu sawit secara utuh melampaui dikotomi pro-kontra dangkal.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Arah Kedaulatan Pangan', body: 'Kemampuan mengolah dan mengatur komoditas sendiri menentukan kemandirian ekonomi bangsa.' },
+            { tag: 'SLIDE 10 • KESIMPULAN & REFERENSI', heading: 'Kesimpulan & Rujukan', body: 'Kajian ekonomi perdagangan internasional, rantai nilai agribisnis, dan kebijakan hilirisasi komoditas.' }
+          ]
+        },
+        {
+          id: 'jejak-historis-lumbung-dan-politik-beras',
+          type: 'Opini',
+          subchannel: 'Historis',
+          isHero: false,
+          title: 'Dari Lumbung Desa ke Politik Harga: Jejak Historis Tata Kelola Pangan',
+          lead: 'Menengok sejarah pengelolaan lumbung dan distribusi pangan membantu kita memahami mengapa isu beras dan jagung selalu sensitif secara sosial-politik.',
+          author: 'Ratna Wulandari',
+          role: 'Kontributor Sejarah Agraria',
+          date: '21 November 2026',
+          readTime: '5 menit baca',
+          tags: ['historis', 'padi', 'jagung', 'politik pangan', 'lumbung'],
+          paragraphs: [
+            'Sejak masa lampau, lumbung pangan bukan sekadar tempat menyimpan gabah atau jagung, melainkan penyangga sosial saat paceklik datang. Solidaritas komunal dan cadangan lokal menjadi bagian dari strategi bertahan hidup.',
+            'Seiring perubahan sistem ekonomi dan distribusi modern, peran lumbung lokal mengalami pergeseran. Ketika cadangan pangan makin tersentralisasi dan bergantung pada mekanisme pasar yang fluktuatif, guncangan harga lebih cepat terasa di tingkat rumah tangga.',
+            'Membaca sejarah pangan memberi perspektif bahwa persoalan hari ini memiliki akar panjang. Menggali kembali kearifan pengelolaan cadangan lokal dapat menjadi pelengkap penting bagi sistem logistik pangan modern.'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Jejak Historis Lumbung & Politik Pangan', body: 'Bagaimana cadangan pangan dan distribusi membentuk stabilitas sosial dari masa ke masa.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Lumbung Sebagai Penyangga', body: 'Lumbung lokal berfungsi meredam risiko gagal panen dan menjaga ketersediaan saat paceklik.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Pergeseran Sistem Distribusi', body: 'Modernisasi pasar mengubah pola penyimpanan dan ketergantungan pada rantai pasok yang lebih panjang.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Pangan & Stabilitas Sosial', body: 'Naiknya harga pangan pokok selalu berdampak langsung pada daya beli dan ketenangan publik.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Padi, Jagung & Identitas', body: 'Komoditas pangan pokok sarat dengan nilai budaya, kerja keras petani, dan arah kebijakan negara.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Pelajaran dari Masa Lalu', body: 'Kesiapan stok dan tata kelola yang adil mencegah kepanikan saat cuaca atau pasar bergejolak.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Revitalisasi Cadangan Lokal', body: 'Penguatan kelembagaan petani dan penyimpanan di daerah mendukung ketahanan yang lebih merata.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Relevansi bagi Generasi Muda', body: 'Sejarah agraria membantu mahasiswa membaca kebijakan hari ini dengan lebih jernih.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Menuju Kedaulatan Pangan', body: 'Pangan berdaulat lahir dari sistem yang adil bagi produsen dan terjangkau bagi konsumen.' },
+            { tag: 'SLIDE 10 • KESIMPULAN & REFERENSI', heading: 'Kesimpulan & Rujukan', body: 'Arsip sejarah ekonomi agraria, studi kelembagaan desa, dan dinamika tata niaga pangan.' }
+          ]
+        },
+        {
+          id: 'podcast-ep-01-geopolitik-rantai-pasok',
+          type: 'Podcast',
+          subchannel: 'Geopolitik & Perdagangan',
+          isHero: false,
+          title: 'Podcast Teripang #01: Geopolitik Perdagangan, Pupuk, dan Peta Pangan Dunia',
+          lead: 'Diskusi audio-visual bersama akademisi agribisnis mengenai bagaimana ketegangan geopolitik dan rantai pasok global memengaruhi biaya produksi di lahan.',
+          author: 'Tim Podcast Teripang',
+          role: 'Geopolitik & Perdagangan',
+          date: '18 November 2026',
+          readTime: '38 menit dengar',
+          tags: ['podcast', 'geopolitik', 'perdagangan', 'pupuk', 'agribisnis'],
+          paragraphs: [
+            'Episode perdana Podcast Teripang membahas keterkaitan antara dinamika geopolitik global, rantai pasok input pertanian seperti pupuk dan bahan baku, serta dampaknya pada petani di daerah.',
+            'Narasumber mengulas mengapa isu pangan tidak bisa dipandang sempit hanya di batas wilayah administratif, tetapi juga menuntut penguatan kemandirian produksi dan efisiensi rantai pasok domestik.'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • PODCAST #01', heading: 'Geopolitik & Peta Pangan Dunia', body: 'Ringkasan episode podcast tentang rantai pasok global dan ketahanan produksi domestik.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Input Pertanian & Rantai Global', body: 'Fluktuasi pasokan dan harga input produksi memengaruhi keputusan tanam petani.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Kerentanan Impor Pangan', body: 'Ketergantungan tinggi pada pasokan luar membuat harga domestik rentan guncangan eksternal.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Peran Riset Kampus', body: 'Perguruan tinggi dapat menghadirkan solusi berbasis riset untuk efisiensi dan inovasi lokal.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Agribisnis Berkelanjutan', body: 'Efisiensi biaya produksi harus sejalan dengan kelestarian tanah dan kesejahteraan petani.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Kebijakan Adaptif', body: 'Regulasi perlu responsif terhadap perubahan iklim dan dinamika perdagangan global.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Literasi Mahasiswa', body: 'Mahasiswa pertanian perlu menguasai analisis kebijakan dan rantai nilai, bukan sekadar teknis budidaya.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Kolaborasi Lintas Disiplin', body: 'Isu pangan membutuhkan pertemuan ilmu pertanian, ekonomi, politik, dan komunikasi publik.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Kenyang Ide, Sehat Pikiran', body: 'Diskusi terbuka membantu merumuskan gagasan konkret untuk kedaulatan pangan.' },
+            { tag: 'SLIDE 10 • PENUTUP & RUJUKAN', heading: 'Catatan Episode & Referensi', body: 'Simak diskusi lengkapnya dan bagikan poin utama ke ruang diskusi kampus atau komunitas Anda.' }
+          ]
+        },
+        {
+          id: 'podcast-ep-02-food-processing-agribisnis',
+          type: 'Podcast',
+          subchannel: 'Food Processing',
+          isHero: false,
+          title: 'Podcast Teripang #02: Food Processing — Menyelamatkan Panen & Menaikkan Nilai Tambah',
+          lead: 'Membahas teknologi pangan, pengolahan hasil pertanian, dan pengemasan agar komoditas lokal tidak mudah rusak sebelum sampai ke konsumen.',
+          author: 'Tim Podcast Teripang',
+          role: 'Food Processing & Agribisnis',
+          date: '14 November 2026',
+          readTime: '34 menit dengar',
+          tags: ['podcast', 'food processing', 'agribisnis', 'pascapanen', 'pangan'],
+          paragraphs: [
+            'Banyak hasil pertanian yang bernilai gizi tinggi cepat menurun mutunya karena keterbatasan penanganan pascapanen dan akses teknologi food processing skala kecil-menengah.',
+            'Dalam episode ini, dibahas peluang pengolahan pangan lokal, keamanan pangan, dan strategi membangun nilai tambah bagi pelaku agribisnis.'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • PODCAST #02', heading: 'Food Processing & Nilai Tambah', body: 'Menghubungkan hasil panen, teknologi pengolahan pangan, dan daya saing pasar.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Susut Hasil Pascapanen', body: 'Penanganan pascapanen yang lemah mengurangi volume dan kualitas pangan yang siap konsumsi.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Teknologi Tepat Guna', body: 'Inovasi pengolahan sederhana namun higienis sangat dibutuhkan pelaku usaha pangan lokal.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Keamanan & Mutu Pangan', body: 'Standar kebersihan, umur simpan, dan informasi produk menentukan kepercayaan konsumen.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Diversifikasi Produk', body: 'Pengolahan membuka peluang produk pangan fungsional dan olahan berbasis komoditas lokal.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Akses Permodalan & Pasar', body: 'UMKM pangan perlu dukungan akses pasar, sertifikasi, dan pendampingan berkelanjutan.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Keterkaitan Hulu-Hilir', body: 'Industri pengolahan yang sehat memberi kepastian serapan bagi petani di hulu.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Peran Akademisi & Praktisi', body: 'Kolaborasi riset pangan dan pelaku usaha mempercepat adopsi teknologi.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Dari Lahan ke Meja Makan', body: 'Food processing yang tepat menjaga kualitas gizi sekaligus memperluas jangkauan pangan.' },
+            { tag: 'SLIDE 10 • PENUTUP & RUJUKAN', heading: 'Catatan Episode & Referensi', body: 'Pustaka teknologi hasil pertanian, keamanan pangan, dan rantai nilai agribisnis.' }
+          ]
+        },
+        {
+          id: 'konferensi-diskusi-terbuka-kedaulatan-pangan',
+          type: 'Konferensi & Event',
+          subchannel: 'Pangan & Tantangan Masa Depan',
+          isHero: false,
+          title: 'Konferensi & Diskusi Terbuka: Masa Depan Pangan, Kampus, dan Kebijakan Publik',
+          lead: 'Forum kolaborasi mahasiswa, Ormawa pertanian, dan akademisi untuk merumuskan gagasan kritis atas tantangan pangan dan iklim.',
+          author: 'Divisi Event Teripang',
+          role: 'Konferensi, Seminar & Kolaborasi',
+          date: '10 November 2026',
+          readTime: 'Agenda Terbuka',
+          tags: ['konferensi', 'seminar', 'diskusi terbuka', 'kolaborasi', 'kampus'],
+          paragraphs: [
+            'Teripang membuka ruang konferensi, seminar, dan diskusi terbuka bersama organisasi mahasiswa, komunitas pertanian, serta civitas akademika.',
+            'Fokus forum ini adalah mempertemukan data lapangan, perspektif kebijakan, dan gagasan segar generasi muda agar isu pangan tidak berhenti pada wacana seremonial.'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • EVENT & FORUM', heading: 'Konferensi & Diskusi Terbuka Pangan', body: 'Mempertemukan mahasiswa, akademisi, dan pegiat isu pangan dalam ruang dialektika kritis.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Kampus Sebagai Pusat Gagasan', body: 'Mahasiswa dan akademisi memiliki peran strategis menguji kebijakan pangan dengan riset.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Kolaborasi Ormawa & Komunitas', body: 'Sinergi lintas organisasi memperluas jangkauan literasi pangan di berbagai daerah.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Diskusi Dua Arah', body: 'Forum terbuka mendorong argumen berbasis fakta daripada sekadar perdebatan retoris.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Isu Iklim & Pangan Masa Depan', body: 'Perubahan iklim menuntut adaptasi sistem budidaya, air, dan distribusi yang lebih tangguh.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Suara Petani & Lapangan', body: 'Menghadirkan pengalaman riil dari sawah dan pasar agar analisis tidak terputus dari realitas.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Output Nyata Diskusi', body: 'Setiap diskusi diarahkan menjadi ringkasan gagasan, opini publik, atau rekomendasi program.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Jaringan Intelektual Pangan', body: 'Membangun jejaring kolaborasi jangka panjang untuk advokasi dan literasi publik.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Terbuka untuk Kolaborasi', body: 'Ajukan kerja sama seminar, bedah isu, atau kampanye tematik bersama redaksi Teripang.' },
+            { tag: 'SLIDE 10 • INFORMASI & RUJUKAN', heading: 'Ringkasan Agenda & Kontak', body: 'Hubungi meja redaksi Teripang untuk jadwal diskusi terbuka, seminar, dan kolaborasi event.' }
+          ]
+        }
+      ];
+
       const state = {
-        activeChannel: 'Semua Kanal',
+        activeNav: 'Semua',
+        activeSubchannel: 'Semua Opini',
         searchQuery: '',
         activeView: 'home', // 'home' | 'reader' | 'about'
-        selectedArticleId: null,
+        selectedId: null,
+        readerMode: 'full', // 'full' | 'slides'
+        slideIndex: 0,
         quoteIndex: 0
       };
 
-      // Referensi elemen DOM
       const dom = {
-        channelNav: document.getElementById('channel-nav'),
-        footerChannelLinks: document.getElementById('footer-channel-links'),
+        mainNav: document.getElementById('main-nav'),
+        opiniSubfilters: document.getElementById('opini-subfilters'),
         searchInput: document.getElementById('search-input'),
         clearSearchBtn: document.getElementById('clear-search-btn'),
+        resetFiltersBtn: document.getElementById('reset-filters-btn'),
+        emptyResetBtn: document.getElementById('empty-reset-btn'),
         homeView: document.getElementById('home-view'),
         readerView: document.getElementById('reader-view'),
         aboutView: document.getElementById('about-view'),
         heroSection: document.getElementById('hero-section'),
-        activeFilterBar: document.getElementById('active-filter-bar'),
-        filterSummaryText: document.getElementById('filter-summary-text'),
-        resetFiltersBtn: document.getElementById('reset-filters-btn'),
         feedHeading: document.getElementById('feed-heading'),
         feedCount: document.getElementById('feed-count'),
-        articleList: document.getElementById('article-list'),
+        contentFeed: document.getElementById('content-feed'),
         emptyState: document.getElementById('empty-state'),
-        emptyResetBtn: document.getElementById('empty-reset-btn'),
-        popularList: document.getElementById('popular-list'),
+        radarList: document.getElementById('radar-list'),
         quoteText: document.getElementById('quote-text'),
         quoteAuthor: document.getElementById('quote-author'),
         quoteIndexBadge: document.getElementById('quote-index-badge'),
@@ -763,44 +847,27 @@
         readerLead: document.getElementById('reader-lead'),
         readerAuthorBox: document.getElementById('reader-author-box'),
         readerBody: document.getElementById('reader-body'),
-        relatedArticlesGrid: document.getElementById('related-articles-grid'),
+        readerSlidesView: document.getElementById('reader-slides-view'),
+        slideCounterLabel: document.getElementById('slide-counter-label'),
+        slideCard: document.getElementById('slide-card'),
+        slideDots: document.getElementById('slide-dots'),
+        prevSlideBtn: document.getElementById('prev-slide-btn'),
+        nextSlideBtn: document.getElementById('next-slide-btn'),
+        modeFullBtn: document.getElementById('mode-full-btn'),
+        modeSlidesBtn: document.getElementById('mode-slides-btn'),
         backToListBtn: document.getElementById('back-to-list-btn'),
         shareArticleBtn: document.getElementById('share-article-btn'),
-        shareArticleBottomBtn: document.getElementById('share-article-bottom-btn'),
+        relatedItemsGrid: document.getElementById('related-items-grid'),
         brandHomeBtn: document.getElementById('brand-home-btn'),
-        aboutNavBtn: document.getElementById('about-nav-btn'),
+        ctaKirimBtn: document.getElementById('cta-kirim-btn'),
+        sidebarAboutBtn: document.getElementById('sidebar-about-btn'),
         aboutBackBtn: document.getElementById('about-back-btn'),
-        footerAboutBtn: document.getElementById('footer-about-btn'),
+        footerCollabBtn: document.getElementById('footer-collab-btn'),
+        pitchForm: document.getElementById('pitch-form'),
         toastContainer: document.getElementById('toast-container'),
         currentYear: document.getElementById('current-year')
       };
 
-      // Utilitas menampilkan pesan notifikasi sementara (pengganti alert)
-      function showToast(message, type = 'info') {
-        try {
-          const toast = document.createElement('div');
-          const bgClass = type === 'success' ? 'bg-forest text-white' : 'bg-ink text-white';
-          toast.className = `pointer-events-auto rounded-xl px-4 py-3 text-sm font-medium shadow-lg border border-white/15 flex items-center justify-between gap-3 transition-opacity duration-300 ${bgClass}`;
-          toast.innerHTML = `
-            <span>${escapeHtml(message)}</span>
-            <button type="button" class="text-white/70 hover:text-white font-bold text-base leading-none" aria-label="Tutup notifikasi">&times;</button>
-          `;
-
-          const closeBtn = toast.querySelector('button');
-          closeBtn.addEventListener('click', () => toast.remove());
-
-          dom.toastContainer.appendChild(toast);
-
-          setTimeout(() => {
-            toast.style.opacity = '0';
-            setTimeout(() => toast.remove(), 300);
-          }, 3200);
-        } catch (err) {
-          // Cadangan diam-diam jika terjadi kesalahan DOM
-        }
-      }
-
-      // Escaping HTML sederhana untuk keamanan string
       function escapeHtml(str) {
         return String(str)
           .replace(/&/g, '&amp;')
@@ -810,533 +877,525 @@
           .replace(/'/g, '&#39;');
       }
 
-      // Menyaring artikel berdasarkan kanal dan kata kunci pencarian
-      function getFilteredArticles() {
-        const query = state.searchQuery.trim().toLowerCase();
-        return ARTICLES.filter((article) => {
-          const matchChannel =
-            state.activeChannel === 'Semua Kanal' || article.channel === state.activeChannel;
-          if (!matchChannel) return false;
-
-          if (!query) return true;
-          const haystack = [
-            article.title,
-            article.lead,
-            article.channel,
-            article.author,
-            ...(article.tags || []),
-            ...(article.paragraphs || [])
-          ]
-            .join(' ')
-            .toLowerCase();
-
-          return haystack.includes(query);
-        });
+      function showToast(message) {
+        const toast = document.createElement('div');
+        toast.className = 'pointer-events-auto rounded-xl px-4 py-3 text-xs sm:text-sm font-bold shadow-lg bg-resistance text-white border-l-4 border-accentYellow flex items-center justify-between gap-3';
+        toast.innerHTML = `<span>${escapeHtml(message)}</span><button type="button" class="text-accentYellow font-black">&times;</button>`;
+        toast.querySelector('button').addEventListener('click', () => toast.remove());
+        dom.toastContainer.appendChild(toast);
+        setTimeout(() => toast.remove(), 3200);
       }
 
-      // Mengganti tampilan utama ('home' | 'reader' | 'about')
-      function setView(viewName, articleId = null) {
+      function setView(viewName, id = null) {
         state.activeView = viewName;
-        if (articleId) {
-          state.selectedArticleId = articleId;
+        if (id) {
+          state.selectedId = id;
+          state.slideIndex = 0;
+          state.readerMode = 'full';
         }
 
         dom.homeView.classList.toggle('hidden', viewName !== 'home');
         dom.readerView.classList.toggle('hidden', viewName !== 'reader');
         dom.aboutView.classList.toggle('hidden', viewName !== 'about');
 
-        if (viewName === 'reader' && state.selectedArticleId) {
-          renderReaderView(state.selectedArticleId);
+        if (viewName === 'reader' && state.selectedId) {
+          renderReader(state.selectedId);
         }
-
+        renderMainNav();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
 
-      // Render tombol navigasi kanal di header dan footer
-      function renderChannelNavigation() {
-        dom.channelNav.innerHTML = '';
-        CHANNELS.forEach((channel) => {
-          const isActive = state.activeChannel === channel && state.activeView === 'home';
+      function renderMainNav() {
+        dom.mainNav.innerHTML = '';
+        MAIN_NAV_ITEMS.forEach((item) => {
+          const isActive =
+            (state.activeView === 'about' && item === 'Tentang') ||
+            (state.activeView === 'home' && state.activeNav === item);
+
           const btn = document.createElement('button');
           btn.type = 'button';
-          btn.textContent = channel;
+          btn.textContent = item;
           btn.className = isActive
-            ? 'shrink-0 text-xs sm:text-sm font-bold px-3.5 py-1.5 rounded-full bg-brick text-white transition-colors'
-            : 'shrink-0 text-xs sm:text-sm font-medium px-3.5 py-1.5 rounded-full text-ink hover:bg-paperAlt hover:text-brick transition-colors';
+            ? 'shrink-0 text-xs sm:text-sm font-display font-extrabold px-3.5 py-1.5 rounded-lg bg-resistance text-white transition-colors'
+            : 'shrink-0 text-xs sm:text-sm font-display font-bold px-3.5 py-1.5 rounded-lg text-resistance hover:bg-resistanceSoft transition-colors';
 
           btn.addEventListener('click', () => {
-            state.activeChannel = channel;
-            if (state.activeView !== 'home') {
-              setView('home');
-            } else {
-              renderHomeContent();
-              window.scrollTo({ top: 0, behavior: 'smooth' });
+            if (item === 'Tentang') {
+              setView('about');
+              return;
             }
-            renderChannelNavigation();
-          });
-
-          dom.channelNav.appendChild(btn);
-        });
-
-        // Footer links (kecuali "Semua Kanal" diganti tautan langsung kanal)
-        dom.footerChannelLinks.innerHTML = '';
-        CHANNELS.filter((c) => c !== 'Semua Kanal').forEach((channel) => {
-          const li = document.createElement('li');
-          const linkBtn = document.createElement('button');
-          linkBtn.type = 'button';
-          linkBtn.textContent = channel;
-          linkBtn.className = 'text-paper/80 hover:text-mustard transition-colors text-left';
-          linkBtn.addEventListener('click', () => {
-            state.activeChannel = channel;
+            state.activeNav = item;
+            if (item !== 'Opini') {
+              state.activeSubchannel = 'Semua Opini';
+            }
             setView('home');
-            renderChannelNavigation();
-            renderHomeContent();
+            renderSubfilters();
+            renderHome();
           });
-          li.appendChild(linkBtn);
-          dom.footerChannelLinks.appendChild(li);
+
+          dom.mainNav.appendChild(btn);
         });
       }
 
-      // Render bagian Hero / Artikel Pilihan Utama
-      function renderHero(filteredArticles) {
-        const isDefaultFeed =
-          state.activeChannel === 'Semua Kanal' && state.searchQuery.trim() === '';
+      function renderSubfilters() {
+        dom.opiniSubfilters.innerHTML = '';
+        OPINI_SUBCHANNELS.forEach((sub) => {
+          const active = state.activeSubchannel === sub;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = sub;
+          btn.className = active
+            ? 'text-xs font-display font-extrabold px-3 py-1 rounded-full bg-alertRed text-white'
+            : 'text-xs font-semibold px-3 py-1 rounded-full bg-white border border-line text-ink hover:border-resistance';
 
-        // Pada tampilan default, tampilkan artikel hero utama; bila difilter, tampilkan artikel teratas hasil filter
-        const heroArticle = isDefaultFeed
-          ? ARTICLES.find((a) => a.isHero) || ARTICLES[0]
-          : filteredArticles[0] || null;
+          btn.addEventListener('click', () => {
+            state.activeSubchannel = sub;
+            if (sub !== 'Semua Opini') {
+              state.activeNav = 'Opini';
+            }
+            renderMainNav();
+            renderSubfilters();
+            renderHome();
+          });
 
-        if (!heroArticle) {
+          dom.opiniSubfilters.appendChild(btn);
+        });
+
+        const hasFilter =
+          state.activeNav !== 'Semua' ||
+          state.activeSubchannel !== 'Semua Opini' ||
+          state.searchQuery.trim() !== '';
+        dom.resetFiltersBtn.classList.toggle('hidden', !hasFilter);
+      }
+
+      function getFilteredItems() {
+        const q = state.searchQuery.trim().toLowerCase();
+        return ITEMS.filter((item) => {
+          const matchNav = state.activeNav === 'Semua' || item.type === state.activeNav;
+          if (!matchNav) return false;
+
+          const matchSub =
+            state.activeSubchannel === 'Semua Opini' || item.subchannel === state.activeSubchannel;
+          if (!matchSub) return false;
+
+          if (!q) return true;
+          const text = [
+            item.title,
+            item.lead,
+            item.type,
+            item.subchannel,
+            ...(item.tags || []),
+            ...(item.paragraphs || [])
+          ]
+            .join(' ')
+            .toLowerCase();
+          return text.includes(q);
+        });
+      }
+
+      function renderHero(filtered) {
+        const isDefault =
+          state.activeNav === 'Semua' &&
+          state.activeSubchannel === 'Semua Opini' &&
+          state.searchQuery.trim() === '';
+
+        const hero = isDefault ? ITEMS.find((i) => i.isHero) || ITEMS[0] : filtered[0];
+        if (!hero) {
           dom.heroSection.innerHTML = '';
           return;
         }
 
-        const badgeLabel = isDefaultFeed
-          ? 'Pilihan Utama Redaksi'
-          : `Sorotan ${state.activeChannel !== 'Semua Kanal' ? state.activeChannel : 'Pencarian'}`;
-
         dom.heroSection.innerHTML = `
-          <div class="rounded-2xl bg-white border border-line p-6 sm:p-8 lg:p-10 shadow-2xs transition-all hover:border-ink/30">
-            <div class="flex flex-wrap items-center gap-2.5 mb-4">
-              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-brick text-white">
-                <span class="w-1.5 h-1.5 rounded-full bg-mustard"></span>
-                ${escapeHtml(badgeLabel)}
+          <div class="rounded-2xl bg-resistance text-white p-6 sm:p-9 border-2 border-resistance shadow-md relative overflow-hidden">
+            <div class="flex flex-wrap items-center gap-2 mb-4">
+              <span class="sharp-badge bg-accentYellow text-resistance font-display font-black text-xs px-3 py-1 uppercase">
+                Fokus Utama Teripang
               </span>
-              <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-paperAlt text-ink border border-line">
-                ${escapeHtml(heroArticle.channel)}
+              <span class="bg-alertRed text-white font-display font-bold text-xs px-2.5 py-1 rounded">
+                ${escapeHtml(hero.type)} &bull; ${escapeHtml(hero.subchannel)}
               </span>
-              <span class="text-xs text-muted">${escapeHtml(heroArticle.date)} &bull; ${escapeHtml(heroArticle.readTime)}</span>
+              <span class="text-xs text-white/75">${escapeHtml(hero.date)} &bull; ${escapeHtml(hero.readTime)}</span>
             </div>
 
-            <h1 class="font-display text-2xl sm:text-4xl lg:text-[2.65rem] font-extrabold text-ink leading-[1.15] tracking-tight mb-4">
-              <button
-                type="button"
-                data-open-article="${escapeHtml(heroArticle.id)}"
-                class="text-left editorial-link focus:outline-none"
-              >
-                ${escapeHtml(heroArticle.title)}
-              </button>
+            <h1 class="font-display text-2xl sm:text-4xl font-black leading-tight mb-3">
+              ${escapeHtml(hero.title)}
             </h1>
 
-            <p class="font-serifBody text-base sm:text-lg lg:text-xl text-muted leading-relaxed max-w-3xl mb-6">
-              ${escapeHtml(heroArticle.lead)}
+            <p class="text-sm sm:text-base text-white/85 max-w-3xl leading-relaxed mb-6">
+              ${escapeHtml(hero.lead)}
             </p>
 
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-5 border-t border-line">
-              <div class="flex items-center gap-3">
-                <div class="w-9 h-9 rounded-full bg-ink text-paper font-display font-bold text-sm flex items-center justify-center shrink-0">
-                  ${escapeHtml(heroArticle.author.charAt(0))}
-                </div>
-                <div>
-                  <p class="text-sm font-bold text-ink">${escapeHtml(heroArticle.author)}</p>
-                  <p class="text-xs text-muted">${escapeHtml(heroArticle.role)}</p>
-                </div>
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-5 border-t border-white/15">
+              <div class="text-xs">
+                <span class="font-bold text-accentYellow">${escapeHtml(hero.author)}</span>
+                <span class="text-white/70"> &mdash; ${escapeHtml(hero.role)}</span>
               </div>
-
               <button
                 type="button"
-                data-open-article="${escapeHtml(heroArticle.id)}"
-                class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-ink text-white text-sm font-semibold hover:bg-brick transition-colors w-full sm:w-auto"
+                data-open-id="${escapeHtml(hero.id)}"
+                class="px-5 py-2.5 rounded-xl bg-accentYellow text-resistance font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider hover:bg-alertRed hover:text-white transition-colors"
               >
-                <span>Baca Esai Lengkap</span>
-                <span aria-hidden="true">&rarr;</span>
+                Baca &amp; Cek 10 Slide &rarr;
               </button>
             </div>
           </div>
         `;
 
-        dom.heroSection.querySelectorAll('[data-open-article]').forEach((el) => {
-          el.addEventListener('click', () => {
-            setView('reader', el.getAttribute('data-open-article'));
-          });
+        dom.heroSection.querySelectorAll('[data-open-id]').forEach((btn) => {
+          btn.addEventListener('click', () => setView('reader', btn.getAttribute('data-open-id')));
         });
       }
 
-      // Render daftar artikel pada feed utama
-      function renderArticleFeed(filteredArticles) {
-        const isDefaultFeed =
-          state.activeChannel === 'Semua Kanal' && state.searchQuery.trim() === '';
-        const heroArticle = isDefaultFeed
-          ? ARTICLES.find((a) => a.isHero) || ARTICLES[0]
-          : filteredArticles[0] || null;
-
-        // Jika default feed, hindari duplikasi persis artikel hero di baris pertama daftar agar terasa variatif,
-        // atau tampilkan semua bila user sedang memfilter/mencari
-        const listArticles = isDefaultFeed
-          ? filteredArticles.filter((a) => a.id !== heroArticle.id)
-          : filteredArticles;
-
-        // Bar status filter/pencarian
-        if (!isDefaultFeed) {
-          dom.activeFilterBar.classList.remove('hidden');
-          const parts = [];
-          if (state.activeChannel !== 'Semua Kanal') {
-            parts.push(`Kanal: <strong>${escapeHtml(state.activeChannel)}</strong>`);
-          }
-          if (state.searchQuery.trim()) {
-            parts.push(`Pencarian: "<strong>${escapeHtml(state.searchQuery.trim())}</strong>"`);
-          }
-          dom.filterSummaryText.innerHTML = `Menampilkan ${filteredArticles.length} tulisan untuk ${parts.join(' &bull; ')}`;
-        } else {
-          dom.activeFilterBar.classList.add('hidden');
-        }
+      function renderHome() {
+        const filtered = getFilteredItems();
+        renderHero(filtered);
 
         dom.feedHeading.textContent =
-          state.activeChannel === 'Semua Kanal'
-            ? 'Tulisan Terbaru'
-            : `Kanal ${state.activeChannel}`;
+          state.activeNav === 'Semua' ? 'Wacana & Program Teripang' : `Kanal ${state.activeNav}`;
+        dom.feedCount.textContent = `${filtered.length} Konten`;
 
-        const totalShown = isDefaultFeed ? listArticles.length + 1 : filteredArticles.length;
-        dom.feedCount.textContent = `${totalShown} Tulisan`;
-
-        dom.articleList.innerHTML = '';
-
-        if (filteredArticles.length === 0) {
+        dom.contentFeed.innerHTML = '';
+        if (filtered.length === 0) {
           dom.emptyState.classList.remove('hidden');
           return;
         }
-
         dom.emptyState.classList.add('hidden');
 
-        listArticles.forEach((article) => {
-          const item = document.createElement('div');
-          item.className = 'py-6 first:pt-2 group';
-          item.innerHTML = `
-            <div class="flex flex-wrap items-center gap-2 text-xs mb-2">
-              <span class="font-bold uppercase tracking-wider text-brick">${escapeHtml(article.channel)}</span>
-              <span class="text-muted">&bull;</span>
-              <span class="text-muted">${escapeHtml(article.date)}</span>
-              <span class="text-muted">&bull;</span>
-              <span class="text-muted">${escapeHtml(article.readTime)}</span>
+        filtered.forEach((item) => {
+          const card = document.createElement('div');
+          card.className = 'rounded-2xl bg-white border-2 border-line hover:border-resistance p-5 sm:p-6 transition-all';
+          card.innerHTML = `
+            <div class="flex flex-wrap items-center gap-2 text-xs mb-2.5">
+              <span class="font-display font-extrabold uppercase px-2.5 py-0.5 rounded bg-resistance text-white">
+                ${escapeHtml(item.type)}
+              </span>
+              <span class="font-bold text-alertRed">${escapeHtml(item.subchannel)}</span>
+              <span class="text-muted">&bull; ${escapeHtml(item.readTime)}</span>
             </div>
 
-            <h3 class="font-display text-xl sm:text-2xl font-bold text-ink leading-snug mb-2">
-              <button
-                type="button"
-                data-open-article="${escapeHtml(article.id)}"
-                class="text-left editorial-link focus:outline-none"
-              >
-                ${escapeHtml(article.title)}
+            <h3 class="font-display text-lg sm:text-2xl font-extrabold text-resistance leading-snug mb-2">
+              <button type="button" data-open-id="${escapeHtml(item.id)}" class="text-left hover:text-alertRed transition-colors">
+                ${escapeHtml(item.title)}
               </button>
             </h3>
 
-            <p class="font-serifBody text-base sm:text-[1.0625rem] text-muted leading-relaxed mb-3.5">
-              ${escapeHtml(article.lead)}
+            <p class="text-sm text-muted leading-relaxed mb-4">
+              ${escapeHtml(item.lead)}
             </p>
 
-            <div class="flex items-center justify-between gap-3">
-              <span class="text-xs font-semibold text-ink/80">
-                Oleh <span class="text-ink">${escapeHtml(article.author)}</span>
-              </span>
-              <button
-                type="button"
-                data-open-article="${escapeHtml(article.id)}"
-                class="text-xs font-bold text-brick hover:text-brickDark inline-flex items-center gap-1 transition-colors"
-              >
-                <span>Baca</span>
-                <span aria-hidden="true">&rarr;</span>
-              </button>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-line/80">
+              <span class="text-xs font-semibold text-ink">${escapeHtml(item.author)} &bull; ${escapeHtml(item.date)}</span>
+              <div class="flex items-center gap-2">
+                <button
+                  type="button"
+                  data-open-slides="${escapeHtml(item.id)}"
+                  class="text-xs font-display font-extrabold uppercase px-3 py-1.5 rounded-lg bg-accentYellow text-resistance hover:bg-accentYellowDark transition-colors"
+                >
+                  10 Slide
+                </button>
+                <button
+                  type="button"
+                  data-open-id="${escapeHtml(item.id)}"
+                  class="text-xs font-display font-extrabold uppercase px-3.5 py-1.5 rounded-lg bg-resistance text-white hover:bg-alertRed transition-colors"
+                >
+                  Buka &rarr;
+                </button>
+              </div>
             </div>
           `;
 
-          item.querySelectorAll('[data-open-article]').forEach((btn) => {
-            btn.addEventListener('click', () => {
-              setView('reader', btn.getAttribute('data-open-article'));
+          card.querySelectorAll('[data-open-id]').forEach((b) => {
+            b.addEventListener('click', () => setView('reader', b.getAttribute('data-open-id')));
+          });
+
+          card.querySelectorAll('[data-open-slides]').forEach((b) => {
+            b.addEventListener('click', () => {
+              setView('reader', b.getAttribute('data-open-slides'));
+              state.readerMode = 'slides';
+              renderReader(b.getAttribute('data-open-slides'));
             });
           });
 
-          dom.articleList.appendChild(item);
+          dom.contentFeed.appendChild(card);
         });
       }
 
-      // Render daftar Terpopuler di sidebar
-      function renderPopularSidebar() {
-        const popularItems = [...ARTICLES]
-          .sort((a, b) => (a.popularRank || 99) - (b.popularRank || 99))
-          .slice(0, 5);
-
-        dom.popularList.innerHTML = '';
-
-        popularItems.forEach((article, idx) => {
+      function renderRadarSidebar() {
+        dom.radarList.innerHTML = '';
+        RADAR_TOPICS.forEach((topic) => {
           const li = document.createElement('li');
-          li.className = 'flex items-start gap-3.5 pb-3.5 last:pb-0 border-b last:border-b-0 border-line/80';
           li.innerHTML = `
-            <span class="font-display font-extrabold text-2xl sm:text-3xl leading-none text-brick/85 select-none w-6 shrink-0">
-              ${idx + 1}
-            </span>
-            <div class="min-w-0">
-              <span class="block text-[11px] font-bold uppercase tracking-wider text-muted mb-0.5">
-                ${escapeHtml(article.channel)}
-              </span>
-              <button
-                type="button"
-                data-open-article="${escapeHtml(article.id)}"
-                class="text-left font-display font-bold text-sm sm:text-[0.95rem] leading-snug text-ink hover:text-brick transition-colors"
-              >
-                ${escapeHtml(article.title)}
-              </button>
-            </div>
+            <button
+              type="button"
+              class="w-full text-left flex items-center justify-between gap-2 py-1.5 px-2.5 rounded-lg bg-white/10 hover:bg-accentYellow hover:text-resistance font-semibold text-xs sm:text-sm transition-colors"
+            >
+              <span>${escapeHtml(topic.label)}</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
           `;
-
-          li.querySelector('[data-open-article]').addEventListener('click', () => {
-            setView('reader', article.id);
+          li.querySelector('button').addEventListener('click', () => {
+            state.searchQuery = topic.query;
+            dom.searchInput.value = topic.query;
+            dom.clearSearchBtn.classList.remove('hidden');
+            setView('home');
+            renderSubfilters();
+            renderHome();
           });
-
-          dom.popularList.appendChild(li);
+          dom.radarList.appendChild(li);
         });
       }
 
-      // Render Kutipan Pilihan (Quote Card)
-      function renderQuoteCard() {
-        const total = QUOTES.length;
-        const safeIndex = ((state.quoteIndex % total) + total) % total;
-        state.quoteIndex = safeIndex;
-
-        const current = QUOTES[safeIndex];
-        dom.quoteText.textContent = `“${current.text}”`;
-        dom.quoteAuthor.textContent = `— ${current.author}`;
-        dom.quoteIndexBadge.textContent = `${safeIndex + 1} / ${total}`;
+      function renderQuote() {
+        const idx = ((state.quoteIndex % QUOTES.length) + QUOTES.length) % QUOTES.length;
+        state.quoteIndex = idx;
+        dom.quoteText.textContent = `“${QUOTES[idx].text}”`;
+        dom.quoteAuthor.textContent = `— ${QUOTES[idx].author}`;
+        dom.quoteIndexBadge.textContent = `${idx + 1} / ${QUOTES.length}`;
       }
 
-      // Render Halaman Baca Artikel Lengkap
-      function renderReaderView(articleId) {
-        const article = ARTICLES.find((a) => a.id === articleId) || ARTICLES[0];
-        state.selectedArticleId = article.id;
+      function renderSlide(article) {
+        const slides = article.slides || [];
+        if (slides.length === 0) return;
+
+        const idx = ((state.slideIndex % slides.length) + slides.length) % slides.length;
+        state.slideIndex = idx;
+        const s = slides[idx];
+
+        dom.slideCounterLabel.textContent = `Slide ${idx + 1} / ${slides.length}`;
+        const isFirst = idx === 0;
+        const isLast = idx === slides.length - 1;
+        const badgeBg = isFirst ? 'bg-alertRed text-white' : isLast ? 'bg-resistance text-accentYellow' : 'bg-accentYellow text-resistance';
+
+        dom.slideCard.innerHTML = `
+          <div>
+            <span class="inline-block font-display font-black text-xs uppercase tracking-wider px-3 py-1 rounded ${badgeBg} mb-4">
+              ${escapeHtml(s.tag)}
+            </span>
+            <h3 class="font-display text-xl sm:text-2xl font-black text-resistance mb-3">
+              ${escapeHtml(s.heading)}
+            </h3>
+            <p class="text-base text-ink leading-relaxed">
+              ${escapeHtml(s.body)}
+            </p>
+          </div>
+          <div class="pt-4 mt-6 border-t border-line flex items-center justify-between text-xs text-muted font-semibold">
+            <span>TERIPANG • LITERASI PANGAN</span>
+            <span>${escapeHtml(article.subchannel)}</span>
+          </div>
+        `;
+
+        dom.slideDots.innerHTML = '';
+        slides.forEach((_, dIdx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.textContent = String(dIdx + 1);
+          dot.className =
+            dIdx === idx
+              ? 'w-6 h-6 rounded text-[11px] font-display font-black bg-resistance text-white'
+              : 'w-6 h-6 rounded text-[11px] font-bold bg-paperAlt text-ink hover:bg-line';
+          dot.addEventListener('click', () => {
+            state.slideIndex = dIdx;
+            renderSlide(article);
+          });
+          dom.slideDots.appendChild(dot);
+        });
+      }
+
+      function renderReader(id) {
+        const article = ITEMS.find((i) => i.id === id) || ITEMS[0];
+        state.selectedId = article.id;
 
         dom.readerMetaTop.innerHTML = `
-          <span class="font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brick text-white text-xs">
-            ${escapeHtml(article.channel)}
-          </span>
-          <span class="text-muted font-medium">${escapeHtml(article.date)}</span>
-          <span class="text-muted">&bull;</span>
-          <span class="text-muted font-medium">${escapeHtml(article.readTime)}</span>
+          <span class="font-display font-extrabold uppercase px-3 py-1 rounded bg-resistance text-white">${escapeHtml(article.type)}</span>
+          <span class="font-display font-extrabold uppercase px-3 py-1 rounded bg-accentYellow text-resistance">${escapeHtml(article.subchannel)}</span>
+          <span class="text-muted font-semibold">${escapeHtml(article.date)} &bull; ${escapeHtml(article.readTime)}</span>
         `;
 
         dom.readerTitle.textContent = article.title;
         dom.readerLead.textContent = article.lead;
-
         dom.readerAuthorBox.innerHTML = `
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-ink text-paper font-display font-bold flex items-center justify-center">
-              ${escapeHtml(article.author.charAt(0))}
-            </div>
-            <div>
-              <p class="text-sm font-bold text-ink">${escapeHtml(article.author)}</p>
-              <p class="text-xs text-muted">${escapeHtml(article.role)}</p>
-            </div>
+          <div>
+            <p class="text-sm font-display font-extrabold text-resistance">${escapeHtml(article.author)}</p>
+            <p class="text-xs text-muted">${escapeHtml(article.role)}</p>
           </div>
           <div class="flex flex-wrap gap-1.5">
             ${(article.tags || [])
-              .slice(0, 3)
-              .map(
-                (tag) =>
-                  `<span class="text-xs px-2.5 py-1 rounded-md bg-paperAlt text-muted font-medium">#${escapeHtml(tag)}</span>`
-              )
+              .map((t) => `<span class="text-xs font-semibold px-2.5 py-1 rounded bg-paperAlt text-resistance">#${escapeHtml(t)}</span>`)
               .join('')}
           </div>
         `;
 
-        // Bangun paragraf esai + sisipan kutipan blok bernuansa editorial di tengah
-        dom.readerBody.innerHTML = '';
-        const midPoint = Math.floor(article.paragraphs.length / 2);
+        const isSlides = state.readerMode === 'slides';
+        dom.readerBody.classList.toggle('hidden', isSlides);
+        dom.readerSlidesView.classList.toggle('hidden', !isSlides);
 
+        dom.modeFullBtn.className = !isSlides
+          ? 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-resistance text-white transition-colors'
+          : 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-white text-resistance hover:bg-paperAlt transition-colors';
+
+        dom.modeSlidesBtn.className = isSlides
+          ? 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-alertRed text-white transition-colors'
+          : 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-accentYellow text-resistance hover:bg-alertRed hover:text-white transition-colors';
+
+        dom.readerBody.innerHTML = '';
         article.paragraphs.forEach((para, idx) => {
           const p = document.createElement('p');
-          if (idx === 0) {
-            p.className = 'lead-dropcap';
-          }
+          if (idx === 0) p.className = 'lead-dropcap';
           p.textContent = para;
           dom.readerBody.appendChild(p);
-
-          if (idx === midPoint && article.paragraphs.length >= 4) {
-            const bq = document.createElement('blockquote');
-            bq.textContent = `“${article.lead}”`;
-            dom.readerBody.appendChild(bq);
-          }
         });
 
-        // Rekomendasi artikel terkait (prioritaskan kanal yang sama, lalu sisanya)
-        const others = ARTICLES.filter((a) => a.id !== article.id);
-        const sameChannel = others.filter((a) => a.channel === article.channel);
-        const diffChannel = others.filter((a) => a.channel !== article.channel);
-        const related = [...sameChannel, ...diffChannel].slice(0, 3);
+        renderSlide(article);
 
-        dom.relatedArticlesGrid.innerHTML = '';
-        related.forEach((rel) => {
-          const card = document.createElement('div');
-          card.className =
-            'rounded-2xl bg-white border border-line p-5 flex flex-col justify-between hover:border-brick/50 transition-colors';
-          card.innerHTML = `
+        const others = ITEMS.filter((i) => i.id !== article.id).slice(0, 3);
+        dom.relatedItemsGrid.innerHTML = '';
+        others.forEach((rel) => {
+          const c = document.createElement('div');
+          c.className = 'rounded-2xl bg-white border-2 border-line hover:border-resistance p-5 flex flex-col justify-between';
+          c.innerHTML = `
             <div>
-              <span class="text-[11px] font-bold uppercase tracking-wider text-brick block mb-1.5">
-                ${escapeHtml(rel.channel)} &bull; ${escapeHtml(rel.readTime)}
-              </span>
-              <h3 class="font-display font-bold text-lg text-ink leading-snug mb-2">
-                <button
-                  type="button"
-                  data-open-article="${escapeHtml(rel.id)}"
-                  class="text-left editorial-link focus:outline-none"
-                >
-                  ${escapeHtml(rel.title)}
-                </button>
-              </h3>
-              <p class="text-sm text-muted line-clamp-3 leading-relaxed mb-4">
-                ${escapeHtml(rel.lead)}
-              </p>
+              <span class="text-[11px] font-display font-extrabold uppercase text-alertRed block mb-1">${escapeHtml(rel.type)} &bull; ${escapeHtml(rel.subchannel)}</span>
+              <h3 class="font-display font-extrabold text-base text-resistance mb-2">${escapeHtml(rel.title)}</h3>
+              <p class="text-xs text-muted leading-relaxed mb-4">${escapeHtml(rel.lead)}</p>
             </div>
-            <div class="pt-3 border-t border-line/70 flex items-center justify-between text-xs">
-              <span class="font-semibold text-ink/80">${escapeHtml(rel.author)}</span>
-              <button
-                type="button"
-                data-open-article="${escapeHtml(rel.id)}"
-                class="font-bold text-brick hover:text-brickDark"
-              >
-                Baca &rarr;
-              </button>
-            </div>
+            <button type="button" data-open-id="${escapeHtml(rel.id)}" class="text-left text-xs font-display font-extrabold uppercase text-resistance hover:text-alertRed">
+              Baca Selengkapnya &rarr;
+            </button>
           `;
-
-          card.querySelectorAll('[data-open-article]').forEach((btn) => {
-            btn.addEventListener('click', () => {
-              setView('reader', rel.id);
-            });
-          });
-
-          dom.relatedArticlesGrid.appendChild(card);
+          c.querySelector('[data-open-id]').addEventListener('click', () => setView('reader', rel.id));
+          dom.relatedItemsGrid.appendChild(c);
         });
       }
 
-      // Menyalin tautan artikel ke clipboard (dengan fallback aman dalam iframe)
-      function copyCurrentArticleLink() {
-        const article = ARTICLES.find((a) => a.id === state.selectedArticleId) || ARTICLES[0];
-        const shareText = `${article.title} — Literasi Pangan`;
-        const shareUrl = `${window.location.origin}${window.location.pathname}#artikel-${encodeURIComponent(article.id)}`;
-        const payload = `${shareText}\n${shareUrl}`;
-
-        try {
-          const helper = document.createElement('textarea');
-          helper.value = payload;
-          helper.setAttribute('readonly', '');
-          helper.style.position = 'fixed';
-          helper.style.opacity = '0';
-          document.body.appendChild(helper);
-          helper.select();
-          document.execCommand('copy');
-          document.body.removeChild(helper);
-          showToast('Tautan esai berhasil disalin ke papan klip.', 'success');
-        } catch (err) {
-          showToast('Tautan siap dibagikan: ' + shareUrl, 'info');
-        }
-      }
-
-      // Render seluruh konten beranda
-      function renderHomeContent() {
-        const filtered = getFilteredArticles();
-        renderHero(filtered);
-        renderArticleFeed(filtered);
-      }
-
-      // Reset seluruh filter dan pencarian
-      function resetAllFilters() {
-        state.activeChannel = 'Semua Kanal';
-        state.searchQuery = '';
-        dom.searchInput.value = '';
-        dom.clearSearchBtn.classList.add('hidden');
-        renderChannelNavigation();
-        renderHomeContent();
-      }
-
-      // Pasang seluruh event listener
       function bindEvents() {
         dom.brandHomeBtn.addEventListener('click', () => {
-          resetAllFilters();
+          state.activeNav = 'Semua';
+          state.activeSubchannel = 'Semua Opini';
+          state.searchQuery = '';
+          dom.searchInput.value = '';
+          dom.clearSearchBtn.classList.add('hidden');
           setView('home');
+          renderSubfilters();
+          renderHome();
         });
 
-        dom.aboutNavBtn.addEventListener('click', () => {
-          setView('about');
+        dom.ctaKirimBtn.addEventListener('click', () => setView('about'));
+        dom.sidebarAboutBtn.addEventListener('click', () => setView('about'));
+        dom.footerCollabBtn.addEventListener('click', () => setView('about'));
+        dom.aboutBackBtn.addEventListener('click', () => setView('home'));
+        dom.backToListBtn.addEventListener('click', () => setView('home'));
+
+        document.querySelectorAll('[data-footer-nav]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = btn.getAttribute('data-footer-nav');
+            if (target === 'Tentang') {
+              setView('about');
+            } else {
+              state.activeNav = target;
+              state.activeSubchannel = 'Semua Opini';
+              setView('home');
+              renderSubfilters();
+              renderHome();
+            }
+          });
         });
 
-        dom.footerAboutBtn.addEventListener('click', () => {
-          setView('about');
+        dom.modeFullBtn.addEventListener('click', () => {
+          state.readerMode = 'full';
+          renderReader(state.selectedId);
         });
 
-        dom.aboutBackBtn.addEventListener('click', () => {
-          setView('home');
-          renderChannelNavigation();
+        dom.modeSlidesBtn.addEventListener('click', () => {
+          state.readerMode = 'slides';
+          renderReader(state.selectedId);
         });
 
-        dom.backToListBtn.addEventListener('click', () => {
-          setView('home');
-          renderChannelNavigation();
+        dom.prevSlideBtn.addEventListener('click', () => {
+          state.slideIndex -= 1;
+          const art = ITEMS.find((i) => i.id === state.selectedId) || ITEMS[0];
+          renderSlide(art);
         });
 
-        dom.shareArticleBtn.addEventListener('click', copyCurrentArticleLink);
-        dom.shareArticleBottomBtn.addEventListener('click', copyCurrentArticleLink);
+        dom.nextSlideBtn.addEventListener('click', () => {
+          state.slideIndex += 1;
+          const art = ITEMS.find((i) => i.id === state.selectedId) || ITEMS[0];
+          renderSlide(art);
+        });
+
+        dom.shareArticleBtn.addEventListener('click', () => {
+          const url = `${window.location.origin}${window.location.pathname}#teripang-${encodeURIComponent(state.selectedId || '')}`;
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = url;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast('Tautan wacana Teripang disalin.');
+          } catch (_) {
+            showToast('Tautan: ' + url);
+          }
+        });
 
         dom.searchInput.addEventListener('input', (e) => {
           state.searchQuery = e.target.value || '';
           dom.clearSearchBtn.classList.toggle('hidden', state.searchQuery.length === 0);
-          if (state.activeView !== 'home') {
-            setView('home');
-            renderChannelNavigation();
-          }
-          renderHomeContent();
+          if (state.activeView !== 'home') setView('home');
+          renderHome();
         });
 
         dom.clearSearchBtn.addEventListener('click', () => {
           state.searchQuery = '';
           dom.searchInput.value = '';
           dom.clearSearchBtn.classList.add('hidden');
-          renderHomeContent();
-          dom.searchInput.focus();
+          renderHome();
         });
 
-        dom.resetFiltersBtn.addEventListener('click', resetAllFilters);
-        dom.emptyResetBtn.addEventListener('click', resetAllFilters);
+        const resetAll = () => {
+          state.activeNav = 'Semua';
+          state.activeSubchannel = 'Semua Opini';
+          state.searchQuery = '';
+          dom.searchInput.value = '';
+          dom.clearSearchBtn.classList.add('hidden');
+          renderMainNav();
+          renderSubfilters();
+          renderHome();
+        };
+
+        dom.resetFiltersBtn.addEventListener('click', resetAll);
+        dom.emptyResetBtn.addEventListener('click', resetAll);
 
         dom.prevQuoteBtn.addEventListener('click', () => {
           state.quoteIndex -= 1;
-          renderQuoteCard();
+          renderQuote();
         });
 
         dom.nextQuoteBtn.addEventListener('click', () => {
           state.quoteIndex += 1;
-          renderQuoteCard();
+          renderQuote();
+        });
+
+        dom.pitchForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('pitch-name').value.trim();
+          const ch = document.getElementById('pitch-channel').value;
+          const idea = document.getElementById('pitch-idea').value.trim();
+          if (!name || !idea) return;
+          showToast(`Draf untuk kanal "${ch}" atas nama ${name} siap dikirim ke redaksi.`);
+          dom.pitchForm.reset();
         });
       }
 
-      // Inisialisasi aplikasi saat halaman dimuat
       window.addEventListener('DOMContentLoaded', () => {
-        if (dom.currentYear) {
-          dom.currentYear.textContent = String(new Date().getFullYear());
-        }
+        if (dom.currentYear) dom.currentYear.textContent = String(new Date().getFullYear());
         bindEvents();
-        renderChannelNavigation();
-        renderPopularSidebar();
-        renderQuoteCard();
-        renderHomeContent();
+        renderMainNav();
+        renderSubfilters();
+        renderRadarSidebar();
+        renderQuote();
+        renderHome();
       });
     })();
   </script>
