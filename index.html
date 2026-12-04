@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Teripang (Literasi Pangan) — Dari Pangan, Lahir Kesadaran</title>
 
-  <!-- Google Fonts: Montserrat & Poppins -->
+  <!-- Google Fonts: Poppins & Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -87,18 +87,6 @@
       color: #D91E2A;
     }
 
-    .essay-prose blockquote {
-      border-left: 4px solid #D91E2A;
-      background-color: #FACC15;
-      padding: 1rem 1.25rem;
-      margin: 1.75rem 0;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 1.05rem;
-      line-height: 1.65;
-      color: #0F2C59;
-    }
-
     .sharp-badge {
       clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
     }
@@ -124,7 +112,6 @@
   <!-- HEADER & NAVIGASI -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b-2 border-resistance">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Baris Atas: Logo Tajam + Brand + Pencarian + Tautan Instagram -->
       <div class="py-3.5 flex flex-col md:flex-row md:items-center md:justify-between gap-3 border-b border-line">
         <button
           id="brand-home-btn"
@@ -132,21 +119,40 @@
           class="text-left group focus:outline-none inline-flex items-center gap-3 w-fit"
           title="Beranda Teripang (Literasi Pangan)"
         >
-          <!-- Logo SVG: Buku, Daun, L & P tajam ke atas dan ke bawah -->
-          <svg
-            class="w-11 h-11 shrink-0 transition-transform duration-200 group-hover:scale-105"
-            viewBox="0 0 64 64"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true"
-          >
-            <polygon points="32,2 56,20 48,32 56,44 32,62 8,44 16,32 8,20" fill="#0F2C59" />
-            <path d="M18 39L32 34L46 39V47L32 42L18 47V39Z" fill="#FFFFFF" />
-            <path d="M32 10C41 15 44 23 32 32C20 23 23 15 32 10Z" fill="#FACC15" />
-            <path d="M32 13V32" stroke="#D91E2A" stroke-width="2" stroke-linecap="round" />
-            <path d="M21 21V31H28" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="square" />
-            <path d="M37 31V21H43C45.2 21 46.5 22.3 46.5 24.2C46.5 26.1 45.2 27.4 43 27.4H37" stroke="#D91E2A" stroke-width="2.6" stroke-linecap="square" />
-          </svg>
+          <!-- Logo Resmi Teripang (sesuai LOGO TRIPANG-01) -->
+          <div class="w-11 h-11 shrink-0 rounded-xl bg-white border-2 border-resistance/15 flex items-center justify-center p-1.5 shadow-xs transition-transform duration-200 group-hover:scale-105">
+            <svg
+              class="w-full h-full"
+              viewBox="0 0 100 100"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <!-- Bentuk daun/lengkungan luar ke tangkai bawah kiri -->
+              <path
+                d="M27 81 V43 C27 25 39 18 57 18 H72 V44 C72 57 63 63 53 63 C43 63 38 56 38 48 C38 40 44 34 52 33"
+                stroke="#14376D"
+                stroke-width="6.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <!-- Garis mendatar tengah -->
+              <path
+                d="M39 71 H72"
+                stroke="#14376D"
+                stroke-width="6.5"
+                stroke-linecap="round"
+              />
+              <!-- Garis mendatar bawah menyambung lengkung kiri -->
+              <path
+                d="M27 81 C31 79 36 78 43 78 H72"
+                stroke="#14376D"
+                stroke-width="6.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
 
           <div>
             <div class="flex items-center gap-2">
@@ -164,13 +170,12 @@
         </button>
 
         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full md:w-auto">
-          <!-- Kotak Pencarian Cepat -->
           <div class="relative w-full sm:w-64">
             <label for="search-input" class="sr-only">Cari esai atau topik pangan</label>
             <input
               id="search-input"
               type="search"
-              placeholder="Cari MBG, udang, algoritma, ngopi..."
+              placeholder="Cari MBG, udang, air, Sen, Jawa..."
               class="w-full rounded-lg bg-paperAlt border-2 border-line pl-9 pr-8 py-2 text-xs sm:text-sm text-ink placeholder:text-muted/80 focus:outline-none focus:border-resistance focus:bg-white transition-colors"
             />
             <svg
@@ -194,31 +199,25 @@
             </button>
           </div>
 
-          <!-- Tombol Tautan Langsung Instagram @literasipangan -->
           <a
             href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg bg-resistance text-white font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRed transition-colors shrink-0"
           >
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm4.25 3.25a5.25 5.25 0 1 1 0 10.5 5.25 5.25 0 0 1 0-10.5Zm0 1.5a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5Zm5.5-2.125a1.125 1.125 0 1 1 0 2.25 1.125 1.125 0 0 1 0-2.25Z" />
-            </svg>
             <span>@literasipangan</span>
           </a>
         </div>
       </div>
 
-      <!-- Baris Bawah: Navigasi Kanal -->
       <nav aria-label="Navigasi Utama Teripang" class="flex items-center justify-between gap-2 py-2.5 overflow-x-auto no-scrollbar">
         <div id="main-nav" class="flex items-center gap-1.5 shrink-0"></div>
-
         <button
-          id="cta-kirim-btn"
+          id="cta-tentang-btn"
           type="button"
           class="shrink-0 text-xs font-display font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-lg bg-accentYellow text-resistance border border-resistance hover:bg-alertRed hover:text-white hover:border-alertRed transition-colors"
         >
-          Kirim Opini &amp; Kolaborasi
+          Tentang Teripang
         </button>
       </nav>
     </div>
@@ -226,14 +225,12 @@
 
   <!-- KONTEN UTAMA -->
   <main id="app-root" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-    <!-- TAMPILAN BERANDA / KANAL -->
+    <!-- BERANDA / DAFTAR ESAI -->
     <div id="home-view">
-      <!-- Hero Section Provokatif -->
       <section id="hero-section" aria-label="Esai Pilihan Utama" class="mb-10"></section>
 
-      <!-- Sub-filter Kanal Opini -->
-      <div id="subchannel-bar" class="mb-6 flex flex-wrap items-center justify-between gap-3 bg-paperAlt border border-line rounded-xl p-3">
-        <div class="flex items-center gap-1.5 flex-wrap" id="opini-subfilters"></div>
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3 bg-paperAlt border border-line rounded-xl p-3">
+        <div class="flex items-center gap-1.5 flex-wrap" id="rubric-filters"></div>
         <button
           id="reset-filters-btn"
           type="button"
@@ -243,25 +240,23 @@
         </button>
       </div>
 
-      <!-- Grid Utama: Feed Esai & Konten + Sidebar -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
-        <section aria-label="Daftar Esai dan Tulisan Teripang" class="lg:col-span-8">
+        <section aria-label="Daftar Esai Teripang" class="lg:col-span-8">
           <div class="flex items-baseline justify-between border-b-2 border-resistance pb-2.5 mb-6">
             <h2 id="feed-heading" class="font-display text-xl sm:text-2xl font-extrabold text-resistance uppercase tracking-tight">
-              Esai &amp; Wacana Terkini
+              Kumpulan Esai Teripang
             </h2>
             <span id="feed-count" class="text-xs font-bold text-alertRed uppercase tracking-wider"></span>
           </div>
 
           <div id="content-feed" class="space-y-6"></div>
 
-          <!-- Empty State -->
           <div id="empty-state" class="hidden text-center py-14 px-6 rounded-2xl bg-paperAlt border-2 border-dashed border-resistance/40 my-6">
             <p class="font-display text-xl font-extrabold text-resistance mb-2">
-              Belum ada esai untuk kata kunci tersebut.
+              Tidak ada esai yang cocok dengan kata kunci tersebut.
             </p>
             <p class="text-sm text-muted max-w-md mx-auto mb-5">
-              Coba cari kata lain seperti <em>MBG</em>, <em>udang</em>, <em>algoritma</em>, <em>ngopi</em>, <em>Amartya Sen</em>, atau <em>kosmologi</em>.
+              Coba cari kata seperti <em>MBG</em>, <em>udang</em>, <em>algoritma</em>, <em>air</em>, <em>gastrodiplomasi</em>, <em>Amartya Sen</em>, atau <em>kosmologi Jawa</em>.
             </p>
             <button
               id="empty-reset-btn"
@@ -273,21 +268,19 @@
           </div>
         </section>
 
-        <!-- Sidebar -->
         <aside aria-label="Kolom Pendukung" class="lg:col-span-4 space-y-8 lg:sticky lg:top-28">
-          <!-- Kartu Tautan Instagram @literasipangan -->
           <div class="rounded-2xl bg-white border-2 border-resistance p-6 shadow-sm">
             <div class="flex items-center justify-between mb-3">
               <span class="sharp-badge bg-accentYellow text-resistance font-display font-black text-[11px] uppercase px-2.5 py-0.5">
-                Kanal Instagram Resmi
+                Instagram Resmi
               </span>
               <span class="text-xs font-bold text-alertRed">@literasipangan</span>
             </div>
             <h2 class="font-display text-lg font-black text-resistance mb-2">
-              Ikuti Diskusi &amp; Serial Visual di Instagram
+              Ikuti @literasipangan
             </h2>
             <p class="text-xs sm:text-sm text-muted leading-relaxed mb-4">
-              Baca unggahan serial, kutipan tajam, serta pembaruan isu pangan dan pertanian langsung di akun Instagram <strong>@literasipangan</strong>.
+              Akses pembaruan konten dan diskusi seputar pangan, pertanian, geopolitik, dan budaya konsumsi di Instagram resmi Teripang.
             </p>
             <a
               href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
@@ -295,42 +288,37 @@
               rel="noopener noreferrer"
               class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-alertRed text-white font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRedDark transition-colors"
             >
-              <span>Buka Instagram @literasipangan</span>
+              <span>Buka @literasipangan</span>
               <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
 
-          <!-- Radar Isu Pangan -->
           <div class="rounded-2xl bg-resistance text-white p-6 border-2 border-resistance shadow-sm">
             <div class="flex items-center justify-between border-b border-white/15 pb-3 mb-4">
               <h2 class="font-display text-base font-extrabold uppercase tracking-wider text-accentYellow">
-                Radar Isu Pangan
+                Indeks Topik Esai
               </h2>
               <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-alertRed text-white uppercase">
-                Faktual &bull; Tajam
+                9 Esai
               </span>
             </div>
             <ul id="radar-list" class="space-y-2.5 text-sm"></ul>
           </div>
 
-          <!-- Kutipan Provokatif / Manifesto -->
           <div class="rounded-2xl bg-paperAlt border-2 border-resistance p-6">
             <div class="flex items-center justify-between mb-3">
               <span class="text-[11px] font-display font-extrabold uppercase tracking-widest bg-alertRed text-white px-2.5 py-0.5 rounded">
                 Seruan Pangan
               </span>
-              <span id="quote-index-badge" class="text-xs text-resistance font-mono font-bold">1 / 5</span>
+              <span id="quote-index-badge" class="text-xs text-resistance font-mono font-bold">1 / 6</span>
             </div>
-
             <blockquote id="quote-text" class="font-display font-bold text-base sm:text-lg leading-snug text-resistance mb-4"></blockquote>
-
             <div class="flex items-center justify-between pt-3 border-t border-line gap-2">
               <p id="quote-author" class="text-xs text-muted font-semibold"></p>
               <div class="flex items-center gap-1.5 shrink-0">
                 <button
                   id="prev-quote-btn"
                   type="button"
-                  title="Kutipan sebelumnya"
                   class="px-2.5 py-1 rounded-md bg-white border border-line hover:border-resistance text-xs font-bold text-resistance transition-colors"
                 >
                   &larr;
@@ -338,7 +326,6 @@
                 <button
                   id="next-quote-btn"
                   type="button"
-                  title="Ganti seruan"
                   class="px-3 py-1 rounded-md bg-accentYellow border border-resistance hover:bg-alertRed hover:text-white hover:border-alertRed text-xs font-display font-extrabold text-resistance transition-colors"
                 >
                   Ganti
@@ -350,7 +337,7 @@
       </div>
     </div>
 
-    <!-- TAMPILAN BACA ESAI (MODE PENUH & MODE 10 SLIDE) -->
+    <!-- HALAMAN BACA ESAI -->
     <article id="reader-view" class="hidden">
       <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
         <button
@@ -393,28 +380,23 @@
       <div class="reader-measure mx-auto">
         <div id="reader-meta-top" class="flex flex-wrap items-center gap-2 text-xs mb-4"></div>
 
-        <h1 id="reader-title" class="font-display text-2xl sm:text-4xl font-black leading-[1.15] tracking-tight text-resistance mb-4"></h1>
+        <h1 id="reader-title" class="font-display text-2xl sm:text-4xl font-black leading-[1.15] tracking-tight text-resistance mb-3"></h1>
 
-        <p id="reader-lead" class="text-base sm:text-lg font-medium text-muted leading-relaxed mb-6 pb-6 border-b-2 border-resistance"></p>
+        <p id="reader-subtitle" class="text-sm sm:text-base font-semibold text-alertRed mb-6 pb-6 border-b-2 border-resistance"></p>
 
         <div id="reader-author-box" class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-line"></div>
 
         <!-- Mode Esai Penuh -->
-        <div id="reader-body" class="essay-prose"></div>
-
-        <!-- Daftar Referensi Esai -->
-        <div id="reader-references-box" class="hidden mt-8 pt-6 border-t border-line bg-paperAlt rounded-2xl p-5 sm:p-6">
-          <h3 class="font-display text-xs font-extrabold uppercase tracking-wider text-resistance mb-3">
-            Referensi &amp; Sumber Kajian
-          </h3>
-          <ul id="reader-references-list" class="space-y-2 text-xs text-muted leading-relaxed break-words"></ul>
+        <div id="reader-body">
+          <div id="reader-paragraphs" class="essay-prose"></div>
+          <div id="reader-references" class="mt-8 pt-6 border-t-2 border-resistance bg-paperAlt rounded-2xl p-5 sm:p-6"></div>
         </div>
 
-        <!-- Mode Ringkasan 10 Slide -->
+        <!-- Mode 10 Slide -->
         <div id="reader-slides-view" class="hidden space-y-5">
           <div class="flex items-center justify-between bg-resistance text-white px-4 py-3 rounded-xl">
             <span class="text-xs font-display font-extrabold uppercase tracking-wider text-accentYellow">
-              Ringkasan Kurasi 10 Slide
+              Ringkasan 10 Slide
             </span>
             <span id="slide-counter-label" class="text-xs font-mono font-bold">Slide 1 / 10</span>
           </div>
@@ -442,11 +424,10 @@
           </div>
         </div>
 
-        <!-- Kotak Tautan ke Instagram @literasipangan di akhir esai -->
         <div class="mt-10 pt-6 border-t border-line flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-resistanceSoft border-2 border-resistance/20 p-5 rounded-2xl">
           <div>
-            <p class="text-xs font-display font-extrabold uppercase tracking-wider text-alertRed">Lanjutkan Diskusi di Instagram</p>
-            <p class="text-xs sm:text-sm text-muted mt-0.5">Lihat unggahan dan diskusi terkait di akun resmi <strong>@literasipangan</strong>.</p>
+            <p class="text-xs font-display font-extrabold uppercase tracking-wider text-alertRed">Kanal Instagram Teripang</p>
+            <p class="text-xs sm:text-sm text-muted mt-0.5">Kunjungi <strong>@literasipangan</strong> di Instagram untuk pembaruan dan diskusi lanjutan.</p>
           </div>
           <a
             href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
@@ -454,21 +435,20 @@
             rel="noopener noreferrer"
             class="shrink-0 px-4 py-2 rounded-lg bg-resistance text-white font-display font-bold text-xs uppercase hover:bg-alertRed transition-colors"
           >
-            Kunjungi @literasipangan &rarr;
+            Buka @literasipangan &rarr;
           </a>
         </div>
       </div>
 
-      <!-- Rekomendasi Terkait -->
-      <section aria-label="Esai Terkait" class="mt-14 pt-10 border-t-2 border-resistance">
+      <section aria-label="Esai Lainnya" class="mt-14 pt-10 border-t-2 border-resistance">
         <h2 class="font-display text-xl sm:text-2xl font-extrabold text-resistance uppercase mb-6">
-          Esai &amp; Wacana Terkait
+          Esai Teripang Lainnya
         </h2>
         <div id="related-items-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
       </section>
     </article>
 
-    <!-- TAMPILAN TENTANG & KOLABORASI -->
+    <!-- TENTANG TERIPANG -->
     <section id="about-view" class="hidden">
       <div class="mb-6">
         <button
@@ -483,60 +463,34 @@
 
       <div class="reader-measure mx-auto bg-white border-2 border-resistance rounded-2xl p-6 sm:p-10 shadow-sm">
         <span class="sharp-badge inline-block bg-accentYellow text-resistance font-display font-extrabold text-xs uppercase tracking-wider px-3 py-1 mb-3">
-          Brand Positioning &amp; Manifesto
+          Tentang Teripang
         </span>
         <h1 class="font-display text-2xl sm:text-4xl font-black text-resistance mb-3">
           Teripang (Literasi Pangan)
         </h1>
         <p class="font-display font-bold text-base sm:text-lg text-alertRed mb-6 pb-6 border-b-2 border-resistance">
-          "Wacana, Daulat, Pangan — Dari Pangan, Lahir Kesadaran"
+          "Dari Pangan, Lahir Kesadaran &bull; Wacana, Daulat, Pangan"
         </p>
 
         <div class="essay-prose">
           <p class="lead-dropcap">
-            Teripang (Literasi Pangan) adalah media yang memfokuskan perhatian pada isu pangan, pertanian, agribisnis, geopolitik perdagangan, hingga <em>food processing</em>—dari lahan sampai meja makan—untuk mahasiswa, akademisi, dan insan intelektual.
+            Teripang (Literasi Pangan) adalah ruang baca dan wacana kritis mengenai pangan, pertanian, ekologi, geopolitik sumber daya, serta budaya konsumsi dari hulu ke hilir.
           </p>
           <p>
-            Kami membawa karakter intelektual, kritis, dan tajam tanpa terjebak bahasa kaku, mendorong pembaca bertransformasi dari konsumen pangan yang pasif menjadi konsumen dan warga yang kritis.
+            Seluruh tulisan di halaman ini menghadirkan analisis mendalam dari sembilan naskah pilihan—mulai dari tata kelola program makan bergizi gratis, rantai pasok global, diplomasi kuliner, hak akses pangan ala Amartya Sen, hingga kosmologi pangan Nusantara—lengkap dengan daftar pustaka dan ringkasan 10 slide.
           </p>
-          <blockquote>
-            "Pangan, tumbuhlah melawan. Kenyang ide, sehat pikiran."
-          </blockquote>
         </div>
 
-        <div class="mt-8 pt-6 border-t-2 border-resistance bg-resistanceSoft rounded-2xl p-5 sm:p-6">
-          <h2 class="font-display font-extrabold text-lg text-resistance mb-1">
-            Kirim Naskah Opini atau Ajukan Kolaborasi
-          </h2>
-          <p class="text-xs sm:text-sm text-muted mb-4">
-            Alur kurasi Teripang: <strong>Tulisan masuk &rarr; Penyuntingan/Kurasi &rarr; 10 Slide &amp; Desain &rarr; Publikasi</strong>.
-          </p>
-
-          <form id="pitch-form" class="space-y-3">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label for="pitch-name" class="block text-xs font-bold text-resistance mb-1">Nama &amp; Afiliasi</label>
-                <input id="pitch-name" type="text" required placeholder="Nama lengkap / Kampus / Instansi" class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance" />
-              </div>
-              <div>
-                <label for="pitch-channel" class="block text-xs font-bold text-resistance mb-1">Kanal / Fokus Isu</label>
-                <select id="pitch-channel" class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance">
-                  <option value="Opini — Kritik Program Pemerintah">Opini — Kritik Program Pemerintah</option>
-                  <option value="Opini — Historis">Opini — Historis</option>
-                  <option value="Opini — Pangan & Tantangan Masa Depan">Opini — Pangan &amp; Tantangan Masa Depan</option>
-                  <option value="Podcast / Diskusi">Podcast / Diskusi Akademis</option>
-                  <option value="Kolaborasi Event / Kampus">Kolaborasi Event / Kampus / Ormawa</option>
-                </select>
-              </div>
-            </div>
-            <div>
-              <label for="pitch-idea" class="block text-xs font-bold text-resistance mb-1">Judul / Ringkasan Gagasan</label>
-              <textarea id="pitch-idea" rows="3" required placeholder="Tuliskan sudut pandang utama, data/isu yang disorot, atau rencana kolaborasi..." class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance"></textarea>
-            </div>
-            <button type="submit" class="px-5 py-2.5 rounded-lg bg-alertRed text-white font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRedDark transition-colors">
-              Siapkan Draf Kiriman Redaksi
-            </button>
-          </form>
+        <div class="mt-6 pt-6 border-t border-line flex flex-wrap items-center justify-between gap-3">
+          <span class="text-xs font-bold text-resistance">Instagram Resmi: @literasipangan</span>
+          <a
+            href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2 rounded-lg bg-alertRed text-white font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRedDark transition-colors"
+          >
+            Kunjungi Instagram @literasipangan &rarr;
+          </a>
         </div>
       </div>
     </section>
@@ -546,56 +500,38 @@
   <footer class="bg-resistance text-white border-t-4 border-accentYellow mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/15">
-        <div class="md:col-span-5">
-          <div class="flex items-center gap-2 mb-2">
+        <div class="md:col-span-6">
+          <div class="flex items-center gap-2.5 mb-2">
+            <div class="w-8 h-8 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
+              <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M27 81 V43 C27 25 39 18 57 18 H72 V44 C72 57 63 63 53 63 C43 63 38 56 38 48 C38 40 44 34 52 33" stroke="#14376D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M39 71 H72" stroke="#14376D" stroke-width="7" stroke-linecap="round" />
+                <path d="M27 81 C31 79 36 78 43 78 H72" stroke="#14376D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
             <span class="font-display font-black text-2xl uppercase text-white">Teripang</span>
             <span class="text-xs font-bold px-2 py-0.5 rounded bg-alertRed text-white uppercase">Literasi Pangan</span>
           </div>
           <p class="text-xs font-bold text-accentYellow mb-3">
-            "Dari Pangan, Lahir Kesadaran &bull; Wacana, Daulat, Pangan"
+            "Dari Pangan, Lahir Kesadaran &bull; Kenyang Ide, Sehat Pikiran"
           </p>
           <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
-            Media analisis isu pangan, pertanian, agribisnis, geopolitik perdagangan, dan <em>food processing</em> dari lahan sampai meja makan.
+            Arsip esai dan literasi pangan untuk membaca realitas di balik piring, lahan, kebijakan, dan budaya konsumsi.
           </p>
         </div>
 
-        <div class="md:col-span-4">
-          <h3 class="text-xs font-display font-extrabold uppercase tracking-widest text-accentYellow mb-3">Kanal &amp; Tautan</h3>
-          <ul class="space-y-2 text-xs sm:text-sm">
-            <li><button type="button" data-footer-nav="Opini" class="text-white/85 hover:text-accentYellow font-medium">Opini (Historis, Kritik Kebijakan, Masa Depan)</button></li>
-            <li><button type="button" data-footer-nav="Podcast" class="text-white/85 hover:text-accentYellow font-medium">Podcast (Geopolitik, Agribisnis, Food Processing)</button></li>
-            <li><button type="button" data-footer-nav="Konferensi & Event" class="text-white/85 hover:text-accentYellow font-medium">Konferensi, Seminar &amp; Diskusi Terbuka</button></li>
-            <li>
-              <a
-                href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-accentYellow hover:underline font-bold"
-              >
-                Instagram @literasipangan &rarr;
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="md:col-span-3">
-          <h3 class="text-xs font-display font-extrabold uppercase tracking-widest text-accentYellow mb-3">Redaksi &amp; Kolaborasi</h3>
-          <p class="text-xs text-white/80 leading-relaxed mb-3">
-            Kirim opini, ajakan diskusi kampus, atau kolaborasi riset pangan bersama Teripang.
-          </p>
-          <button
-            id="footer-collab-btn"
-            type="button"
-            class="text-xs font-display font-extrabold uppercase tracking-wider bg-accentYellow text-resistance px-3 py-1.5 rounded-lg hover:bg-alertRed hover:text-white transition-colors"
+        <div class="md:col-span-6 md:text-right flex flex-col md:items-end justify-center gap-3">
+          <a
+            href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accentYellow text-resistance font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRed hover:text-white transition-colors"
           >
-            Kirim Opini &rarr;
-          </button>
+            <span>Instagram @literasipangan</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <p class="text-xs text-white/65">&copy; <span id="current-year">2026</span> Teripang (Literasi Pangan).</p>
         </div>
-      </div>
-
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/65">
-        <p>&copy; <span id="current-year">2026</span> Teripang (Literasi Pangan). Kenyang Ide, Sehat Pikiran.</p>
-        <p>Dari lahan sampai meja makan.</p>
       </div>
     </div>
   </footer>
@@ -607,189 +543,967 @@
       const INSTAGRAM_URL =
         'https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==';
 
-      const MAIN_NAV_ITEMS = ['Semua', 'Opini', 'Podcast', 'Konferensi & Event', 'Tentang'];
-      const OPINI_SUBCHANNELS = [
-        'Semua Opini',
-        'Historis',
-        'Kritik Program Pemerintah',
-        'Pangan & Tantangan Masa Depan'
+      const RUBRICS = [
+        'Semua Esai',
+        'Keamanan & Kebijakan Pangan',
+        'Geopolitik & Ekonomi Pangan',
+        'Budaya & Kosmologi Pangan'
       ];
 
-      const RADAR_TOPICS = [
-        { label: 'Program Makan Bergizi Gratis (MBG)', query: 'MBG' },
-        { label: 'Keamanan Pangan & Udang Cs-137', query: 'radioaktif' },
-        { label: 'Gastro-Kolonialisme & Algoritma', query: 'algoritma' },
-        { label: 'Kosmologi Jawa & Filosofi Makan', query: 'kosmologi' },
-        { label: 'Geopolitik Air & Rantai Pasok Global', query: 'air' }
-      ];
-
-      const QUOTES = [
-        {
-          text: 'Kalau negara gagal menjamin makan bergizi yang aman, maka jargon “bergizi” itu tidak lebih dari sekadar nama program, kosong makna, dan berbahaya bagi masa depan bangsa.',
-          author: 'Makan Gratis, Racun Gratis — Teripang'
-        },
-        {
-          text: 'Di meja makan global, orang miskin kalah bukan karena makanan habis, tapi karena akses mereka dirampas oleh sistem.',
-          author: 'Amartya Sen: Kenapa Orang Miskin Kalah di Meja Makan'
-        },
-        {
-          text: 'Algoritma adalah penjajah yang bekerja dalam sunyi: tanpa kekerasan, tanpa deklarasi, dan tanpa kita sadari.',
-          author: 'Buzzer Angkringan — Teripang'
-        },
-        {
-          text: 'Jika minyak adalah sumber kekuatan abad ke-20, maka air mungkin akan menjadi sumber kerentanan abad ke-21.',
-          author: 'Krisis Sumber Air Timur Tengah — Teripang'
-        },
-        {
-          text: 'Mangan iku sembahyang: setiap butir nasi membawa jejak relasi yang panjang antara manusia, alam, dan Yang Ilahi.',
-          author: 'Kosmologi Jawa — Teripang'
-        }
-      ];
-
-      const ITEMS = [
+      const ESSAYS = [
         {
           id: 'makan-gratis-racun-gratis',
-          type: 'Opini',
-          subchannel: 'Kritik Program Pemerintah',
+          rubric: 'Keamanan & Kebijakan Pangan',
           isHero: true,
           title: 'Makan Gratis, Racun Gratis: Apa yang Dipikirkan oleh Pemerintah?',
-          lead: 'Program Makan Bergizi Gratis (MBG) lahir dari niat mulia, tetapi ribuan kasus keracunan massal menunjukkan absennya risk assessment, regulasi ajeg, dan standar keamanan pangan.',
+          subtitle: 'Sebuah Tulisan Kekhawatiran',
           author: 'Mahasiswa Ilmu Teknologi Pangan',
-          role: 'Sebuah Tulisan Kekhawatiran',
-          date: 'Oktober 2025',
-          readTime: '7 menit baca',
-          tags: ['MBG', 'keamanan pangan', 'HACCP', 'risk assessment', 'keracunan'],
+          role: 'Esai Keamanan Pangan & Tata Kelola MBG',
+          readTime: '6 menit baca',
+          tags: ['MBG', 'keracunan', 'risk assessment', 'HACCP', 'keamanan pangan'],
           paragraphs: [
-            'Harus kita akui bahwa program Makan Bergizi Gratis (MBG) sejatinya lahir dari niat mulia: mengurangi stunting, meningkatkan asupan gizi, memperluas akses pangan sehat, dan memutarkan ekonomi lokal. Tetapi dalam praktiknya, agenda ini justru dihantui ironi: berkali-kali muncul kasus keracunan massal di sejumlah daerah. Bahkan ketika Anda cari di Wikipedia, di sana telah terdapat daftar kasus keracunan massal program MBG. Sampai September setidaknya sudah ada 6.000 lebih anak-anak yang mengalami keracunan. Anak-anak yang seharusnya mendapat gizi terbaik, justru terpaksa dirawat di rumah sakit setelah menyantap menu MBG.',
-            'Pertanyaan besar bagi kami mahasiswa Ilmu Teknologi Pangan: di mana risk assessment? Di negara-negara maju, penyediaan makanan publik, baik program school meal di Jepang maupun free lunch program di Amerika Serikat, selalu diawali dengan kajian risiko yang menyeluruh. Kajian ini meliputi standar mutu bahan baku, rantai distribusi, higienitas dapur, hingga prosedur penanganan darurat bila terjadi keracunan. Hasilnya, insiden bisa ditekan seminimal mungkin.',
+            'Harus kita akui bahwa program Makan Bergizi Gratis (MBG) sejatinya lahir dari niat mulia: mengurangi stunting, meningkatkan asupan gizi, memperluas akses pangan sehat, dan memutarkan ekonomi lokal. Tetapi dalam praktiknya, agenda ini justri dihantui ironi: berkali-kali muncul kasus keracunan massal di sejumlah daerah. Bahkan ketika Anda cari di Wikipedia, di sana telah terdapat daftar kasus keracunan massal program MBG. Sampai September setidaknya sudah ada 6000 lebih anak-anak yang mengalami keracunan. Anak-anak yang seharusnya mendapat gizi terbaik, justru terpaksa dirawat di rumah sakit setelah menyantap menu MBG.',
+            'Pertanyaan besar bagi kami mahasiswa Ilmu Teknologi Pangan: di mana risk assessment?',
+            'Di negara-negara maju, penyediaan makanan publik, baik program school meal di Jepang maupun free lunch program di Amerika Serikat, selalu diawali dengan kajian risiko yang menyeluruh. Kajian ini meliputi standar mutu bahan baku, rantai distribusi, higienitas dapur, hingga prosedur penanganan darurat bila terjadi keracunan. Hasilnya, insiden bisa ditekan seminimal mungkin.',
             'Namun di Indonesia, indikasi kuat menunjukkan bahwa MBG dijalankan tanpa baseline yang kokoh. Seperti disampaikan peneliti Transparency International Indonesia (TII), Agus Sarwono, hingga saat ini tidak ada regulasi ajeg yang mengikat program. Landasan hukum hanya berupa petunjuk teknis internal Badan Gizi Nasional (BGN). Peraturan Presiden memang ada, tetapi sebatas untuk meresmikan BGN, bukan menyusun tata kelola MBG yang detail.',
             'Akibatnya, prosedur standar keamanan pangan seperti penanganan keracunan, risiko kontaminasi silang, hingga alergi makanan, bahkan tidak tercantum dalam juknis. Dengan kata lain, ketika terjadi kasus keracunan massal, respons di lapangan cenderung berantakan dan bergantung pada improvisasi masing-masing Satuan Pelaksana Pangan Gizi (SPPG).',
             'Alih-alih menjadi solusi, SPPG kini justru disorot sebagai titik lemah MBG. Data mencatat, hingga September 2025 TNI telah membangun 452 SPPG, dan 339 di antaranya baru saja diresmikan Panglima TNI, Jenderal Agus Subiyanto. Polri juga tidak ketinggalan, dengan 458 SPPG yang mereka kelola per Agustus 2025.',
             'Kehadiran militer dan polisi dalam urusan pangan sejatinya menimbulkan tanda tanya besar. Sejumlah organisasi sipil menilai ini sebagai bentuk perluasan kewenangan yang tidak ada korelasinya dengan kepentingan militer maupun kepolisian. Transparency International Indonesia (TII) bahkan mengkritik keras pola kemitraan ini, yang disebut “eksklusif dan penuh modal besar.”',
             'SPPG yang seharusnya menjadi pintu masuk bagi UMKM lokal justru didominasi oleh pihak bermodal besar atau yang dekat dengan kekuasaan. Risiko paling fatal, menurut TII, adalah fungsi audit dan evaluasi bisa diintervensi karena ada “backing” kuat dari institusi pelaksana. Bila pelaksana dipilih berdasarkan eksklusivitas alih-alih kualitas, maka pelayanan gizi kepada masyarakat rentan hanya menjadi formalitas administratif.',
-            'Kritik berikutnya yang tidak kalah pedas: kasus-kasus keracunan massal akibat MBG hanya berhenti sebagai angka statistik. Kepala Badan Gizi Nasional (BGN), Dadan Hindayana mengatakan total korban keracunan akibat mengonsumsi MBG sejak diluncurkan pada Januari 2025 mencapai 6.517 orang (CNN, 2025). Alih-alih menjadi alarm peringatan untuk evaluasi menyeluruh, insiden justru direduksi menjadi “kejadian” yang dicatat, dihitung, lalu dilupakan.',
-            'Padahal, menurut berbagai kajian akademik dalam food safety management (misalnya WHO, 2022; Codex Alimentarius, 2020), setiap insiden pangan wajib dijadikan dasar untuk memperkuat standar keamanan, bukan sekadar laporan tahunan. Tanpa risk assessment yang berlapis dan regulatory framework yang jelas, MBG berpotensi melahirkan masalah jangka panjang: menurunnya kepercayaan publik, pemborosan anggaran, hingga ancaman kesehatan generasi. Hal ini sudah pernah disorot oleh Pengamat Kesehatan Masyarakat dari Universitas Griffith Australia, dr. Dicky Budiman, yang berpendapat bahwa pemerintah perlu membangun sistem keamanan pangan nasional yang ketat; setiap dapur, vendor, dan penyedia makanan wajib menerapkan standar Good Manufacturing Practice (GMP) dan Hazard Analysis and Critical Control Points (HACCP) yang diawasi ketat oleh BPOM dan Dinas Kesehatan. Berangkat dari hal tersebut, paling tidak hanya penyedia makanan yang telah bersertifikat resmi keamanan pangan yang dapat bergabung dalam program ini.',
+            'Kritik berikutnya yang tidak kalah pedas: kasus-kasus keracunan massal akibat MBG hanya berhenti sebagai angka statistik. Kepala Badan Gizi (BGN) Nasional, Dadan Hindayana mengatakan total korban keracunan akibat mengkonsumsi MBG sejak diluncurkan pada Januari 2025 mencapai 6.517 orang (CNN, 2025). Alih-alih menjadi alarm peringatan untuk evaluasi menyeluruh, insiden justru direduksi menjadi “kejadian” yang dicatat, dihitung, lalu dilupakan.',
+            'Padahal, menurut berbagai kajian akademik dalam food safety management (misalnya WHO, 2022; Codex Alimentarius, 2020), setiap insiden pangan wajib dijadikan dasar untuk memperkuat standar keamanan, bukan sekadar laporan tahunan. Tanpa risk assessment yang berlapis dan regulatory framework yang jelas, MBG berpotensi melahirkan masalah jangka panjang: menurunnya kepercayaan publik, pemborosan anggaran, hingga ancaman kesehatan generasi. Hal ini sudah pernah disorot oleh salah satu Pengamat Kesehatan Masyarakat dari Universitas Griffith Australia, dr. Dicky Budiman berpendapat bahwa pemerintah perlu membangun sistem keamanan pangan nasional yang ketat, setiap daput, vendor, dan penyedia makanan wajib menerapkan standar Good Manufacturing Practice (GMP) dan Hazard Analysis and Critical Control Points (HACCP) yang diawasi ketat oleh BPOM dan Dinas Kesehatan. Berangkat dari hal tersebut, paling tidak hanya penyedia makanan yang telah bersertifikat resmi keamanan pangan yang dapat bergabung dalam program ini.',
             'Sebagai mahasiswa Ilmu Teknologi Pangan, sulit untuk tidak merasa marah sekaligus getir. Kami menghabiskan waktu bertahun-tahun mempelajari prinsip keamanan pangan: mulai dari HACCP, analisis bahaya biologis, kimia, hingga fisik; bagaimana menjaga rantai pasok; bagaimana memastikan higienitas produksi. Setiap semester, kami diingatkan bahwa keamanan pangan adalah “fondasi” dari gizi yang baik. Namun ketika pemerintah meluncurkan program makan bergizi gratis berskala nasional, semua pengetahuan itu seolah tidak dianggap penting. Risk assessment yang seharusnya menjadi langkah pertama justru diabaikan. Apa gunanya kami mendalami buku teks dan jurnal jika pada level kebijakan, standar paling dasar pun tidak dijalankan. Rasanya seperti menyaksikan negara bermain-main dengan nyawa rakyatnya. Kalau negara gagal menjamin makan bergizi yang aman, maka jargon “bergizi” itu tidak lebih dari sekadar nama program, kosong makna, dan berbahaya bagi masa depan bangsa.',
             'Makan Bergizi Gratis seharusnya menjadi hadiah negara untuk anak-anak bangsa, bukan malapetaka. Tetapi selama program ini berjalan tanpa risk assessment, tanpa regulasi yang kuat, dan dikelola secara eksklusif, maka MBG justru rawan menjadi eksperimen besar yang mempertaruhkan kesehatan publik. Keracunan makanan tidak boleh hanya dipandang sebagai “data statistik.” Itu adalah tragedi yang mengingatkan kita bahwa keamanan pangan bukan sekadar jargon, melainkan hak asasi.'
           ],
           references: [
-            'Portal Informasi Indonesia. Cegah Keracunan Makanan di MBG, Ini Saran Pengamat Kesehatan Masyarakat. (1 Oktober 2025).',
-            'CNN Indonesia. Kepala BGN: Korban Keracunan MBG Capai 6.517 Orang Sejak Januari 2025. (1 Oktober 2025).',
-            'Irfani, F. (2025). Ribuan kasus keracunan, SPPG terus beroperasi – "Sertifikat laik kebersihan sedang diurus". BBC News Indonesia.'
+            'Portal Informasi Indonesia. Cegah Keracunan Makanan di MBG, Ini Saran Pengamat Kesehatan Masyarakat (1 Oktober 2025). https://indonesia.go.id/kategori/sosial-budaya/9264/cegah-keracunan-makanan-di-mbg-ini-saran-pengamat-kesehatan-masyarakat?lang=1',
+            'CNN Indonesia. Kepala BGN: Korban Keracunan MBG Capai 6.517 Orang Sejak Januari 2025 (1 Oktober 2025). https://www.cnnindonesia.com/nasional/20251001125738-20-1279693/kepala-bgn-korban-keracunan-mbg-capai-6517-orang-sejak-januari-2025',
+            'Irfani, F. (2025). Ribuan kasus keracunan, SPPG terus beroperasi – "Sertifikat laik kebersihan sedang diurus". BBC News Indonesia. https://www.bbc.com/indonesia/articles/c20327zvw43o'
           ],
           slides: [
-            { tag: 'SLIDE 1 • JUDUL', heading: 'Makan Gratis, Racun Gratis: Apa yang Dipikirkan Pemerintah?', body: 'Ironi program MBG ketika ribuan anak justru masuk rumah sakit akibat keracunan massal.' },
-            { tag: 'SLIDE 2 • DATA KORBAN', heading: '6.517 Anak Jadi Korban Keracunan', body: 'Data BGN mencatat ribuan siswa keracunan sejak Januari 2025, namun insiden cenderung direduksi sebatas statistik.' },
-            { tag: 'SLIDE 3 • RISK ASSESSMENT', heading: 'Di Mana Kajian Risiko Pangan?', body: 'Program pangan publik wajib diawali kajian mutu bahan baku, rantai distribusi, higienitas dapur, dan mitigasi darurat.' },
-            { tag: 'SLIDE 4 • REGULASI LEMAH', heading: 'Berjalan Tanpa Baseline Hukum Ajeg', body: 'Landasan baru sebatas juknis internal BGN; prosedur kontaminasi silang hingga alergi belum tercantum detail.' },
-            { tag: 'SLIDE 5 • TATA KELOLA SPPG', heading: 'Eksklusivitas & Intervensi Audit', body: 'Dominasi pemodal besar dan institusi di SPPG berisiko melemahkan evaluasi objektif atas kualitas dapur.' },
-            { tag: 'SLIDE 6 • STANDAR MUTU', heading: 'GMP dan HACCP Bukan Formalitas', body: 'Setiap dapur dan vendor wajib menerapkan GMP & HACCP dengan pengawasan ketat BPOM dan Dinas Kesehatan.' },
-            { tag: 'SLIDE 7 • PERSPEKTIF PANGAN', heading: 'Keamanan Adalah Fondasi Gizi', body: 'Tanpa jaminan keamanan biologis, kimia, dan fisik, jargon makanan bergizi kehilangan maknanya.' },
-            { tag: 'SLIDE 8 • DAMPAK PUBLIK', heading: 'Taruhan Kesehatan Generasi & Anggaran', body: 'Pengabaian standar memicu krisis kepercayaan publik dan pemborosan anggaran negara.' },
-            { tag: 'SLIDE 9 • TUNTUTAN', heading: 'Sertifikasi Wajib Sebelum Beroperasi', body: 'Hanya penyedia bersertifikat resmi keamanan pangan yang layak memasok makanan bagi anak sekolah.' },
-            { tag: 'SLIDE 10 • KESIMPULAN', heading: 'Keamanan Pangan Adalah Hak Asasi', body: 'MBG harus menjadi hadiah kesehatan bagi bangsa, bukan eksperimen yang mempertaruhkan nyawa anak.' }
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Makan Gratis, Racun Gratis: Apa yang Dipikirkan oleh Pemerintah?', body: 'Sebuah tulisan kekhawatiran dari sudut pandang mahasiswa Ilmu Teknologi Pangan atas kasus keracunan massal MBG.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Ironi di Balik Niat Mulia', body: 'MBG ditujukan untuk gizi dan penurunan stunting, namun kasus keracunan menimpa ribuan anak penerima manfaat.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Di Mana Risk Assessment?', body: 'Penyediaan pangan publik seharusnya bertumpu pada kajian risiko, mutu bahan baku, higienitas dapur, dan prosedur darurat.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Celahan Regulasi & Juknis', body: 'Ketiadaan regulasi mengikat yang rinci dan prosedur penanganan insiden membuat respons lapangan bergantung pada improvisasi.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Dominasi & Pola Kemitraan SPPG', body: 'Keterlibatan lembaga non-pangan serta dominasi pihak bermodal besar memunculkan catatan soal transparansi dan pengawasan.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Angka Korban Bukan Sekadar Statistik', body: 'Ribuan korban keracunan harus menjadi dasar perbaikan sistem, bukan sekadar catatan angka tahunan.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Kewajiban GMP & HACCP', body: 'Penerapan GMP dan HACCP yang diawasi ketat oleh otoritas berwenang menjadi prasyarat keamanan pangan.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Keamanan Pangan Sebagai Fondasi', body: 'Tanpa keamanan pangan yang terjamin, klaim gizi tidak dapat berdiri kokoh.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Hak Asasi Atas Pangan Aman', body: 'Perlindungan kesehatan anak-anak menuntut sistem pencegahan dan akuntabilitas yang nyata.' },
+            { tag: 'SLIDE 10 • REFERENSI & KESIMPULAN', heading: 'Kesimpulan & Referensi', body: 'Rujukan: Portal Informasi Indonesia, CNN Indonesia, dan Irfani (BBC News Indonesia, 2025).' }
           ]
         },
         {
           id: 'udang-radioaktif-aman-yang-membahayakan',
-          type: 'Opini',
-          subchannel: 'Kritik Program Pemerintah',
+          rubric: 'Keamanan & Kebijakan Pangan',
           isHero: false,
-          title: "Udang Radioaktif: 'Aman' yang Membahayakan",
-          lead: 'Penolakan 18 kontainer udang beku Indonesia oleh FDA AS akibat kontaminasi Cesium-137 menguji sistem pengawasan, traceability, dan transparansi data otoritas pangan.',
-          author: 'Redaksi Teripang',
-          role: 'Tulisan Keresahan Kesekian',
-          date: 'Oktober 2025',
+          title: 'Udang Radioaktif: \'Aman\' yang Membahayakan',
+          subtitle: 'TULISAN KERESAHAN KESEKIAN',
+          author: 'Penulis Esai Teripang',
+          role: 'Keamanan Pangan & Ekspor Perikanan',
           readTime: '6 menit baca',
-          tags: ['udang', 'radioaktif', 'Cesium-137', 'ekspor', 'traceability', 'FDA'],
+          tags: ['udang', 'Cesium-137', 'FDA', 'traceability', 'ekspor'],
           paragraphs: [
             'Ketika produk ekspor kita dipertanyakan karena radioaktivitas, bukan hanya keamanan pangan yang diuji, melainkan juga sistem pengawasan, traceability, dan kepercayaan pasar internasional. Mari bedah kasus ini berdasarkan data ilmiah, tanpa panik.',
             'Baru-baru ini, perusahaan ritel multinasional Walmart telah menarik beberapa produk udang beku mentah dari raknya di Amerika Serikat setelah terungkap jejak bahan radioaktif dalam rantai pengiriman hasil laut. Otoritas pengawas makanan dan obat Amerika Serikat (FDA) memasukkan produk udang beku milik PT Bahari Makmur Sejati (BMS) ke dalam daftar larangan FDA setelah terdeteksi radionuklida Cesium-137 (Cs-137) pada sampel. Bahkan FDA bersama otoritas bea cukai AS melarang kapal barang yang memasuki perairan AS dan memerintahkan penarikan produk dari gerai-gerai ritel modern. Diketahui sebanyak 18 kontainer udang beku BMS dipulangkan ke Indonesia.',
-            'FDA mendeteksi paparan Cs-137 ketika dilakukan pemeriksaan pada awal Agustus 2025. Pada tanggal 19 Agustus 2025, FDA mengumumkan menemukan kontaminasi Cs-137 pada produk udang beku Indonesia milik BMS dengan kadar 68,48 Bq/kg (±8,25 Bq/kg). Batas bahaya yang ditetapkan oleh FDA saat ini adalah 1.200 Bq/kg. Meskipun jauh dari ambang resmi, kenyataan bahwa isotop yang sering terkait reaktor nuklir dan aplikasi medis/industri muncul dalam makanan segar memantik kekhawatiran besar dan kewajaran tindakan kehati-hatian dari otoritas. Tetapi mari kita jujur, pertanyaan utama bukan soal besar kecilnya angka, melainkan mengapa zat radioaktif dan aktivitas nuklir bisa muncul dalam pangan ekspor kita?',
-            'Isu ini memicu kegemparan karena udang adalah salah satu komoditas unggulan ekspor Indonesia ke AS. Dikutip dari catatan Kementerian Kelautan dan Perikanan (KKP), sepanjang semester I tahun 2024, sekitar 63,2% ekspor udang Indonesia dikirim ke AS dengan nilai mencapai USD 477,29 juta. Temuan paparan Cs-137 mengancam masa depan ekspor salah satu komoditas andalan RI. Tindakan penarikan dan pemulangan kontainer menimbulkan pertanyaan soal traceability perusahaan, akreditasi laboratorium, dan tanggung jawab pemerintah dalam menjaga kredibilitas ekspor nasional. Satu-satunya senjata yang harus dipersiapkan oleh pemerintah adalah kecepatan investigasi dengan transparansi data yang menjadi kunci segera.',
-            'Kasus udang beku yang dipulangkan dari Amerika Serikat setelah adanya deteksi Cesium-137 bukanlah insiden minor yang cukup dijawab dengan seruan agar publik tenang. Ketika FDA memasang import alert dan menahan produk, itu bukan sekadar soal angka—ini adalah kegagalan pencegahan yang seharusnya menjadi tanggung jawab otoritas kita. Menko Pangan yang dengan cepat menyatakan “aman dikonsumsi” tampak lebih memilih menenangkan pasar domestik ketimbang menegakkan transparansi dan akuntabilitas yang semestinya. Argumen “angka aman” sendiri tidak menyelesaikan persoalan yang lebih besar: mengapa Cs-137 bisa hadir dalam produk pangan yang seharusnya bebas dari jejak radionuklida antropogenik?',
-            'Dari perspektif ilmu pangan, pendekatan yang tepat adalah menerapkan prinsip prevention, detection, traceability, and communication. Sampling dilaksanakan terstandar pada titik kritis (pre-harvest, pasca-olah, gudang, dan sebelum kontainer), analisis laboratorium yang terakreditasi untuk radionuklida, dan sistem ketelusuran (batch-level traceability) yang memungkinkan penarikan cepat. Secara etis dan praktis, pemerintah harus menghentikan defensif retoris dan mengganti retorika itu dengan tindakan konkret. Hanya dengan transparansi dan bukti ilmiah berulang dapat mengembalikan kepercayaan pasar.',
-            'Menafikan kekhawatiran publik hanya dengan membandingkan dua angka (68 dengan 1.200 Bq/kg) adalah penyederhanaan berbahaya. Cs-137 bukanlah kontaminan organik biasa; ia adalah radionuklida berumur panjang (waktu paruh kurang lebih 30 tahun), larut dalam air, dan dapat diserap dalam tubuh menyerupai ion kalium. Artinya, meskipun kadar rendah, konsumsi berulang dapat menyebabkan paparan internal kronis. Pernyataan “aman” dari jajaran pemerintahan tanpa membuka data sampling, metode analitik, dan bukti verifikasi independen akan mengurangi akuntabilitas. Komunikasi risiko efektif menuntut bukan janji melainkan bukti.',
-            'Lebih jauh, pemerintah harus dimintai pertanggungjawaban atas celah sistemik. Jika sumber kontaminasi ditemukan pada Kawasan Industri Cikande, hal ini memaparkan dua kelemahan utama: monitor lingkungan yang tidak memadai di titik-titik kritis yang berinteraksi dengan rantai logistik pangan dan ketelusuran produk (traceability) yang lemah sehingga kontainer berangkat tanpa verifikasi radiologis. Kejadian ini menuntut recall menyeluruh, investigasi independen, serta audit lingkungan dan proses pengemasan. Keputusan menutup peredaran produk seharusnya proaktif dan berdasarkan bukti, bukan reaktif setelah negara tujuan menahan kiriman.',
-            'Akhirnya, kritik ini bukan serangan serampangan, melainkan panggilan dari perspektif ilmu pangan dan perlindungan konsumen. Batas yang berlaku memang mensyaratkan bahwa 68 Bq/kg tidak menimbulkan bahaya akut, tetapi perlindungan publik yang kredibel menuntut lebih dari sekadar angka ambang—ia menuntut proses yang meyakinkan.'
+            'FDA mendeteksi paparan Cs-137 ketika dilakukan pemeriksaan pada awal Agustus 2025. Pada tanggal 19 Agustus 2025, FDA mengumumkan menemukan kontaminasi Cs-137 pada produk udang beku Indonesia milik BMS. FDA menemukan keberadaan Cs-137 pada produk tersebut dengan kadar 68,48 Bq/kg +8,25 Bq/kg. Batas bahaya yang ditetapkan oleh FDA saat ini adalah 1.200 Bq/kg. Meskipun jauh dari ambang resmi, kenyataan bahwa isotop yang sering terkait reaktor nuklir dan aplikasi medis/industri muncul dalam makanan segar memantik kekhawatiran besar dan kewajaran tindakan kehati-hatian dari otoritas. Tetapi mari kita jujur, pertanyaan utama bukan soal besar kecilnya angka, melainkan mengapa zat radioaktif dan aktivitas nuklir bisa muncul dalam pangan ekspor kita?',
+            'Isu ini memicu kegemparan karena udang adalah salah satu komoditas unggulan ekspor Indonesia ke AS. Dikutip dari catatan Kementerian Kelautan dan Perikanan (KKP), sepanjang semester I tahun 2024, sekitar 63,2% ekspor udang Indonesia dikirim ke AS dengan nilai mencapai USD 477,29 Juta. Temuan paparan Cs-137 mengancam masa depan ekspor salah satu komoditas andalan RI. Tindakan penarikan dan pemulangan kontainer menimbulkan pertanyaan soal traceability perusahaan, akreditasi laboratorium, dan tanggung jawab pemerintah dalam menjaga kredibilitas ekspor nasional. Satu-satunya senjata yang harus dipersiapkan oleh pemerintah adalah kecepatan investigasi dengan transparansi data yang menjadi kunci segera.',
+            'Kasus udang beku yang dipulangkan dari Amerika Serikat setelah adanya deteksi Cesium-137 bukanlah insiden minor yang cukup dijawab dengan seruan agar publik tenang. Ketika FDA memasang import alert dan menahan produk, itu bukan sekedar soal angka, ini adalah kegagalan pencegahan yang seharusnya menjadi tanggung jawab otoritas kita. Menko Pangan yang dengan cepat menyatakan “aman dikonsumsi” tampak lebih memilih menenangkan pasar domestik ketimbang menegakkan transparansi dan akuntabilitas yang semestinya. Argumen “angka aman” sendiri tidak menyelesaikan persoalan yang lebih besar: mengapa Cs-137 bisa hadir dalam produk pangan yang seharusnya bebas dari jejak radionuklida antropogenik?',
+            'Dari perspektif ilmu pangan, pendekatan yang tepat adalah menerapkan prinsip prevention, detection, traceability, and communication. Sampling dilaksanakan terstandar pada titik kritis (pre-harvest, pasca-olah, gudang, dan sebelum kontainer), analisis laboratorium yang terakreditasi untuk radionuklida, dan sistem ketelusuran (batch-level traceability) yang memungkinkan penarikan cepat. Secara etis dan praktis, pemerintah harus menghentikan defensif retoris dan mengganti retorika itu dengan tindakan konkret. Hanya dengan transparansi dan bukti ilmiah berulang dapat mengembalikan kepercayaan pasar. Pejabat berwenang menjawab keresahan publik, tapi jawaban harus disertai dengan data, bukan afirmasi.',
+            'Menafikan kekhawatiran publik hanya dengan membandingkan dua angka (68 dengan 1.200 Bq/kg) adalah penyederhanaan berbahaya. Cs-137 bukanlah kontaminan organik biasa, dia adalah radionuklida berumur panjang (waktu paruh kurang lebih 30 tahun), larut dalam air, dan dapat diserap dalam tubuh menyerupai ion kalium. Artinya, meskipun kadar rendah, konsumsi berulang dapat menyebabkan paparan internal kronis Pernyataan “aman” dari jajaran pemerintahan tanpa membuka data sampling, metode analitik, dan bukti verifikasi independen akan mengurangi akuntabilitas. Komunikasi risiko efektif menuntut bukan janji melainkan bukti.',
+            'Lebih jauh, pemerintah harus dimintai pertanggungjawaban atas celah sistemik. Jika sumber kontaminasi ditemukan pada Kawasan Industri Cikande, hal ini memaparkan dua kelemahan utama, yaitu monitor lingkungan yang tidak memadai di titik-titik kritis yang berinteraksi dengan rantai logistik pangan dan ketelusuran produk (traceability) yang lemah, sehingga kontainer berangkat tanpa verifikasi radiologis. Kejadian ini menuntut recall menyeluruh, investigasi independen, serta audit lingkungan dan proses pengemasan. Keputusan menutup peredaran produk seharusnya proaktif dan berdasarkan bukti, bukan reaktif setelah negara tujuan menahan kiriman.',
+            'Akhirnya, kritik ini bukan hanya serangan yang serampangan belaka, melainkan panggilan jiwa dari perspektif ilmu pangan dan perlindungan konsumen. Batas yang berlaku memang mensyaratkan bahwa 68 Bq/kg tidak menimbulkan bahaya akut, tetapi perlindungan publik yang kredibel menuntut lebih dari sekedar angka ambang, dia menuntut proses yang meyakinkan. Tanpa itu, pernyataan “aman” akan lebih menjadi upaya menenangkan ketimbang sumber kepastian ilmiah.'
           ],
           references: [
-            'CNBC Indonesia. Kronologi AS Temukan Kontaminasi Cs-137 di Udang dan Cengkih Indonesia. (2 Oktober 2025).',
-            'BBC News Indonesia. Udang Beku dari Indonesia terpapar zat radioaktif, dari mana kontaminasi muncul? (2 Oktober 2025).',
-            'National Library of Medicine. (2004). Toxicological Profile for Cesium. ATSDR Atlanta.',
-            'Food & Drugs Administration (FDA). (2025). FDA Advises Public Not to Eat, Sell, or Serve Certain Imported Frozen Shrimp from an Indonesian Firm.'
+            'CNBC Indonesia. Kronologi AS Temukan Kontaminasi Cs-137 di Udang dan Cengkih Indonesia (2 Oktober 2025). https://www.cnbcindonesia.com/news/20251002130023-4-672248/kronologi-as-temukan-kontaminasi-cs-137-di-udang-dan-cengkih-indonesia',
+            'BBC News Indonesia. Udang Beku dari Indonesia terpapar zat radioaktif, dari mana kontaminasi muncul? (2 Oktober 2025). https://www.bbc.com/indonesia/articles/cqjy8e8drn0o',
+            'National Library of Medicine (2004). Toxicological Profile for Cesium. ATSDR. https://www.ncbi.nlm.nih.gov/books/NBK594670/',
+            'Food & Drugs Administration (2025). FDA Advises Public Not to Eat, Sell, or Serve Certain Imported Frozen Shrimp from an Indonesian Firm. https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-public-not-eat-sell-or-serve-certain-imported-frozen-shrimp-indonesian-firm',
+            'Food & Drugs Administration (2020). CPG Sec. 555.880 Guidance Levels for Radionuclides in Domestic and Imported Foods. https://www.fda.gov/food/process-contaminants-food/supporting-document-guidance-levels-radionuclides-domestic-and-imported-foods'
           ],
           slides: [
-            { tag: 'SLIDE 1 • JUDUL', heading: "Udang Radioaktif: 'Aman' yang Membahayakan", body: 'Ketika 18 kontainer udang beku RI dipulangkan AS akibat jejak Cesium-137.' },
-            { tag: 'SLIDE 2 • KRONOLOGI FDA', heading: 'Temuan 68,48 Bq/kg Cs-137', body: 'FDA memasukkan produk ke daftar larangan setelah mendeteksi radionuklida Cs-137 pada Agustus 2025.' },
-            { tag: 'SLIDE 3 • TARUHAN EKSPOR', heading: '63,2% Ekspor Udang RI ke AS', body: 'Nilai ekspor mencapai USD 477,29 juta (Semester I 2024); kredibilitas pengawasan nasional dipertaruhkan.' },
-            { tag: 'SLIDE 4 • JEBAKAN ANGKA', heading: 'Bukan Soal Ambang 1.200 Bq/kg', body: 'Pertanyaan intinya: mengapa radionuklida antropogenik bisa masuk ke rantai pasok pangan?' },
-            { tag: 'SLIDE 5 • KARAKTER CS-137', heading: 'Waktu Paruh 30 Tahun & Risiko Kronis', body: 'Cs-137 larut air dan menyerupai ion kalium di tubuh; paparan berulang berisiko kronis.' },
-            { tag: 'SLIDE 6 • CELAH SISTEMIK', heading: 'Monitor Lingkungan & Traceability Lemah', body: 'Dugaan sumber kontaminasi industri menyingkap lemahnya pengawasan titik kritis logistik pangan.' },
-            { tag: 'SLIDE 7 • EMPAT PILAR', heading: 'Prevention, Detection, Traceability, Communication', body: 'Sampling wajib terstandar dari pre-harvest hingga kontainer dengan lab terakreditasi.' },
-            { tag: 'SLIDE 8 • KOMUNIKASI RISIKO', heading: 'Bukti Ilmiah, Bukan Sekadar Klaim "Aman"', body: 'Menenangkan publik tanpa membuka data uji lab justru menggerus akuntabilitas.' },
-            { tag: 'SLIDE 9 • TINDAKAN NYATA', heading: 'Recall Proaktif & Audit Independen', body: 'Penghentian edar harus berbasis bukti sejak di hulu, bukan menunggu penahanan negara tujuan.' },
-            { tag: 'SLIDE 10 • KESIMPULAN', heading: 'Proses Meyakinkan Melindungi Konsumen', body: 'Kepercayaan pasar global hanya pulih lewat investigasi cepat dan transparansi penuh.' }
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Udang Radioaktif: \'Aman\' yang Membahayakan', body: 'Bedah kasus deteksi Cesium-137 pada ekspor udang beku, traceability, dan komunikasi risiko.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Penarikan & Pemulangan Kontainer', body: 'Deteksi Cs-137 memicu tindakan pengawasan dan pemulangan kontainer dari pasar AS.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Angka Ambang vs Keberadaan Kontaminan', body: 'Kadar terukur berada di bawah ambang bahaya akut, namun munculnya radionuklida tetap menjadi persoalan serius.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Dampak Pada Komoditas Ekspor', body: 'Kredibilitas ekspor udang dan rantai pasok pangan teruji oleh transparansi investigasi.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Karakteristik Cesium-137', body: 'Waktu paruh panjang (~30 tahun) dan kemiripan perilaku ion kalium menuntut kehati-hatian ilmiah.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Prevention, Detection, Traceability', body: 'Pengawasan titik kritis, laboratorium terakreditasi, dan ketelusuran batch sangat diperlukan.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Komunikasi Risiko Berbasis Bukti', body: 'Pernyataan aman perlu disertai pembukaan data pengujian dan verifikasi yang jelas.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Evaluasi Celah Sistemik', body: 'Pemantauan lingkungan di kawasan industri dan logistik pangan harus diperketat.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Tindakan Proaktif', body: 'Audit dan penarikan berbasis bukti lebih baik daripada respons reaktif setelah penahanan.' },
+            { tag: 'SLIDE 10 • REFERENSI & KESIMPULAN', heading: 'Kesimpulan & Referensi', body: 'Rujukan: CNBC Indonesia, BBC News Indonesia, ATSDR/NLM (2004), dan FDA (2020, 2025).' }
           ]
         },
         {
           id: 'ketika-algoritma-mengkolonisasi-selera-kita',
-          type: 'Opini',
-          subchannel: 'Pangan & Tantangan Masa Depan',
+          rubric: 'Budaya & Kosmologi Pangan',
           isHero: false,
           title: 'Ketika Algoritma Mengkolonisasi Selera Kita',
-          lead: 'Dari FYP TikTok hingga foodporn Instagram, algoritma bekerja dalam sunyi sebagai bentuk baru gastro-kolonialisme yang meminggirkan pangan lokal demi makanan ultra-proses yang fotogenik.',
+          subtitle: 'Gastro-Kolonialisme di Era Feeds & Representasi Digital',
           author: 'Buzzer Angkringan',
-          role: 'Opini Budaya & Sistem Pangan',
-          date: '2025',
+          role: 'Esai Budaya Pangan & Media Digital',
           readTime: '6 menit baca',
-          tags: ['algoritma', 'gastro-kolonialisme', 'UPF', 'selera', 'angkringan', 'FYP'],
+          tags: ['algoritma', 'gastro-kolonialisme', 'food media', 'UPF', 'kuliner'],
           paragraphs: [
-            'Selera makan sering dipahami sebagai sesuatu yang intim dan personal. Ia lahir dari dapur rumah dan memori masa kecil, dari aroma bumbu yang menempel di tubuh nenek atau ibu, serta dari warisan budaya yang mengendap pelan-pelan. Namun, di era digital yang dipenuhi feeds tanpa akhir, muncul pertanyaan baru: apakah selera yang kita miliki hari ini benar-benar milik kita, atau sebenarnya hasil kurasi algoritma?',
-            'Pertanyaan ini membawa kita ke konsep gastro-kolonialisme. Istilah ini merujuk pada proses ketika kekuatan ekonomi, politik, atau budaya mengubah sistem pangan sedemikian rupa sehingga identitas seseorang, termasuk selera dan rasa yang ia kenali, dibentuk ulang. Chao (2021) menggambarkan gastro-kolonialisme sebagai “the racialized reorganization of food systems that restructures what people can eat, how they live, and who they become.” Di Papua Barat yang menjadi lokasi penelitian Chao, kolonialisme hadir dalam bentuk penggantian makanan pokok, homogenisasi sistem pangan, dan hilangnya relasi masyarakat dengan tanah.',
-            'Jika pengamatan kita diperluas, bentuk gastro-kolonialisme baru mulai muncul: tidak lagi mengubah sistem pangan semata melalui kekuasaan negara, tetapi melalui algoritma yang mengatur apa yang kita lihat, dan akhirnya apa yang kita inginkan.',
-            'Media kuliner—dari resep singkat TikTok hingga foodporn Instagram—bukanlah jendela pasif yang memotret realitas. Ia adalah pembentuk selera. Chao mengingatkan bahwa food media does not merely document taste – it constructs it. Makanan yang tampak berulang di FYP bukanlah sekadar refleksi preferensi publik, melainkan pengarah preferensi itu sendiri.',
-            'Algoritma bekerja dengan logika sederhana: memprioritaskan apa yang lebih menarik secara visual, cepat dikonsumsi, dan memicu reaksi. Makanan yang creamy, meleleh, penuh keju, merah glossy, atau ekstrem secara visual akan lebih sering muncul dibanding makanan tradisional yang penyajiannya sederhana namun kaya makna. Estetika menjadi kompasnya, bukan rasa atau nilai budaya.',
-            'Untuk memahami bagaimana algoritma menjadi aktor besar dalam menentukan makanan layak viral, kita dapat merujuk pada teori food regime dari Philip McMichael: powerful actors structure what is produced, how it circulates, and ultimately what populations consume. Jika dulu kekuatan itu berada di tangan kolonialisme dan korporasi pangan raksasa, hari ini kekuatan itu diperluas menjadi platform digital dan algoritma.',
-            'Fenomena ini tampak dalam cara makanan lokal tampil di platform global. Penelitian Pertiwi et al. (2023) mengenai gastrodiplomasi Indonesia memperingatkan bahwa ketika makanan masuk ke platform global, narasinya rentan direduksi. Sate ditampilkan sekadar sebagai “exotic grilled skewers,” dan jajan pasar diperlakukan sebagai “quirky street food” yang unik tetapi ahistoris.',
-            'Dalam ruang algoritmik ini, makanan yang paling sering viral justru adalah ultra-processed food (UPF)—makanan yang dibuat untuk kamera, bukan untuk tubuh. Saus kemasan, keju olahan, makanan cepat saji, dan resep tiga menit mudah dikonsumsi secara visual dan direkomendasikan platform. Sebaliknya, resep rumahan yang penuh waktu, kesabaran, dan tradisi terpinggirkan oleh nilai visual dan nilai pasar.',
-            'Persoalan ini juga menyangkut kepemilikan narasi. Pertiwi et al. menekankan pentingnya perlindungan hukum dan narasi terhadap warisan kuliner untuk mencegah misappropriation. Algoritma menjelma menjadi penjajah yang bekerja dalam sunyi: tanpa kekerasan, tanpa deklarasi, dan tanpa kita sadari.',
-            'Jika kolonialisme dulu masuk melalui rempah, kini ia masuk melalui rekomendasi video. Perlawanan yang paling sederhana mungkin dapat dimulai dari hal kecil: duduk pada bangku angkringan dengan membeli dua bungkus nasi kucing dan beberapa sate-satean, tanpa harus tunduk pada estetika algoritma. Merayakan makanan bukan sebagai konten, tetapi sebagai warisan hidup.'
+            'Selera makan sering dipahami sebagai sesuatu yang intim dan personal. Ia lahir dari dapur rumah, dan memori masa kecil, dari aroma bumbu yang menempel di tubuh nenek/ibu atau dari warisan budaya yang mengendap pelan-pelan. Namun, di era digital yang dipenuhi feeds tanpa akhir, muncul pertanyaan baru: apakah selera yang kita miliki hari ini benar-benar milik kita? Atau sebenarnya hasil kurasi algoritma?',
+            'Pertanyaan ini membawa kita ke sebuah konsep yang semakin relevan: gastro-kolonialisme. Istilah ini merujuk pada proses ketika kekuatan ekonomi, politik, atau budaya mengubah sistem pangan sedemikian rupa sehingga identitas seseorang, termasuk selera dan rasa yang ia kenali, dapat dibentuk ulang. Chao (2021) menggambarkan gastro-kolonialisme sebagai “the racialized reorganization of food systems that restructures what people can eat, how they live, and who they become.” Di Papua Barat yang menjadi tempat penelitian dari Chao (2021), kolonialisme tidak hadir dalam bentuk serdadu, tetapi dalam bentuk penggantian makanan pokok, homogenisasi sistem pangan, dan hilangnya relasi masyarakat dengan tanah.',
+            'Jika pengamatan kita diperluas, maka bentuk gastro-kolonialisme yang baru mulai muncul: tidak lagi mengubah sistem pangan melalui kekuasaan negara, tetapi melalui algoritma yang mengatur apa yang kita lihat, dan akhirnya apa yang kita inginkan.',
+            'Media kuliner dari resep singkat TikTok hingga foodporn Instagram bukanlah jendela pasif yang memotret realitas. Ia adalah pembentuk selera. Chao (2021) mengingatkan bahwa food media does not merely document taste – it construct it. Pernyataan ini menunjukkan bahwa makanan yang tampak berulang di FYP kita bukanlah sekedar refleksi preferensi publik, melainkan pengarah preferensi itu sendiri.',
+            'Algoritma bekerja dengan logika sederhana. Algoritma akan memprioritaskan apa yang lebih “menarik” secara visual, cepat dikonsumsi, dan memicu reaksi. Maka makanan yang creamy, meleleh, penuh keju, merah glossy, atau ekstrem secara visual akan lebih sering muncul dibanding makanan tradisional yang penyajiannya sederhana namun kaya makna. Estetika adalah kompasnya, bukan rasa. Dampaknya adalah perlahan kita akan mulai mengasosiasikan “enak” dengan sifat-sifat visual itu, bukan dengan kedalaman rasa atau nilai budaya.',
+            'Untuk memahami bagaimana algoritma dapat menjadi “aktor” besar dalam menentukan makanan apa yang layak viral, kita bisa merujuk pada teori food regime dari Philip McMichael. Dalam karyanya yang berjudul “Food Regime and Agragrian Questions” ia menulis: powerful actors structure what is produced, how it circulates, and ultimately what populations consume. Jika dulu kekuatan itu berada di tangan kolonialisme dan korporasi pangan raksasa, hari ini kekuatan itu diperluas menjadi platform digital dan algoritma menjadi aktor baru yang ikut menentukan sirkulasi makanan. Setidaknya dalam bentuk representasinya.',
+            'Fenomena ini tampak jelas dalam bagaimana makanan lokal tampil di platform global. Hasil penelitian Pertiwi et al. (2023) mengenai gastrodiplomasi Indonesia menunjukkan bahwa makanan tradisional memang bisa menjadi alat diplomasi budaya. Namun, penelitian yang sama juga memperingatkan bahwa ketika makanan masuk ke platform global, narasinya dapat direduksi atau disimpangkan. Pertiwi et al. (2023) menulis food becomes a narrative instrument – projecting cultural identity, yet vulnerable to misrepresentation when mediated by global platforms.',
+            'Inilah yang terjadi saat sate ditampilkan sebagai “exotic grilled skewers,” atau jajan pasar diperlakukan sebagai “quirky street food” yang unik tetapi ahistoris. Makanan lokal dipindahkan dari konteks budaya yang kaya ke dalam bingkai visual yang diciptakan untuk konsumsi cepat. Nilainya berubah karena narasinya diambil alih oleh algoritma dan audiens global yang memandangnya sebagai objek, bukan sebagai bagian dari identitas.',
+            'Dalam ruang algoritmik ini, makanan yang paling sering viral justru adalah ultra-processed food (UPF). UPF adalah makanan yang dibuat untuk kamera, bukan untuk tubuh. Saus kemasan, keju olahan, makanan cepat saji, dan resep tiga menit, semua ini mudah dikonsumsi secara visual dan karena itu mudah direkomendasikan oleh platform. Sebaliknya, resep rumahan yang penuh waktu, kesabaran, dan tradisi sering kali tidak memiliki daya tarik visual yang sama. Fenomena ini dapat dibaca sebagai bentuk baru gastro-kolonialisme kapitalistik, di mana nilai budaya terpinggirkan oleh nilai visual dan nilai pasar.',
+            'Namun persoalan ini bukan hanya soal estetika atau rasa. Hal ini juga menyangkut kepemilikan narasi. Pertiwi et al. (2023) menekankan pentingnya perlindungan terhadap warisan kuliner karena rawan disalahgunakan atau diambil alih oleh pihak lain. Cultural food heritage requires legal and narrative protection to prevent misappropriation (Pertiwi et al., 2023).',
+            'Jika kita menggabungkan seluruh dinamika ini, kita akan melihat gambaran besar mengenai algoritma yang bukan lagi sekedar menjadi alat. Ia menjelma menjadi aktor yang membentuk selera, membingkai ulang identitas budaya, dan menciptakan versi baru dari apa yang dianggap “indah’ dan “enak”. Algoritma adalah penjajah yang bekerja dalam sunyi: tanpa kekerasan, tanpa deklarasi, dan tanpa kita sadari.',
+            'Pada akhirnya, pertanyaan yang perlu kita ajukan bukan lagi “apa makanan favorit kita?”, tetapi “apakah selera ini lahir dari pengalaman kita sendiri, atau dari apa yang terus-menerus ditanamkan ke dalam FYP kita?”',
+            'Jika kolonialisme dulu masuk melalui rempah, kini ia masuk melalui rekomendasi video. Perlawanan yang paling sederhana mungkin dapat dimulai dari hal kecil: duduk pada bangku angkringan dengan membeli 2 bungkus nasi kucing dengan beberapa jenis sate-satean, tanpa harus tunduk pada estetika algoritma. Merayakan makanan bukan sebagai konten, tetapi sebagai warisan hidup.'
           ],
           references: [
-            'Chao, S. (2022). Gastrocolonialism: the intersections of race, food, and development in West Papua. The International Journal of Human Rights, 26(5), 811–832.',
-            'Pertiwi, S. A., Muda, M. B., & Osman, N. (2023). Exploring the Legal Dimensions of Culinary Diplomacy: Perspectives from Indonesia’s Gastro Diplomacy Initiatives. Russian Law Journal, 11(4), 704–716.',
-            'McMichael, P. (2013). Food Regimes and Agrarian Questions. Halifax: Fernwood Publishing.'
+            'Chao, S. (2022). Gastrocolonialism: the intersections of race, food, and development in West Papua. The International Journal of Human Rights, 26(5), 811-832.',
+            'Pertiwi, S. A., Muda, M. B., & Osman, N. (2023). EXPLORING THE LEGAL DIMENSIONS OF CULINARY DIPLACY: PERSPECTIVES FROM INDONESIA\'S GASTRO DIPLOMACY INITIATIVES. Russian Law Journal, 11(4), 704-716.',
+            'McMichael, P. (2013). Food regimes and agrarian questions (pp. 21-60). Halifax: Fernwood Publishing.'
           ],
           slides: [
-            { tag: 'SLIDE 1 • JUDUL', heading: 'Ketika Algoritma Mengkolonisasi Selera Kita', body: 'Apakah makanan favorit kita lahir dari dapur rumah atau dikurasi oleh linimasa FYP?' },
-            { tag: 'SLIDE 2 • KONSEP', heading: 'Apa Itu Gastro-Kolonialisme?', body: 'Reorganisasi sistem pangan yang membentuk ulang apa yang dimakan dan identitas budaya masyarakat (Chao).' },
-            { tag: 'SLIDE 3 • MEDIA KULINER', heading: 'Platform Tidak Sekadar Memotret Rasa', body: 'Media sosial kuliner secara aktif mengonstruksi selera dan mengarahkan keinginan konsumsi publik.' },
-            { tag: 'SLIDE 4 • LOGIKA VISUAL', heading: 'Estetika Mengalahkan Kedalaman Rasa', body: 'Tampilan meleleh, keju, dan glossy lebih diprioritaskan algoritma daripada masakan tradisional yang bersahaja.' },
-            { tag: 'SLIDE 5 • FOOD REGIME', heading: 'Algoritma Sebagai Aktor Rezim Pangan', body: 'Merujuk Philip McMichael, platform digital kini ikut mengatur sirkulasi dan representasi konsumsi global.' },
-            { tag: 'SLIDE 6 • REDUKSI NARASI', heading: 'Kuliner Lokal Jadi Objek Ahistoris', body: 'Sate dan jajan pasar kerap direduksi sekadar menjadi "exotic street food" tanpa konteks sejarahnya.' },
-            { tag: 'SLIDE 7 • DOMINASI UPF', heading: 'Ultra-Processed Food Dibuat untuk Kamera', body: 'Makanan ultra-proses mendominasi viralitas, sementara masakan rumahan sarat tradisi terpinggirkan.' },
-            { tag: 'SLIDE 8 • KEPEMILIKAN NARASI', heading: 'Perlindungan Warisan Kuliner', body: 'Tanpa perlindungan narasi dan hukum, kekayaan kuliner lokal rentan diambil alih dan didangkalkan.' },
-            { tag: 'SLIDE 9 • PENJAJAH SUNYI', heading: 'Kolonialisme Baru Lewat Rekomendasi Video', body: 'Jika dulu kolonialisme masuk lewat rempah, kini ia bekerja senyap lewat rekomendasi layar.' },
-            { tag: 'SLIDE 10 • PERLAWANAN KECIL', heading: 'Kembali ke Bangku Angkringan', body: 'Rayakan makanan sebagai warisan hidup di meja makan nyata, bukan sekadar komoditas konten.' }
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Ketika Algoritma Mengkolonisasi Selera Kita', body: 'Menelaah bagaimana feeds dan algoritma memengaruhi selera serta representasi pangan.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Gastro-Kolonialisme', body: 'Perubahan sistem pangan dan relasi budaya yang memengaruhi apa yang dikonsumsi dan dimaknai.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Media Pangan Membentuk Selera', body: 'Konten visual kuliner tidak sekadar merekam selera, tetapi ikut mengarahkan preferensi.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Estetika Visual vs Kedalaman Rasa', body: 'Tampilan yang mencolok dan cepat dikonsumsi sering unggul di lini masa dibanding sajian tradisional.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Food Regime & Platform Digital', body: 'Aktor sirkulasi informasi dan pasar ikut menentukan visibilitas berbagai jenis pangan.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Reduksi Narasi Kuliner Lokal', body: 'Makanan tradisional dapat kehilangan konteks budayanya ketika dibingkai secara ahistoris.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Dominasi Ultra-Processed Food', body: 'Makanan olahan dan resep instan sering lebih mudah viral ketimbang proses kuliner rumahan.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Perlindungan Warisan Kuliner', body: 'Narasi dan identitas pangan tradisional perlu dijaga agar tidak terdistorsi.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Kembali ke Pengalaman Pangan Nyata', body: 'Merayakan makanan sebagai warisan hidup dan kebersamaan, bukan sekadar tontonan.' },
+            { tag: 'SLIDE 10 • REFERENSI & KESIMPULAN', heading: 'Kesimpulan & Referensi', body: 'Rujukan: Chao (2022), Pertiwi et al. (2023), dan McMichael (2013).' }
           ]
         },
         {
-          id: 'membaca-ulang-program-mbg-kediri',
-          type: 'Opini',
-          subchannel: 'Kritik Program Pemerintah',
+          id: 'membaca-ulang-program-mbg',
+          rubric: 'Keamanan & Kebijakan Pangan',
           isHero: false,
           title: 'Membaca Ulang Program Makan Bergizi Gratis',
-          lead: 'Berdasarkan temuan lapangan terhadap 30 responden di Desa Pule, Kabupaten Kediri: MBG meringankan beban keluarga desa, namun menyisakan ketimpangan wilayah dan tekanan harga pada petani.',
+          subtitle: 'Berdasarkan temuan lapangan di Desa Pule, Kabupaten Kediri',
           author: 'Mohamad Ali Maskur',
-          role: 'Disunting Bagus Oxtavianto • Visual Muhammad Yassin',
-          date: '2025',
-          readTime: '6 menit baca',
-          tags: ['MBG', 'Kediri', 'petani', 'stunting', 'survei lapangan', 'gabah'],
+          role: 'Disunting oleh Bagus Oxtavianto • Visual oleh Muhammad Yassin',
+          readTime: '7 menit baca',
+          tags: ['MBG', 'Kediri', 'stunting', 'petani', 'survei desa'],
           paragraphs: [
             'Program Makan Bergizi Gratis (MBG) menjadi salah satu program unggulan pemerintahan Presiden Prabowo. Untuk mendukung pelaksanaannya, pemerintah telah membangun ribuan dapur MBG di berbagai wilayah Indonesia. Namun, hingga saat ini, persebaran dapur tersebut belum merata, sehingga manfaat program ini juga belum dirasakan secara setara.',
-            'Pelaksanaan MBG masih paling masif di Pulau Jawa, sementara di wilayah lain program ini masih sangat terbatas. Ketika pelaksanaannya tidak merata, yang dipertaruhkan bukan hanya efektivitas program, tetapi juga rasa keadilan bagi masyarakat yang seharusnya menjadi sasaran utama.',
-            'Tujuan utama MBG adalah pencegahan stunting. Namun, mengacu pada rekomendasi WHO, pencegahan stunting paling efektif dilakukan sejak masa kehamilan melalui pemenuhan gizi ibu hamil dan bayi sejak dalam kandungan. MBG dapat bermanfaat bagi anak usia sekolah, tetapi tidak bisa berdiri sendiri sebagai strategi utama pencegahan stunting.',
-            'Selain itu, MBG diklaim mampu memperkuat ekonomi lokal dengan melibatkan petani dan nelayan sebagai pemasok bahan pangan. Namun di lapangan, petani masih menghadapi tekanan harga, termasuk praktik pembelian Gabah Kering Panen (GKP) di bawah harga minimum. Dengan anggaran sekitar Rp10.000–Rp15.000 per porsi, keterbatasan anggaran kerap mendorong penekanan harga bahan pangan sehingga beban efisiensi justru ditanggung petani.',
-            'Jika melihat respons masyarakat, terdapat perbedaan jelas antara kota dan desa. Di perkotaan muncul kritik soal prioritas kebijakan, menu, hingga kasus keracunan. Sebaliknya, di wilayah pedesaan dan pelosok, MBG cenderung diterima lebih positif.',
-            'Berdasarkan survei terhadap 30 responden di Dusun Sumberbendo, Desa Pule, Kecamatan Kandat, Kabupaten Kediri, sebanyak
+            'Pelaksanaan MBG masih paling masif di Pulau Jawa. Sementara itu, di wilayah lain program ini masih sangat terbatas. Kondisi ini memunculkan pertanyaan sederhana: kapan masyarakat di daerah lain bisa merasakan manfaat MBG seperti yang sudah dirasakan di Pulau Jawa?',
+            'Ketimpangan ini menjadi penting untuk dibahas, karena MBG bukan sekadar program bantuan pangan, melainkan intervensi negara terhadap persoalan gizi, pendidikan, dan ketimpangan sosial. Ketika pelaksanaannya tidak merata, yang dipertaruhkan bukan hanya efektivitas program, tetapi juga rasa keadilan bagi masyarakat yang seharusnya menjadi sasaran utama.',
+            'Untuk menjawab pertanyaan tersebut, perlu melihat MBG secara lebih utuh, baik kelebihan maupun kekurangannya. Tujuan utama MBG adalah pencegahan stunting. Namun, perlu dicermati apakah pendekatan ini sudah tepat. Mengacu pada rekomendasi WHO, pencegahan stunting paling efektif dilakukan sejak masa kehamilan, melalui pemenuhan gizi ibu hamil dan bayi sejak dalam kandungan.',
+            'Dalam konteks ini, MBG perlu ditempatkan secara proporsional. Program ini dapat memberikan manfaat, terutama bagi anak usia sekolah, tetapi tidak bisa berdiri sendiri sebagai strategi utama pencegahan stunting. Tanpa penguatan intervensi gizi sejak kehamilan, MBG berisiko menjadi solusi yang datang ketika persoalan sudah terlambat ditangani.',
+            'Selain itu, MBG juga diklaim mampu memperkuat ekonomi lokal dengan melibatkan petani dan nelayan sebagai pemasok bahan pangan. Secara konsep, tujuan ini patut diapresiasi. Namun, di lapangan, realisasinya masih menyisakan persoalan. Petani masih menghadapi tekanan harga, termasuk praktik pembelian Gabah Kering Panen (HGKP) di bawah harga minimum yang seharusnya berlaku.',
+            'Dengan anggaran MBG yang hanya sekitar Rp10.000–Rp15.000 per porsi, muncul pertanyaan penting: apakah dapur MBG mampu menyerap produk petani dengan harga yang layak? Pada praktiknya, keterbatasan anggaran justru sering mendorong penekanan harga bahan pangan, sehingga beban efisiensi lebih banyak ditanggung oleh petani.',
+            'Kondisi ini menunjukkan bahwa persoalan MBG tidak hanya berhenti pada dapur dan menu makanan, tetapi juga menyentuh struktur rantai pangan. Ketika harga bahan pangan ditekan demi menyesuaikan anggaran, maka pertanyaan yang perlu diajukan adalah: siapa yang sebenarnya menanggung biaya dari program sosial ini?',
+            'Jika melihat respons masyarakat, pelaksanaan MBG menunjukkan perbedaan yang cukup jelas antara wilayah perkotaan dan pedesaan. Di wilayah perkotaan, tidak sedikit masyarakat yang menyampaikan kritik dan penolakan. Alasannya beragam, mulai dari soal prioritas kebijakan, menu yang dinilai belum sesuai kebutuhan gizi, persoalan kebersihan dan keamanan makanan, hingga munculnya kasus keracunan.',
+            'Sebaliknya, di wilayah pedesaan dan pelosok, MBG cenderung diterima lebih positif. Untuk melihat bagaimana program ini dirasakan secara langsung oleh masyarakat, khususnya di wilayah pedesaan, kami melakukan survei sederhana guna menangkap pengalaman penerima manfaat. Temuan ini menjadi penting untuk memahami bagaimana satu kebijakan yang sama dapat menghasilkan respons yang berbeda, tergantung pada konteks sosial dan ekonomi wilayahnya.',
+            'Berdasarkan survei terhadap 30 responden di Dusun Sumberbendo, Desa Pule, Kecamatan Kandat, Kabupaten Kediri, mayoritas responden menyatakan bahwa MBG memberikan manfaat nyata. Sebanyak 25 dari 30 responden menyatakan setuju dan sangat setuju bahwa MBG membantu mengurangi beban pengeluaran keluarga untuk kebutuhan makan anak sekolah. Bagi keluarga pedesaan, program ini dinilai mampu meringankan pengeluaran harian secara langsung.',
+            'Terkait pemenuhan gizi, 20 responden menilai bahwa makanan yang diberikan melalui MBG sudah cukup memenuhi kebutuhan gizi anak. Meski demikian, masih ada sebagian responden yang merasa kualitas gizi perlu terus ditingkatkan.',
+            'Dari sisi kebersihan dan keamanan makanan, 17 responden menyatakan pelaksanaan MBG sudah berjalan cukup baik. Namun, adanya respon yang menyatakan tidak setuju menunjukkan bahwa aspek higienitas dan keamanan pangan belum sepenuhnya konsisten di lapangan.',
+            'Sementara itu, 24 responden menyatakan MBG berdampak positif terhadap konsentrasi dan fokus belajar anak selama jam sekolah. Dampak ini dirasakan terutama di sekolah dengan jam belajar yang panjang atau sistem full day school di mana anak membutuhkan asupan energi yang cukup hingga sore hari.',
+            'Meski memberikan manfaat, mayoritas responden juga menilai bahwa MBG masih perlu banyak perbaikan. Sebanyak 18 responden menyatakan bahwa program ini perlu ditingkatkan, terutama dalam hal pemerataan pelaksanaan dan kualitas makanan.',
+            'Temuan ini menunjukkan bahwa penerimaan masyarakat terhadap MBG sangat dipengaruhi oleh kondisi ekonomi dan akses pangan sehari-hari. Bagi masyarakat pedesaan, MBG bukan sekadar program tambahan, melainkan bantuan yang benar-benar mengisi kebutuhan dasar. Di titik inilah, perbedaan respons antara kota dan desa menjadi relevan untuk dibaca, bukan untuk dipertentangkan, tetapi untuk dipahami sebagai cerminan ketimpangan kebutuhan.',
+            'Oleh karena itu, perdebatan mengenai MBG seharusnya tidak berhenti pada pro dan kontra semata. Yang lebih penting adalah memastikan bahwa program ini benar-benar menjawab kebutuhan kelompok yang paling membutuhkan, tanpa menciptakan persoalan baru di sektor pangan dan produksi.',
+            'Kesimpulan: Program Makan Bergizi Gratis (MBG) menunjukkan adanya keberpihakan negara terhadap isu gizi anak dan kesejahteraan sosial. Namun, dalam pelaksanaannya, masih terdapat berbagai persoalan, mulai dari ketimpangan pemerataan, pendekatan pencegahan stunting yang belum sepenuhnya tepat, hingga lemahnya perlindungan terhadap petani sebagai produsen pangan. Di sisi lain, temuan di wilayah pedesaan menunjukkan bahwa MBG mampu memberikan manfaat nyata, baik dalam mengurangi beban pengeluaran keluarga maupun meningkatkan fokus belajar anak. Karena itu, MBG tidak bisa dinilai secara hitam-putih sebagai program yang sepenuhnya gagal atau berhasil, melainkan perlu terus dievaluasi dan diperbaiki agar manfaatnya bisa dirasakan secara adil dan berkelanjutan.'
+          ],
+          references: [
+            'Temuan lapangan dan survei 30 responden di Dusun Sumberbendo, Desa Pule, Kecamatan Kandat, Kabupaten Kediri.',
+            'Disunting oleh Bagus Oxtavianto • Visual oleh Muhammad Yassin.'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Membaca Ulang Program MBG', body: 'Catatan lapangan dari Dusun Sumberbendo, Desa Pule, Kecamatan Kandat, Kabupaten Kediri.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Ketimpangan Persebaran', body: 'Pelaksanaan masih terpusat di Jawa sementara wilayah lain masih terbatas.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Pencegahan Stunting & 1000 HPK', body: 'Intervensi sejak kehamilan tetap krusial dan tidak dapat digantikan program tunggal.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Tekanan Harga di Tingkat Petani', body: 'Efisiensi anggaran porsi berpotensi menekan harga penyerapan komoditas petani.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Respons Desa vs Kota', body: 'Kebutuhan ekonomi dan akses pangan memengaruhi cara warga menilai program.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Ringankan Beban Keluarga Desa', body: '25 dari 30 responden di lokasi survei merasakan bantuan pada pengeluaran makan anak.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Dampak Pada Fokus Belajar', body: '24 dari 30 responden menilai asupan membantu konsentrasi selama jam sekolah.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Catatan Higienitas & Kualitas', body: 'Sebagian responden menilai mutu gizi dan kebersihan masih perlu konsistensi.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Kebutuhan Evaluasi Berkelanjutan', body: 'Perbaikan tata kelola dan pemerataan diperlukan agar manfaat tepat sasaran.' },
+            { tag: 'SLIDE 10 • KESIMPULAN & TIM', heading: 'Kesimpulan & Tim Penulis', body: 'Penulis: Mohamad Ali Maskur • Editor: Bagus Oxtavianto • Visual: Muhammad Yassin.' }
+          ]
+        },
+        {
+          id: 'ritual-lawas-bagaimana-ngopi-bertahan',
+          rubric: 'Budaya & Kosmologi Pangan',
+          isHero: false,
+          title: 'Ritual Lawas: Bagaimana “Ngopi” Bertahan di Tengah Perubahan Selera',
+          subtitle: 'Dari Ruang Ketiga hingga Simbol Gaya Hidup dan Realitas Pangan',
+          author: 'Penulis Esai Teripang',
+          role: 'Budaya Ngopi, Ruang Ketiga & Sistem Pangan',
+          readTime: '6 menit baca',
+          tags: ['ngopi', 'third place', 'coffee shop', 'budaya konsumsi', 'pangan'],
+          paragraphs: [
+            'Dalam beberapa tahun terakhir, budaya ngopi di Indonesia menunjukkan daya tahan yang relatif unik dibandingkan tren konsumsi lain yang sempat viral namun cepat meredup. Di tengah silih bergantinya popularitas minuman, mulai dari es kepal milo, dalgona coffee, hingga berbagai varian matcha. “Ngopi” tidak hanya bertahan, tetapi justru mengalami transformasi dalam bentuk, makna, dan fungsi sosialnya.',
+            'Fenomena ini tidak dapat dipahami semata-mata sebagai kebiasaan konsumsi minuman berkafein. Ngopi telah berevolusi menjadi praktik sosial lintas generasi, medium ekspresi identitas, sekaligus bagian dari struktur ekonomi dan budaya kerja modern. Pertanyaannya kemudian menjadi lebih mendasar: mengapa budaya ngopi mampu bertahan dan berkembang di tengah masyarakat kontemporer yang serba cepat, mudah bosan, dan sangat dipengaruhi logika tren?',
+            'Untuk menjawabnya, ngopi perlu dibaca sebagai praktik sosial yang terus bernegosiasi dengan perubahan teknologi, pola kerja, relasi sosial, serta cara individu memaknai waktu luang. Dalam konteks ini, teori third place atau ruang ketiga yang diperkenalkan oleh Ray Oldenburg menjadi relevan. Oldenburg menjelaskan ruang ketiga sebagai ruang sosial di luar rumah (first place) dan tempat kerja (second place) yang berfungsi sebagai ruang perjumpaan informal, egaliter, dan cair.',
+            'Warung kopi dan kedai kopi, dalam berbagai bentuknya, secara historis memenuhi fungsi ruang ketiga tersebut. Ia menjadi tempat singgah, berbincang, bertukar gagasan, hingga membangun jejaring sosial tanpa tuntutan formalitas. Fungsi ini telah melekat pada kedai kopi sejak awal kemunculannya. Kedai kopi tercatat muncul di kawasan Timur Tengah pada abad ke-15 yang kemudian menyebar ke Eropa pada abad ke-17 sebagai ruang diskusi publik. Di Prancis, kafe-kafe Paris menjadi tempat bertemunya gagasan pencerahan dan sering disebut sebagai salah satu ruang lahirnya diskursus yang mengarah pada Revolusi Prancis. Warung kopi dan kedai kopi, dalam berbagai bentuknya, kemudian beroperasi sebagai ruang ketiga yang memungkinkan interaksi sosial tanpa tuntutan formalitas. Di sinilah ngopi memperoleh daya tahannya: ia menyediakan ruang sosial yang fleksibel dan relatif inklusif di tengah masyarakat yang semakin terfragmentasi.',
+            'Media sosial memainkan peran penting dalam perubahan ini. Kopi tidak lagi hadir hanya sebagai objek konsumsi, melainkan sebagai objek representasi. Secangkir kopi kerap tampil bersama narasi visual tertentu: meja kayu minimalis, pencahayaan alami, latte art yang memikat, atau laptop yang terbuka di depan penggunanya. Semua elemen ini bukan sekedar merekam aktivitas, tetapi membingkai ngopi sebagai bagian dari identitas dan gaya hidup.',
+            'Dewasa ini, fungsi ruang ketiga mengalami pergeseran. Aktivitas ngopi yang dahulu berlangsung di ruang sederhana kini berpindah ke ruang publik yang lebih terkurasi secara visual dan simbolik. Media sosial berperan penting dalam perubahan ini dengan mengubah kopi dari objek konsumsi menjadi objek representasi. Secangkir kopi kerap hadir bersama narasi visual yang membingkai ngopi sebagai bagian dari identitas dan gaya hidup urban.',
+            'Meski demikian, ngopi tetap mempertahankan karakter dasarnya sebagai ritual sosial ringan. Sebagai ruang ketiga versi kontemporer, kedai kopi kini juga berfungsi sebagai ruang kerja alternatif, tempat jeda, sekaligus arena representasi diri. Sifat ini yang membuat ngopi relevan dengan logika media sosial dan multitasking, serta relevan di tengah ritme hidup yang cepat dan terdigitalisasi.',
+            'Ketahanan budaya ngopi semakin terlihat ketika dibandingkan dengan tren minuman lain yang bersifat musiman. Popularitas minuman viral umumnya bertumpu pada unsur kebaruan dan sensasi sesaat, sehingga cepat kehilangan daya tarik ketika sensasi tersebut memudar. Ngopi bergerak dengan logika yang berbeda. Ia tidak berdiri sebagai tren tunggal, melainkan sebagai praktik sosial yang memiliki fungsi fisiologis, akar budaya panjang, serta peran sebagai ruang ketiga yang terus menyesuaikan diri dengan konteks zamannya.',
+            'Namun, di balik fleksibilitas tersebut, muncul paradoks dalam praktik ngopi modern. Meski tampa inklusif dan lintas kelas, dari warung kopi pinggir jalan hingga specialty coffe shop, tidak semua ruang ngopi beroperasi secara egaliter. Estetisasi ruang ketiga melalui coffe shop tertentu justru berpotensi menggeser sifat inklusifnya menjadi ruang yang sarat simbol kelas, konsumsi, dan citra.',
+            'Aktivitas ngopi di coffee shop telah bergeser menjadi ruang pameran gaya hidup, di mana anak muda mengekspresikan gengsi, eksistensi diri, dan membangun citra melalui media sosial. Dalam kondisi ini, nilai guna kopi sebagai pangan perlahan bergeser menjadi nilai simbolik. Kopi lebih sering dibicarakan sebagai bagian dari gaya hidup urban dibandingkan sebagai produk pangan yang lahir dari kerja petani, relasi sosial, dan sistem pangan yang kompleks.',
+            'Membaca ngopi sebagai ruang ketiga tidak cukup jika hanya berhenti pada perayaan interaksi sosial dan estetika ruang. Perlu ada kesadaran bahwa ngopi adalah komoditas pangan dengan implikasi struktural: mulai dari relasi produksi, distribusi nilai hingga keberlanjutan lingkungan. Tanpa kesadaran ini, ruang ketiga yang tercipta justru berisiko memisahkan konsumen dari realitas pangan yang menopangnya.',
+            'Pada akhirnya, budaya ngopi menunjukkan bagaimana suatu praktik konsumsi dapat bertahan dan beradaptasi dengan perubahan zaman. Namun, ia juga mengingatkan bahwa ketika pangan terlalu larut dalam citra dan representasi, konteks produksinya mudah terpinggirkan. Tantangannya bukan pada menghentikan ngopi sebagai ruang ketiga atau gaya hidup, melainkan pada mengembalikan kesadaran bahwa setiap ruang ngopi selalu terhubung dengan sistem pangan yang nyata.'
+          ],
+          references: [
+            'Evolusi Budaya Ngopi di Indonesia. https://medium.com/@berniedunda/evolusi-budaya-ngopi-di-indonesia-26ac857c978e',
+            'Suryani, C. D., & Kristiyani, D. N. (2021). Studi Fenomenologi Pada Gaya Hidup Baru Anak Muda Sebagai Pengunjung Coffee Shop Di Kota Salatiga. PRecious: Public Relations Journal, 1(2), 177-201.'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Ritual Lawas: Bagaimana “Ngopi” Bertahan', body: 'Menelusuri ketahanan praktik ngopi di tengah perubahan tren dan gaya hidup.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Melampaui Tren Sesaat', body: 'Ngopi bertahan bukan sekadar sensasi viral, melainkan praktik sosial lintas waktu.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Konsep Third Place', body: 'Ruang perjumpaan di luar rumah dan tempat kerja yang memfasilitasi interaksi.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Jejak Historis Kedai Kopi', body: 'Sejak lama ruang ngopi menjadi tempat diskusi, perjumpaan, dan pertukaran gagasan.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Representasi di Media Sosial', body: 'Visualisasi kedai dan secangkir kopi membentuk citra serta ruang kerja alternatif.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Pergeseran Makna & Simbol', body: 'Estetisasi ruang dapat membawa nuansa simbolik dan gaya hidup urban.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Nilai Guna vs Nilai Simbolik', body: 'Fokus pada citra kadang membuat aspek komoditas dan produksi kurang tersorot.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Keterkaitan Dengan Sistem Pangan', body: 'Kopi tetap merupakan komoditas pangan yang terhubung dengan petani dan rantai pasok.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Kesadaran Konteks Pangan', body: 'Menjaga kesadaran atas asal-usul pangan melengkapi pengalaman ruang ngopi.' },
+            { tag: 'SLIDE 10 • REFERENSI & KESIMPULAN', heading: 'Kesimpulan & Referensi', body: 'Rujukan: Evolusi Budaya Ngopi di Indonesia & Suryani dan Kristiyani (2021).' }
+          ]
+        },
+        {
+          id: 'ketika-perang-iran-israel-mengancam-sumber-air-timur-tengah',
+          rubric: 'Geopolitik & Ekonomi Pangan',
+          isHero: false,
+          title: 'Ketika Perang Iran–Israel Mengancam Sumber Air Timur Tengah',
+          subtitle: 'Water Stress, Fasilitas Desalinasi, dan Kerentanan Abad ke-21',
+          author: 'Penulis Esai Teripang',
+          role: 'Geopolitik Sumber Daya Air & Ketahanan Kawasan',
+          readTime: '6 menit baca',
+          tags: ['Iran-Israel', 'water stress', 'desalinasi', 'Timur Tengah', 'krisis air'],
+          paragraphs: [
+            '“I hope everyone had a nice break and welcome back to the end of the world.” Kalimat pembuka dari Professor Jiang dalam kanal YouTube Predictive History itu terdengar seperti hiperbola. Namun kalimat berikutnya jauh lebih mengganggu: “But I promise you that after this war is done the world will never be the same again.”',
+            'Pernyataan tersebut memancing satu pertanyaan besar: apakah konflik yang sedang berkembang di Timur Tengah benar-benar menandai sebuah titik balik sejarah dunia? Dalam beberapa minggu terakhir, konflik antara Amerika Serikat, Israel, dan Iran telah berkembang dari ketegangan geopolitik menjadi konflik militer terbuka. Serangan udara Amerika Serikat dan Israel terhadap berbagai target di Iran memicu balasan berupa serangan drone dan rudal Iran ke berbagai fasilitas di kawasan Teluk. Eskalasi ini tidak hanya memicu korban jiwa dan kerusakan infrastruktur, tetapi juga mengguncang stabilitas ekonomi global, mulai dari lonjakan harga energi hingga gangguan jalur perdagangan di Selat Hormuz.',
+            'Namun di balik narasi klasik tentang minyak dan geopolitik, Timur Tengah sebenarnya sedang menghadapi persoalan yang jauh lebih mendasar: krisis air. Banyak negara di kawasan ini hidup dalam kondisi water stress yang sangat tinggi. Antara tahun 1987 hingga 2017, tingkat water stress di kawasan Timur Tengah dan Afrika Utara meningkat lebih dari dua kali lipat, dari 8.411 persen menjadi 16.422 persen. Tren tersebut belum menunjukkan tanda mereda. Laporan terbaru Perserikatan Bangsa-Bangsa bahkan menunjukkan bahwa sekitar 83 persen populasi di kawasan ini kini hidup di bawah kondisi extreme water stress, menjadikannya wilayah dengan tekanan air tertinggi di dunia.',
+            'Apa Itu Water Stress? Water stress adalah kondisi ketika permintaan air suatu wilayah hampir atau bahkan melampaui ketersediaan sumber daya air yang dapat diperbarui. Sebuah negara dikatakan mengalami extreme water stress ketika lebih dari 80% sumber daya airnya digunakan setiap tahun. Kondisi ini berarti sedikit sekali cadangan air yang tersisa untuk menghadapi kekeringan, pertumbuhan penduduk, atau gangguan distribusi. Banyak negara Timur Tengah berada pada kategori ini karena empat faktor utama: (1) curah hujan yang sangat rendah, (2) sungai besar yang terbatas, (3) ketergantungan pada air tanah yang terus menurun, serta (4) pertumbuhan kota dan industri yang cepat.',
+            'Di kawasan Teluk seperti Arab Saudi, Uni Emirat Arab, dan Bahrain, masalah ini menjadi sangat akut karena sebagian besar wilayahnya merupakan gurun tanpa sungai permanen. Dalam kondisi seperti ini, keberlangsungan hidup kota-kota modern di kawasan tersebut bergantung pada satu teknologi kunci: desalination plant.',
+            'Desalination plant adalah fasilitas industri yang mengubah air laut menjadi air tawar dengan menghilangkan kandungan garam dan mineral melalui proses seperti distilasi termal atau reverse osmosis. Teknologi ini memungkinkan negara-negara gurun untuk menyediakan air minum bagi jutaan penduduknya. Ketergantungan negara-negara Teluk terhadap teknologi ini sangat besar. Di Kuwait misalnya, sekitar 90% air minum berasal dari teknologi ini. Kota-kota seperti Dubai, Riyadh, dan Kuwait City secara harfiah hanya dapat bertahan hidup karena adanya ratusan fasilitas pengolahan air laut ini.',
+            'Ketergantungan tersebut tidak muncul dalam waktu singkat. Negara-negara Teluk mulai membangun fasilitas desalinasi secara besar-besaran sejak dekade 1950-an, ketika eksploitasi minyak membawa pertumbuhan kota yang sangat cepat di wilayah yang hampir tidak memiliki sumber air tawar alami. Salah satu instalasi awal dibangun di Kuwait pada tahun 1951 menggunakan teknologi distilasi sederhana. Seiring pertumbuhan populasi dan urbanisasi yang pesat, pembangunan fasilitas ini berkembang menjadi infrastruktur vital bagi negara-negara di kawasan tersebut.',
+            'Dalam beberapa dekade berikutnya, negara-negara Teluk menjelma menjadi pusat produksi air desalinasi terbesar di dunia. Saat ini kawasan Teluk menyumbang sekitar 40 persen dari total kapasitas desalinasi global. Arab Saudi bahkan menjadi negara dengan kapasitas desalinasi terbesar di dunia, dengan puluhan fasilitas besar yang tersebar di sepanjang pesisir Laut Merah dan Teluk Persia. Salah satu fasilitas terbesar adalah Ras Al-Khair desalination plant yang mampu memproduksi lebih dari satu juta meter kubik air tawar per hari, cukup untuk memenuhi kebutuhan jutaan penduduk.',
+            'Di Uni Emirat Arab, sistem desalinasi menjadi tulang punggung penyediaan air bagi kota-kota modern seperti Dubai dan Abu Dhabi. Sebagian besar pasokan air domestik di negara ini berasal dari instalasi desalinasi yang terintegrasi dengan pembangkit listrik. Hal yang sama terjadi di Bahrain dan Qatar, di mana air laut yang diolah melalui teknologi reverse osmosis menjadi sumber utama air minum bagi penduduk.',
+            'Skala ketergantungan ini menjadikan fasilitas desalinasi bukan sekadar infrastruktur teknis, tetapi juga fondasi keberlangsungan hidup negara-negara gurun modern. Tanpa instalasi tersebut, kota-kota metropolitan yang tumbuh di tengah gurun praktis tidak memiliki sumber air alternatif dalam jumlah yang cukup untuk menopang populasi dan aktivitas ekonominya.',
+            'Jika konflik Iran dengan Amerika Serikat dan Israel meluas ke negara-negara Teluk, maka desalination plant dapat menjadi target strategis. Berbeda dengan fasilitas minyak yang memiliki banyak alternatif distribusi, infrastruktur air jauh lebih sulit digantikan dalam waktu cepat. Sebagian kota di Teluk bahkan hanya memiliki cadangan air untuk beberapa hari. Para analis keamanan menyebut fasilitas desalinasi sebagai “soft targets” karena kerusakan pada beberapa instalasi besar saja dapat langsung memutus pasokan air bagi jutaan orang. Berbeda dengan infrastruktur energi yang memiliki jaringan distribusi alternatif, sistem penyediaan air di banyak negara Teluk sangat terpusat pada sejumlah instalasi besar di wilayah pesisir. Serangan terhadap fasilitas tersebut tidak hanya akan menimbulkan kerusakan infrastruktur, tetapi juga berpotensi memicu krisis kemanusiaan dalam waktu yang sangat cepat.',
+            'Perang di Timur Tengah sering dipahami sebagai konflik energi, ideologi, atau geopolitik tradisional. Namun perubahan iklim dan tekanan demografis sedang mengubah lanskap tersebut. Air kini menjadi infrastruktur yang menopang keberlangsungan negara-negara gurun modern. Jika minyak adalah sumber kekuatan abad ke-20, maka air mungkin akan menjadi sumber kerentanan abad ke-21.',
+            'Dalam konteks inilah peringatan Professor Jiang terdengar lebih masuk akal. Konflik antara Iran, Amerika Serikat, dan Israel mungkin tidak hanya menentukan keseimbangan kekuatan militer di Timur Tengah, tetapi juga menentukan siapa yang dapat mengendalikan sumber daya paling mendasar bagi kehidupan: air. Dan jika infrastruktur air itu runtuh, maka bukan hanya geopolitik yang berubah, melainkan juga kemungkinan keberlangsungan kota-kota modern di gurun Timur Tengah.'
+          ],
+          references: [
+            'Turkiye Today. Iran\'s possible attacks on Gulf desalination plants may devastate the region. https://www.turkiyetoday.com/region/irans-possible-attacks-on-gulf-desalination-plants-may-devastate-the-region-3215639',
+            'Al Jazeera (2023). World Water Day: Mapping water stress across the Middle East. https://www.aljazeera.com/news/2023/3/22/world-water-day-mapping-water-stress-across-the-middle-east',
+            'Predictive History (YouTube). https://www.youtube.com/watch?v=jIS2eB-rGv0&t=266s',
+            'Zawya. Middle East set for surge in demand for desalinated water. https://www.zawya.com/en/business/energy/middle-east-set-for-surge-in-demand-for-desalinated-water-ssu7yhz2',
+            'TIME. Water Is the New Oil in the Gulf. https://time.com/6556469/water-new-oil-gulf',
+            'Fortune (2026). Iran War: It\'s Not the Oil, It\'s the Water. https://fortune.com/2026/03/05/iran-war-its-not-the-oil-its-the-water',
+            'Middle East Policy Council (2024). UN World Water Development Report 2024. https://mepc.org/commentaries/un-world-water-development-report-2024/'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Ketika Perang Iran–Israel Mengancam Sumber Air Timur Tengah', body: 'Di balik konflik minyak dan geopolitik, krisis air menjadi titik kerentanan paling mendasar di Timur Tengah.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: '83% Populasi Dalam Extreme Water Stress', body: 'Sebagian besar penduduk Timur Tengah dan Afrika Utara hidup di bawah tekanan air ekstrem tanpa sungai permanen.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Empat Faktor Krisis Air Kawasan', body: 'Curah hujan sangat rendah, keterbatasan sungai besar, penyusutan air tanah, serta urbanisasi cepat.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Desalination Plant Sebagai Tulang Punggung', body: 'Fasilitas pengolahan air laut menopang kebutuhan air minum kota-kota gurun seperti Dubai, Riyadh, dan Kuwait City.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: '40% Kapasitas Desalinasi Global di Teluk', body: 'Kawasan Teluk menyumbang sekitar 40% kapasitas desalinasi dunia, dengan Ras Al-Khair memproduksi >1 juta m3/hari.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Kerentanan "Soft Targets"', body: 'Fasilitas desalinasi terpusat di pesisir dan sulit digantikan cepat, sementara cadangan air kota hanya bertahan beberapa hari.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Risiko Krisis Kemanusiaan Cepat', body: 'Kerusakan pada beberapa instalasi utama saja dapat langsung memutus pasokan air jutaan penduduk.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Dari Minyak ke Kerentanan Air', body: 'Jika minyak adalah sumber kekuatan abad ke-20, air menjadi sumber kerentanan strategis abad ke-21.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Titik Balik Geopolitik Sumber Daya', body: 'Eskalasi militer berisiko mengubah kelangsungan hidup kota-kota modern di gurun Timur Tengah.' },
+            { tag: 'SLIDE 10 • REFERENSI & KESIMPULAN', heading: 'Kesimpulan & Referensi', body: 'Rujukan: Fortune (2026), TIME, Al Jazeera, Turkiye Today, Zawya, dan UN World Water Development Report.' }
+          ]
+        },
+        {
+          id: 'nation-branding-melalui-pangan-kitchen-of-the-world',
+          rubric: 'Geopolitik & Ekonomi Pangan',
+          isHero: false,
+          title: 'Nation Branding Melalui Pangan: Mengapa Indonesia Belum Menjadi “Kitchen of The World”',
+          subtitle: 'Belajar dari Global Thai dan Global Hansik untuk Ekosistem Gastrodiplomasi Indonesia',
+          author: 'Penulis Esai Teripang',
+          role: 'Gastrodiplomasi, Soft Power & Identitas Kuliner',
+          readTime: '5 menit baca',
+          tags: ['gastrodiplomasi', 'nation branding', 'soft power', 'Global Thai', 'Global Hansik'],
+          paragraphs: [
+            'Di tengah meningkatnya kompetisi global untuk memperebutkan perhatian publik internasional, negara tidak lagi hanya mengandalkan kekuatan militer atau ekonomi. Dalam beberapa dekade terakhir, muncul pendekatan baru yang lebih halus namun efektif, yaitu gastrodiplomasi. Gastrodiplomasi adalah penggunaan makanan sebagai instrumen diplomasi publik untuk membangun citra negara (nation branding). Melalui makanan, negara tidak hanya mempromosikan produk kuliner, tetapi juga memperkenalkan identitas budaya, nilai sosial, bahkan sistem pengetahuan yang melekat di balik praktik pangan. Pengalaman makan menjadi medium komunikasi lintas budaya yang mampu membentuk persepsi positif terhadap suatu negara.',
+            'Konsep gastrodiplomasi berkembang pesat sejak awal abad ke-21 ketika berbagai negara mulai melihat makanan sebagai sumber soft power. Istilah gastrodiplomasi mulai populer sejak artikel The Economist tahun 2002 yang membahas promosi kuliner Thailand secara global.',
+            'Gastrodiplomasi tidak sekedar mempromosikan makanan khas, tetapi menciptakan narasi nasional melalui pangan. Dalam kerangka nation branding, makanan berfungsi sebagai simbol identitas kolektif yang dapat mempengaruhi citra negara secara lebih luas, termasuk pariwisata, perdagangan, dan diplomasi budaya. Dengan kata lain, makanan dapat menjadi pintu masuk menuju legitimasi budaya di panggung global.',
+            'Thailand merupakan contoh paling sering disebut sebagai pionir gastrodiplomasi modern. Pada tahun 2002, pemerintah Thailand meluncurkan Global Thai Campaign dengan tujuan meningkatkan jumlah restoran Thailand di luar negeri serta memperkuat citra Thailand sebagai pusat kuliner dunia. Hasilnya cukup signifikan. Jumlah restoran Thailand di dunia meningkat sekitar 5.500 pada awal 2000-an menjadi lebih dari 13.000 hanya dalam beberapa tahun. Peningkatan drastis ini membuktikan bahwa Thailand berhasil mentransformasi citra negaranya menjadi destinasi gastronomi, sekaligus meningkatkan sektor pariwisata dan ekspor pangan.',
+            'Berbeda dengan Thailand, Korea Selatan mengintegrasikan gastrodiplomasi dengan strategi Korean Wave (Hallyu). Pemerintah Korea Selatan meluncurkan kampanye Global Hansik untuk mempromosikan masakan Korea sebagai bagian dari identitas nasional modern. Korea Selatan juga memanfaatkan media populer seperti drama dan musik K-pop untuk memperkenalkan makanan kepada audiens global. Strategi ini menunjukkan bahwa gastrodiplomasi dapat diperkuat melalui sinergi industri kreatif.',
+            'Dari Thailand dan Korea Selatan setidaknya kita dapat belajar bahwa keberhasilan gastrodiplomasi dibangun melalui strategi yang konsisten, terkoordinasi, dan berjangka panjang. Konsistensi narasi yang terus diulang dalam berbagai ruang inilah yang membuat makanan tidak sekedar dikenal, tetapi diingat dan diasosiasikan kuat dengan negara asalnya.',
+            'Indonesia memiliki modal yang sangat besar berupa keragaman kuliner seperti rendang, sate, nasi goreng, tempe, hingga jamu yang mencerminkan kekayaan biodiversitas pangan tropis yang jarang dimiliki negara lain. Berbagai upaya diplomasi kuliner sebenarnya telah dilakukan melalui promosi makanan Indonesia di luar negeri, pengenalan rempah sebagai identitas historis, serta meningkatkan perhatian global terhadap pangan nabati dan fermentasi tradisional. Namun, inisiatif tersebut masih berjalan secara parsial sehingga belum sepenuhnya membentuk ekosistem gastrodiplomasi yang terintegrasi dan konsisten dalam membangun citra global.',
+            'Berbeda dengan Thailand yang mengembangkan standar global restoran melalui sertifikasi tertentu Korea Selatan yang menghubungkan makanan degnan industri budaya populer, Indonesia masih menghadapi tantangan dalam menyatukan berbagai kepentingan yang berkaitan dengan pangan. Promosi kuliner masih banyak bergantung pada inisiatif sektoral yang berjalan sendiri-sendiri dan diperparah dengan cepatnya perubahan agenda pemerintah dalam berbagai sektor. Akibatnya, narasi mengenai identitas kuliner Indonesia belum terbentuk secara kuat.',
+            'Keterlambatan Indonesia untuk dikenal sebagai “kitchen of the world” bukan disebabkan oleh rendahnya kualitas kuliner, tetapi karena fragmentasi identitas yang sulit diringkas menjadi simbol yang mudah dikenali secara global. Indonesia memiliki banyak makanan ikonik yang kuat secara kultural, namun belum ada konsistensi dalam menentukan representasi kuliner yang paling sering dihadirkan dalam komunikasi internasional, ditambah jumlah restoran Indonesia di luar negeri yang masih relatif terbatas serta integrasi dengan industri kreatif yang belum optimal. Dengan narasi yang lebih konsisten dan terkoordinasi, kekayaan pangan tropis Indonesia sebenarnya memiliki peluang besar untuk semakin dikenal sebagai bagian penting dari identitas kuliner dunia.'
+          ],
+          references: [
+            'Solleh, F. M. (2015). Gastrodiplomacy as a soft power tool to enhance nation brand. Journal of Media and Information Warfare, 7.',
+            'Castilla-Corzo, F., & Colmenares-Castro, C. (2026). Gastronomy and international relations: an overview of Colombian state gastrodiplomacy strategies. Place Branding and Public Diplomacy, 1-11.',
+            'Pilcher, J. M. (2023). Food in world history. Routledge.',
+            'David, W., & Kofahl, D. (Eds.). (2017). Food Culture of Southeast Asia: Perspective of social science and food science. Kassel University Press GmbH.',
+            'Rhea, Z. M. (2012). Globalization, Food and Social Identities in the Asia Pacific Region: Edited by James Farrar.'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Nation Branding Melalui Pangan: Mengapa Indonesia Belum Menjadi “Kitchen of The World”', body: 'Meninjau peluang dan tantangan ekosistem gastrodiplomasi Indonesia di panggung global.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Gastrodiplomasi Sebagai Soft Power', body: 'Makanan menjadi medium diplomasi publik untuk membangun citra negara, pariwisata, dan perdagangan.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Pelajaran dari Global Thai', body: 'Thailand melipatgandakan jumlah restorannya di luar negeri dari ~5.500 menjadi >13.000 melalui standarisasi.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Sinergi Global Hansik & Hallyu', body: 'Korea Selatan memadukan promosi kuliner dengan drama dan K-pop untuk menjangkau audiens global.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Modal Biodiversitas Pangan Indonesia', body: 'Rendang, sate, nasi goreng, tempe, dan jamu mencerminkan kekayaan rempah serta fermentasi tropis.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Promosi yang Masih Parsial', body: 'Inisiatif kuliner Indonesia masih berjalan sektoral dan terdampak perubahan agenda kebijakan.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Fragmentasi Identitas Kuliner', body: 'Banyak hidangan ikonik belum dirangkai menjadi narasi tunggal yang konsisten di mata dunia.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Keterbatasan Ekosistem & Industri Kreatif', body: 'Jumlah restoran di luar negeri masih terbatas dan sinergi dengan industri kreatif belum optimal.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Kunci Koordinasi Jangka Panjang', body: 'Konsistensi narasi lintas sektor diperlukan agar pangan Nusantara melekat kuat sebagai identitas global.' },
+            { tag: 'SLIDE 10 • REFERENSI & KESIMPULAN', heading: 'Kesimpulan & Pustaka', body: 'Rujukan: Solleh (2015), Castilla-Corzo & Colmenares-Castro (2026), Pilcher (2023), David & Kofahl (2017), Rhea (2012).' }
+          ]
+        },
+        {
+          id: 'amartya-sen-kenapa-orang-miskin-kalah-di-meja-makan',
+          rubric: 'Geopolitik & Ekonomi Pangan',
+          isHero: false,
+          title: 'Amartya Sen: Kenapa Orang Miskin Kalah di Meja Makan?',
+          subtitle: 'Teori Entitlement, Monopoli Benih, dan Kedaulatan Pangan',
+          author: 'Penulis Esai Teripang',
+          role: 'Ekonomi Politik Kelaparan & Keadilan Pangan',
+          readTime: '5 menit baca',
+          tags: ['Amartya Sen', 'entitlement', 'kelaparan', 'kedaulatan pangan', 'monopoli benih'],
+          paragraphs: [
+            'Kelaparan sering kali kita bayangkan sebagai kondisi ketika makanan tidak tersedia. Saat krisis terjadi, penyebabnya kerap dikaitkan dengan bencana alam, gagal panen, atau lonjakan populasi. Akibatnya, solusi yang ditawarkan berhenti pada satu hal: meningkatkan produksi pangan. Namun, apakah kelaparan benar hanya soal kurangnya makanan?',
+            'Kita sering kali dibuai narasi bahwa kelaparan terjadi karena alam murka atau populasi manusia terus melonjak, seolah isu kelaparan selesai ketika produksi pangan tercukupi. Namun, Amartya Sen, ekonom dan filsuf dari India, membantah anggapan tersebut dengan menunjukkan bahwa kelaparan tetap terjadi bahkan ketika stok pangan melimpah. Data global 2024 menunjukkan bahwa meski produksi pangan dunia cukup untuk memberi makan 8,2 miliar jiwa, tetapi sekitar 673 juta orang masih mengalami kelaparan. Selain itu, sekitar 2,8 miliar orang tidak mampu membeli diet sehat akibat inflasi dan krisis ekonomi. Data ini menegaskan bahwa di meja makan global, orang miskin kalah bukan karena makanan habis, tapi karena akses mereka dirampas oleh sistem.',
+            'Sen memperkenalkan konsep entitlement atau hak akses. Bayangkan makanan adalah film bioskop: banyak kursi kosong, tapi ada antrean yang memanjang karena tiket sebagian besar orang untuk masuk bioskop dianggap tidak sah oleh penjaga pintu. “Tiket” ini dapat berupa hasil panen sendiri, upah buruh, atau kemampuan seseorang untuk membeli di pasar. Kelaparan terjadi ketika tiket tersebut hangus: petani kehilangan lahan, upah buruh tergerus inflasi, atau harga pangan yang melonjak karena spekulasi pasar. Sen menunjukkan dalam kelaparan Benggala 1943 bahwa jutaan orang meninggal ketika stok beras relatif stabil, tetapi mereka kehilangan kemampuan untuk mengaksesnya karena harga dipacu oleh ekonomi perang.',
+            'Kini muncul pertanyaan baru: kenapa orang miskin semakin sulit menang? Karena sistem pangan saat ini sedang dikuasai oleh segelintir raksasa. Empat perusahaan besar: Bayer, Syngenta, Corteva, dan BASF menguasai lebih dari separuh pasar benih komersial dunia. Petani dipaksa menjadi buruh di tanahnya sendiri, bergantung pada paket benih dan instrumen pertanian yang mahal. Rezim pangan tersebut mematenkan benih dan mengalihfungsikan tanah menjadi komoditas, sehingga “tiket” produksi petani hangus seketika.',
+            'Jika kita menengok konflik di Sudan dan Palestina, kelaparan tidak lagi sekedar bencana, tetapi beralih fungsi menjadi instrumen tekanan. Jalur distribusi bantuan dunia diblokade, sumber air dirusak, dan pasar dilumpuhkan. Meskipun hukum internasional telah melarang penggunaan kelaparan sebagai senjata, jutaan nyawa tetap dipertaruhkan demi posisi tawar politik. Fenomena ini menunjukkan bahwa orang miskin di wilayah konflik kalah bukan karena tanahnya mandul, tapi karena aksesnya diputus secara paksa.',
+            'Kita harus berhenti melihat kelaparan sebagai “nasib” bagi orang miskin. Kelaparan memiliki benang merah dengan kegagalan kebijakan. Kita butuh kedaulatan pangan, bukan sekadar ketahanan pangan yang bergantung pada impor. Kedaulatan berarti petani punya tanah sekaligus hak untuk menentukan apa yang mereka tanam. Sebagai konsumen, kita perlu menyadari bahwa setiap butir nasi yang kita buang adalah bentuk pencurian terhadap hak mereka yang tidak mampu membeli. Meja makan seharusnya menjadi ruang keadilan, bukan arena di mana orang miskin terus-menerus dikalahkan. Tulisan ini dibuat bukan untuk memaklumi kemiskinan, tetapi menjadi suara keras terhadap sistem yang abai pada perut kosong.'
+          ],
+          references: [
+            'Sen, A. (1981). Poverty and Famines: An Essay on Entitlement and Deprivation. Oxford: Clarendon Press.',
+            'Action Against Hunger (2026). 2026 Global Hunger Hotspots Report: Data, Stories, and Humanitarian Responses. New York: ReliefWeb.',
+            'Global Hunger Index (2025). The State of Hunger Worldwide: Facing Overlapping and Accelerating Crises. Welthungerhilfe & Concern Worldwide.',
+            'IPC Global Initiative (2025). Gaza Strip: Famine Confirmed in Gaza Governorate, Projected to Expand. Rome.',
+            'IPC Global Initiative (2024). Sudan: Acute Food Insecurity Situation. Khartoum.',
+            'Joint Research Centre (2025). Food Crises: 12 Million People Suffer Catastrophic Conflict-Driven Hunger in 2025. European Commission.',
+            'World Food Programme (2025). 2026 Global Outlook: Hunger and Hope. Rome: WFP.',
+            'FAO, BPS, & NFA (2025). Workshop on Food Loss Index (FLI): Improving National Data and Value Chain Analysis. Jakarta.',
+            'Britannica. Famine: Entitlement Failure and the Work of Amartya Sen. https://www.britannica.com/science/famine/Entitlement-failure'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Amartya Sen: Kenapa Orang Miskin Kalah di Meja Makan?', body: 'Kelaparan terjadi bukan karena stok pangan habis, melainkan karena sistem merampas hak akses.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Paradoks Kelimpahan Pangan Global', body: 'Produksi pangan cukup untuk 8,2 miliar jiwa, namun 673 juta orang kelaparan dan 2,8 miliar tak mampu membeli diet sehat.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Konsep Entitlement (Hak Akses)', body: 'Akses pangan ibarat tiket masuk bioskop: hasil panen, upah kerja, dan daya beli yang bisa hangus oleh inflasi.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Pelajaran Kelaparan Benggala 1943', body: 'Jutaan nyawa melayang meski stok beras relatif stabil akibat lonjakan harga dalam ekonomi perang.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Konsentrasi Pasar Benih Global', body: 'Empat korporasi besar menguasai lebih dari separuh benih komersial dunia dan meminggirkan kemandirian petani.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Kelaparan Sebagai Senjata Konflik', body: 'Blokade bantuan dan perusakan sumber air di Sudan serta Palestina memutus akses pangan secara paksa.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Kedaulatan Pangan vs Sekadar Impor', body: 'Petani memerlukan hak atas tanah dan kebebasan menentukan apa yang ditanam.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Tanggung Jawab Konsumen Atas Limbah Pangan', body: 'Setiap butir nasi yang terbuang berkaitan erat dengan ketimpangan distribusi di meja makan.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Meja Makan Sebagai Ruang Keadilan', body: 'Kelaparan bukan nasib alami, melainkan cerminan gagalnya kebijakan melindungi kelompok rentan.' },
+            { tag: 'SLIDE 10 • REFERENSI & KESIMPULAN', heading: 'Kesimpulan & Referensi', body: 'Rujukan: Amartya Sen (1981), WFP (2025), Global Hunger Index (2025), IPC Global Initiative, dan FAO-BPS-NFA.' }
+          ]
+        },
+        {
+          id: 'makanan-jembatan-jagad-cilik-jagad-gedhe-kosmologi-jawa',
+          rubric: 'Budaya & Kosmologi Pangan',
+          isHero: false,
+          title: 'Makanan Sebagai Jembatan Antara Jagad Cilik dan Jagad Gedhe dalam Kosmologi Jawa',
+          subtitle: 'Mangan Iku Sembahyang: Keselarasan Tubuh, Komunitas, dan Semesta',
+          author: 'Penulis Esai Teripang',
+          role: 'Kosmologi Jawa, Slametan & Etika Pangan',
+          readTime: '5 menit baca',
+          tags: ['kosmologi Jawa', 'jagad cilik', 'jagad gedhe', 'slametan', 'tumpeng'],
+          paragraphs: [
+            'Mangan Iku Sembahyang. Dalam kosmologi Jawa, kehidupan manusia tidak pernah berdiri sendiri. Ia selalu berada dalam jalinan dua dimensi yang saling berkelindan: jagad cilik (mikrokosmos) dan jagad gedhe (makrokosmos). Keduanya bukan sekadar konsep metafisik, melainkan cara pandang yang membentuk laku hidup sehari-hari. Dalam kerangka ini, tujuan hidup tidak berhenti pada pemenuhan kebutuhan material, tetapi mengarah pada tercapainya manunggaling kawula gusti, sebuah keadaan selaras antara manusia, alam, dan Yang Ilahi.',
+            'Relasi tersebut tidak berhenti pada tataran gagasan, melainkan diwujudkan melalui praktik. Salah satu medium terpenting dari praktik itu adalah makanan. Dalam tradisi Jawa, makanan tidak semata hadir sebagai pemenuh rasa lapar, tetapi sebagai perangkat simbolik dan sosial yang menjembatani hubungan antara tubuh, komunitas, dan semesta. Melalui makanan, manusia tidak hanya “mengonsumsi”, tetapi juga “berkomunikasi” dengan sesama, dengan leluhur, dan dengan tatanan kosmis yang lebih luas.',
+            'Karena itu, menjaga makanan bukan hanya persoalan etika, tetapi bagian dari upaya menjaga keseimbangan. Tindakan sederhana seperti menghabiskan nasi atau berbagi hidangan dalam berbagai upacara/ritual memiliki makna yang melampaui aspek praktis. Ia menjadi penanda bahwa manusia masih menyadari posisinya dalam jalinan yang lebih besar. Sebaliknya, sikap abai terhadap makanan seperti membuangnya tanpa pertimbangan, dapat dibaca sebagai retaknya kesadaran akan relasi tersebut.',
+            'Kesadaran ini diwariskan melalui berbagai ritual yang menyertai siklus kehidupan: slametan, kenduri, mitoni, ruwatan, sedekah bumi, larungan, dan sebagainya. Dalam setiap peristiwa itu, makanan selalu hadir sebagai elemen inti. Ia bukan pelengkap, melainkan medium utama yang memungkinkan terjadinya “pertemuan” antara jagad cilik dan jagad gedhe. Ritual menjadi cara masyarakat Jawa untuk mengulang, merawat, dan menegaskan kembali keterhubungan tersebut, terutama pada momen-momen yang dianggap rentan seperti kelahiran, pernikahan, panen, hingga kematian.',
+            'Di antara berbagai ritual itu, slametan sering disebut sebagai bentuk yang paling representatif. Clifford Geertz dalam The Religion of Java menyebutnya sebagai inti dari praktik keagamaan Jawa. Slametan bukan sekadar perjamuan, melainkan mekanisme sosial untuk menciptakan keadaan slamet, sebuah kondisi tanpa gangguan, tanpa konflik, dan tanpa ketidakseimbangan. Dalam praktiknya, semua peserta duduk setara, menghapus sekat-sekat sosial dalam jagad cilik, sembari secara simbolik mengakui keberadaan dimensi tak kasat mata dari jagad gedhe. Makanan dalam hal ini berfungsi sebagai mediator yang memungkinkan kedua lapisan tersebut hadir dalam satu ruang yang sama.',
+            'Kepadatan makna simbolik dalam makanan menjadi semakin terlihat dalam sajian seperti tumpeng. Nasi berbentuk kerucut ini tidak hanya berfungsi sebagai pusat hidangan, tetapi juga representasi visual dari kosmologi Jawa. Bentuknya yang meruncing ke atas mengisyaratkan orientasi hidup manusia menuju Yang Maha Tinggi, sementara lauk-pauk yang mengelilinginya melambangkan keberagaman unsur kehidupan yang menopang keseimbangan. Demikian pula dengan berbagai hidangan lain seperti ingkung, jenang, apem, dan ketupat yang masing-masing memuat pesan moral dan spiritual yang diwariskan secara turun-temurun.',
+            'Namun demikian, pertanyaan penting yang perlu diajukan adalah sejauh mana makna-makna tersebut masih hidup dalam praktik hari ini. Di tengah perubahan pola konsumsi, urbanisasi, dan meningkatnya jarak antara manusia dan sumber pangannya, makanan kerap direduksi menjadi komoditas semata. Dalam konteks ini, tradisi yang menempatkan makanan sebagai bagian dari relasi kosmis menghadapi tantangan baru: apakah ia masih menjadi laku hidup, atau hanya tersisa sebagai simbol tanpa kesadaran?',
+            'Di sinilah relevansi gagasan “mangan iku sembahyang” menemukan momentumnya kembali. Menghargai makanan bukan sekadar kembali pada tradisi, tetapi juga menjadi kritik terhadap cara kita memandang pangan hari ini. Ketika makanan diperlakukan semata sebagai objek konsumsi, relasi antara jagad cilik dan jagad gedhe perlahan terputus. Sebaliknya, dengan memaknai kembali makanan sebagai bagian dari jaringan kehidupan, praktik sederhana seperti makan dapat dipulihkan sebagai tindakan yang penuh kesadaran.',
+            'Pada akhirnya, mungkin yang diwariskan oleh tradisi Jawa bukan sekadar serangkaian ritual, melainkan cara melihat dunia. Bahwa setiap butir nasi membawa jejak relasi yang panjang antara manusia, alam, dan Yang Ilahi. Dalam kesadaran itu, makan tidak lagi menjadi aktivitas yang remeh, melainkan sebuah pengingat yang terus diulang. Keseimbangan semesta, dalam skala sekecil apa pun, selalu berawal dari cara manusia memperlakukan apa yang ada di hadapannya.'
+          ],
+          references: [
+            'Geertz, C. (1976). The Religion of Java. Chicago: University of Chicago Press.',
+            'Pitana, S. (2007). Kosmologi Jawa sebagai Landasan Filosofis Etika Lingkungan. Religia Journal.',
+            'Putri et al. (2022). Makna Kultural Nama-Nama Hidangan dalam Upacara Tingkeban pada Masyarakat Sawojajar Kota Malang (Kajian Antropolinguistik). Jurnal Iswara.',
+            'LSF Discourse. Manunggaling Kawula Gusti: Etika dan Spiritualitas Jawa Sehari-hari. https://lsfdiscourse.org/manunggaling-kawula-gusti-etika-dan-spiritualitas-jawa-sehari-hari/',
+            'Bustan Ilmu (2024). Nilai-nilai Filosofis yang Terkandung dalam Tradisi Kenduri. https://bustanilmu.com/2024/09/01/nilai-nilai-filosofis-yang-terkandung-dalam-tradisi-kenduri/'
+          ],
+          slides: [
+            { tag: 'SLIDE 1 • JUDUL', heading: 'Makanan Sebagai Jembatan Antara Jagad Cilik dan Jagad Gedhe', body: 'Membaca filosofi "Mangan Iku Sembahyang" dalam kosmologi pangan masyarakat Jawa.' },
+            { tag: 'SLIDE 2 • ISI 1', heading: 'Jagad Cilik & Jagad Gedhe', body: 'Kehidupan manusia terjalin antara mikrokosmos diri dan makrokosmos semesta menuju keselarasan.' },
+            { tag: 'SLIDE 3 • ISI 2', heading: 'Makanan Sebagai Medium Komunikasi', body: 'Makanan menjembatani relasi antara tubuh, sesama manusia, leluhur, dan tatanan alam.' },
+            { tag: 'SLIDE 4 • ISI 3', heading: 'Etika Menghabiskan & Berbagi', body: 'Menghabiskan nasi dan berbagi hidangan menjaga keseimbangan; membuang makanan meretakkan kesadaran.' },
+            { tag: 'SLIDE 5 • ISI 4', heading: 'Ritual Siklus Hidup', body: 'Slametan, kenduri, mitoni, ruwatan, sedekah bumi, hingga larungan menjadikan pangan sebagai inti pertemuan.' },
+            { tag: 'SLIDE 6 • ISI 5', heading: 'Slametan & Kesetaraan Sosial', body: 'Semua peserta duduk setara untuk mewujudkan keadaan slamet yang harmonis dan bebas konflik.' },
+            { tag: 'SLIDE 7 • ISI 6', heading: 'Simbolisme Tumpeng & Hidangan Tradisional', body: 'Kerucut tumpeng melambangkan orientasi ke Yang Maha Tinggi, dikelilingi lauk keberagaman hidup.' },
+            { tag: 'SLIDE 8 • ISI 7', heading: 'Tantangan Komodifikasi Pangan', body: 'Urbanisasi menjauhkan manusia dari sumber pangan hingga makanan kerap dipandang sebatas komoditas.' },
+            { tag: 'SLIDE 9 • ISI 8', heading: 'Memulihkan "Mangan Iku Sembahyang"', body: 'Makan dengan kesadaran penuh memulihkan kembali hubungan manusia dengan alam dan kehidupan.' },
+            { tag: 'SLIDE 10 • REFERENSI & KESIMPULAN', heading: 'Kesimpulan & Sumber', body: 'Rujukan: Clifford Geertz (1976), S. Pitana (2007), Putri et al. (2022), dan LSF Discourse.' }
+          ]
+        }
+      ];
+
+      const QUOTES = [
+        {
+          text: 'Keamanan pangan bukan sekadar jargon, melainkan hak asasi yang menuntut kajian risiko dan pengawasan nyata.',
+          author: 'Makan Gratis, Racun Gratis'
+        },
+        {
+          text: 'Jika minyak adalah sumber kekuatan abad ke-20, maka air mungkin akan menjadi sumber kerentanan abad ke-21.',
+          author: 'Ketika Perang Iran–Israel Mengancam Sumber Air Timur Tengah'
+        },
+        {
+          text: 'Di meja makan global, orang miskin kalah bukan karena makanan habis, tapi karena akses mereka dirampas oleh sistem.',
+          author: 'Amartya Sen: Kenapa Orang Miskin Kalah di Meja Makan?'
+        },
+        {
+          text: 'Merayakan makanan bukan sebagai konten, tetapi sebagai warisan hidup.',
+          author: 'Ketika Algoritma Mengkolonisasi Selera Kita'
+        },
+        {
+          text: 'Keseimbangan semesta, dalam skala sekecil apa pun, selalu berawal dari cara manusia memperlakukan apa yang ada di hadapannya.',
+          author: 'Makanan Sebagai Jembatan Jagad Cilik dan Jagad Gedhe'
+        },
+        {
+          text: 'Mengembalikan kesadaran bahwa setiap ruang ngopi selalu terhubung dengan sistem pangan yang nyata.',
+          author: 'Ritual Lawas: Bagaimana “Ngopi” Bertahan di Tengah Perubahan Selera'
+        }
+      ];
+
+      const state = {
+        activeRubric: 'Semua Esai',
+        searchQuery: '',
+        activeView: 'home',
+        selectedId: null,
+        readerMode: 'full',
+        slideIndex: 0,
+        quoteIndex: 0
+      };
+
+      const dom = {
+        mainNav: document.getElementById('main-nav'),
+        rubricFilters: document.getElementById('rubric-filters'),
+        searchInput: document.getElementById('search-input'),
+        clearSearchBtn: document.getElementById('clear-search-btn'),
+        resetFiltersBtn: document.getElementById('reset-filters-btn'),
+        emptyResetBtn: document.getElementById('empty-reset-btn'),
+        homeView: document.getElementById('home-view'),
+        readerView: document.getElementById('reader-view'),
+        aboutView: document.getElementById('about-view'),
+        heroSection: document.getElementById('hero-section'),
+        feedHeading: document.getElementById('feed-heading'),
+        feedCount: document.getElementById('feed-count'),
+        contentFeed: document.getElementById('content-feed'),
+        emptyState: document.getElementById('empty-state'),
+        radarList: document.getElementById('radar-list'),
+        quoteText: document.getElementById('quote-text'),
+        quoteAuthor: document.getElementById('quote-author'),
+        quoteIndexBadge: document.getElementById('quote-index-badge'),
+        prevQuoteBtn: document.getElementById('prev-quote-btn'),
+        nextQuoteBtn: document.getElementById('next-quote-btn'),
+        readerMetaTop: document.getElementById('reader-meta-top'),
+        readerTitle: document.getElementById('reader-title'),
+        readerSubtitle: document.getElementById('reader-subtitle'),
+        readerAuthorBox: document.getElementById('reader-author-box'),
+        readerParagraphs: document.getElementById('reader-paragraphs'),
+        readerReferences: document.getElementById('reader-references'),
+        readerSlidesView: document.getElementById('reader-slides-view'),
+        slideCounterLabel: document.getElementById('slide-counter-label'),
+        slideCard: document.getElementById('slide-card'),
+        slideDots: document.getElementById('slide-dots'),
+        prevSlideBtn: document.getElementById('prev-slide-btn'),
+        nextSlideBtn: document.getElementById('next-slide-btn'),
+        modeFullBtn: document.getElementById('mode-full-btn'),
+        modeSlidesBtn: document.getElementById('mode-slides-btn'),
+        backToListBtn: document.getElementById('back-to-list-btn'),
+        shareArticleBtn: document.getElementById('share-article-btn'),
+        relatedItemsGrid: document.getElementById('related-items-grid'),
+        brandHomeBtn: document.getElementById('brand-home-btn'),
+        ctaTentangBtn: document.getElementById('cta-tentang-btn'),
+        aboutBackBtn: document.getElementById('about-back-btn'),
+        toastContainer: document.getElementById('toast-container'),
+        currentYear: document.getElementById('current-year')
+      };
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function showToast(message) {
+        const toast = document.createElement('div');
+        toast.className =
+          'pointer-events-auto rounded-xl px-4 py-3 text-xs sm:text-sm font-bold shadow-lg bg-resistance text-white border-l-4 border-accentYellow flex items-center justify-between gap-3';
+        toast.innerHTML = `<span>${escapeHtml(message)}</span><button type="button" class="text-accentYellow font-black">&times;</button>`;
+        toast.querySelector('button').addEventListener('click', () => toast.remove());
+        dom.toastContainer.appendChild(toast);
+        setTimeout(() => toast.remove(), 3200);
+      }
+
+      function setView(viewName, id = null) {
+        state.activeView = viewName;
+        if (id) {
+          state.selectedId = id;
+          state.slideIndex = 0;
+          state.readerMode = 'full';
+        }
+
+        dom.homeView.classList.toggle('hidden', viewName !== 'home');
+        dom.readerView.classList.toggle('hidden', viewName !== 'reader');
+        dom.aboutView.classList.toggle('hidden', viewName !== 'about');
+
+        if (viewName === 'reader' && state.selectedId) {
+          renderReader(state.selectedId);
+        }
+        renderMainNav();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function renderMainNav() {
+        const items = ['Beranda', 'Esai', 'Tentang'];
+        dom.mainNav.innerHTML = '';
+        items.forEach((label) => {
+          const isActive =
+            (state.activeView === 'about' && label === 'Tentang') ||
+            (state.activeView === 'home' && label !== 'Tentang');
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = label;
+          btn.className = isActive
+            ? 'shrink-0 text-xs sm:text-sm font-display font-extrabold px-3.5 py-1.5 rounded-lg bg-resistance text-white transition-colors'
+            : 'shrink-0 text-xs sm:text-sm font-display font-bold px-3.5 py-1.5 rounded-lg text-resistance hover:bg-resistanceSoft transition-colors';
+
+          btn.addEventListener('click', () => {
+            if (label === 'Tentang') {
+              setView('about');
+            } else {
+              setView('home');
+            }
+          });
+          dom.mainNav.appendChild(btn);
+        });
+      }
+
+      function renderRubrics() {
+        dom.rubricFilters.innerHTML = '';
+        RUBRICS.forEach((rub) => {
+          const active = state.activeRubric === rub;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = rub;
+          btn.className = active
+            ? 'text-xs font-display font-extrabold px-3 py-1 rounded-full bg-alertRed text-white'
+            : 'text-xs font-semibold px-3 py-1 rounded-full bg-white border border-line text-ink hover:border-resistance';
+
+          btn.addEventListener('click', () => {
+            state.activeRubric = rub;
+            renderRubrics();
+            renderHome();
+          });
+          dom.rubricFilters.appendChild(btn);
+        });
+
+        const hasFilter = state.activeRubric !== 'Semua Esai' || state.searchQuery.trim() !== '';
+        dom.resetFiltersBtn.classList.toggle('hidden', !hasFilter);
+      }
+
+      function getFilteredEssays() {
+        const q = state.searchQuery.trim().toLowerCase();
+        return ESSAYS.filter((essay) => {
+          const matchRubric = state.activeRubric === 'Semua Esai' || essay.rubric === state.activeRubric;
+          if (!matchRubric) return false;
+          if (!q) return true;
+          const hay = [
+            essay.title,
+            essay.subtitle,
+            essay.rubric,
+            essay.author,
+            ...(essay.tags || []),
+            ...(essay.paragraphs || [])
+          ]
+            .join(' ')
+            .toLowerCase();
+          return hay.includes(q);
+        });
+      }
+
+      function renderHero(filtered) {
+        const isDefault = state.activeRubric === 'Semua Esai' && state.searchQuery.trim() === '';
+        const hero = isDefault ? ESSAYS.find((e) => e.isHero) || ESSAYS[0] : filtered[0];
+        if (!hero) {
+          dom.heroSection.innerHTML = '';
+          return;
+        }
+
+        dom.heroSection.innerHTML = `
+          <div class="rounded-2xl bg-resistance text-white p-6 sm:p-9 border-2 border-resistance shadow-md">
+            <div class="flex flex-wrap items-center gap-2 mb-4">
+              <span class="sharp-badge bg-accentYellow text-resistance font-display font-black text-xs px-3 py-1 uppercase">
+                Esai Pilihan Teripang
+              </span>
+              <span class="bg-alertRed text-white font-display font-bold text-xs px-2.5 py-1 rounded">
+                ${escapeHtml(hero.rubric)}
+              </span>
+              <span class="text-xs text-white/75">${escapeHtml(hero.readTime)}</span>
+            </div>
+
+            <h1 class="font-display text-2xl sm:text-4xl font-black leading-tight mb-2">
+              ${escapeHtml(hero.title)}
+            </h1>
+            <p class="text-xs sm:text-sm font-bold text-accentYellow mb-3">${escapeHtml(hero.subtitle)}</p>
+            <p class="text-sm sm:text-base text-white/85 max-w-3xl leading-relaxed mb-6">
+              ${escapeHtml(hero.paragraphs[0] || '')}
+            </p>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-5 border-t border-white/15">
+              <div class="text-xs">
+                <span class="font-bold text-accentYellow">${escapeHtml(hero.author)}</span>
+                <span class="text-white/70"> &mdash; ${escapeHtml(hero.role)}</span>
+              </div>
+              <button
+                type="button"
+                data-open-id="${escapeHtml(hero.id)}"
+                class="px-5 py-2.5 rounded-xl bg-accentYellow text-resistance font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider hover:bg-alertRed hover:text-white transition-colors"
+              >
+                Baca Esai Lengkap &rarr;
+              </button>
+            </div>
+          </div>
+        `;
+
+        dom.heroSection.querySelectorAll('[data-open-id]').forEach((btn) => {
+          btn.addEventListener('click', () => setView('reader', btn.getAttribute('data-open-id')));
+        });
+      }
+
+      function renderHome() {
+        const filtered = getFilteredEssays();
+        renderHero(filtered);
+
+        dom.feedHeading.textContent =
+          state.activeRubric === 'Semua Esai' ? 'Kumpulan Esai Teripang' : state.activeRubric;
+        dom.feedCount.textContent = `${filtered.length} Esai`;
+
+        dom.contentFeed.innerHTML = '';
+        if (filtered.length === 0) {
+          dom.emptyState.classList.remove('hidden');
+          return;
+        }
+        dom.emptyState.classList.add('hidden');
+
+        filtered.forEach((essay) => {
+          const card = document.createElement('div');
+          card.className = 'rounded-2xl bg-white border-2 border-line hover:border-resistance p-5 sm:p-6 transition-all';
+          const excerpt = essay.paragraphs[0] || '';
+          card.innerHTML = `
+            <div class="flex flex-wrap items-center gap-2 text-xs mb-2.5">
+              <span class="font-display font-extrabold uppercase px-2.5 py-0.5 rounded bg-resistance text-white">
+                ${escapeHtml(essay.rubric)}
+              </span>
+              <span class="text-muted">&bull; ${escapeHtml(essay.readTime)}</span>
+            </div>
+
+            <h3 class="font-display text-lg sm:text-2xl font-extrabold text-resistance leading-snug mb-1">
+              <button type="button" data-open-id="${escapeHtml(essay.id)}" class="text-left hover:text-alertRed transition-colors">
+                ${escapeHtml(essay.title)}
+              </button>
+            </h3>
+            <p class="text-xs font-bold text-alertRed mb-2.5">${escapeHtml(essay.subtitle)}</p>
+
+            <p class="text-sm text-muted leading-relaxed line-clamp-3 mb-4">
+              ${escapeHtml(excerpt)}
+            </p>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-line/80">
+              <span class="text-xs font-semibold text-ink">${escapeHtml(essay.author)}</span>
+              <div class="flex items-center gap-2">
+                <button
+                  type="button"
+                  data-open-slides="${escapeHtml(essay.id)}"
+                  class="text-xs font-display font-extrabold uppercase px-3 py-1.5 rounded-lg bg-accentYellow text-resistance hover:bg-accentYellowDark transition-colors"
+                >
+                  10 Slide
+                </button>
+                <button
+                  type="button"
+                  data-open-id="${escapeHtml(essay.id)}"
+                  class="text-xs font-display font-extrabold uppercase px-3.5 py-1.5 rounded-lg bg-resistance text-white hover:bg-alertRed transition-colors"
+                >
+                  Baca &rarr;
+                </button>
+              </div>
+            </div>
+          `;
+
+          card.querySelectorAll('[data-open-id]').forEach((b) => {
+            b.addEventListener('click', () => setView('reader', b.getAttribute('data-open-id')));
+          });
+
+          card.querySelectorAll('[data-open-slides]').forEach((b) => {
+            b.addEventListener('click', () => {
+              const targetId = b.getAttribute('data-open-slides');
+              setView('reader', targetId);
+              state.readerMode = 'slides';
+              renderReader(targetId);
+            });
+          });
+
+          dom.contentFeed.appendChild(card);
+        });
+      }
+
+      function renderRadarSidebar() {
+        dom.radarList.innerHTML = '';
+        ESSAYS.forEach((essay) => {
+          const li = document.createElement('li');
+          li.innerHTML = `
+            <button
+              type="button"
+              class="w-full text-left flex items-center justify-between gap-2 py-2 px-3 rounded-lg bg-white/10 hover:bg-accentYellow hover:text-resistance font-semibold text-xs transition-colors"
+            >
+              <span class="line-clamp-1">${escapeHtml(essay.title)}</span>
+              <span aria-hidden="true" class="shrink-0">&rarr;</span>
+            </button>
+          `;
+          li.querySelector('button').addEventListener('click', () => setView('reader', essay.id));
+          dom.radarList.appendChild(li);
+        });
+      }
+
+      function renderQuote() {
+        const idx = ((state.quoteIndex % QUOTES.length) + QUOTES.length) % QUOTES.length;
+        state.quoteIndex = idx;
+        dom.quoteText.textContent = `“${QUOTES[idx].text}”`;
+        dom.quoteAuthor.textContent = `— ${QUOTES[idx].author}`;
+        dom.quoteIndexBadge.textContent = `${idx + 1} / ${QUOTES.length}`;
+      }
+
+      function renderSlide(essay) {
+        const slides = essay.slides || [];
+        if (!slides.length) return;
+        const idx = ((state.slideIndex % slides.length) + slides.length) % slides.length;
+        state.slideIndex = idx;
+        const s = slides[idx];
+
+        dom.slideCounterLabel.textContent = `Slide ${idx + 1} / ${slides.length}`;
+        const badgeBg =
+          idx === 0
+            ? 'bg-alertRed text-white'
+            : idx === slides.length - 1
+            ? 'bg-resistance text-accentYellow'
+            : 'bg-accentYellow text-resistance';
+
+        dom.slideCard.innerHTML = `
+          <div>
+            <span class="inline-block font-display font-black text-xs uppercase tracking-wider px-3 py-1 rounded ${badgeBg} mb-4">
+              ${escapeHtml(s.tag)}
+            </span>
+            <h3 class="font-display text-xl sm:text-2xl font-black text-resistance mb-3">
+              ${escapeHtml(s.heading)}
+            </h3>
+            <p class="text-base text-ink leading-relaxed">
+              ${escapeHtml(s.body)}
+            </p>
+          </div>
+          <div class="pt-4 mt-6 border-t border-line flex items-center justify-between text-xs text-muted font-semibold">
+            <span>TERIPANG • @literasipangan</span>
+            <span>${escapeHtml(essay.rubric)}</span>
+          </div>
+        `;
+
+        dom.slideDots.innerHTML = '';
+        slides.forEach((_, dIdx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.textContent = String(dIdx + 1);
+          dot.className =
+            dIdx === idx
+              ? 'w-6 h-6 rounded text-[11px] font-display font-black bg-resistance text-white'
+              : 'w-6 h-6 rounded text-[11px] font-bold bg-paperAlt text-ink hover:bg-line';
+          dot.addEventListener('click', () => {
+            state.slideIndex = dIdx;
+            renderSlide(essay);
+          });
+          dom.slideDots.appendChild(dot);
+        });
+      }
+
+      function renderReader(id) {
+        const essay = ESSAYS.find((e) => e.id === id) || ESSAYS[0];
+        state.selectedId = essay.id;
+
+        dom.readerMetaTop.innerHTML = `
+          <span class="font-display font-extrabold uppercase px-3 py-1 rounded bg-resistance text-white">${escapeHtml(essay.rubric)}</span>
+          <span class="text-muted font-semibold">${escapeHtml(essay.readTime)}</span>
+        `;
+
+        dom.readerTitle.textContent = essay.title;
+        dom.readerSubtitle.textContent = essay.subtitle;
+        dom.readerAuthorBox.innerHTML = `
+          <div>
+            <p class="text-sm font-display font-extrabold text-resistance">${escapeHtml(essay.author)}</p>
+            <p class="text-xs text-muted">${escapeHtml(essay.role)}</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            ${(essay.tags || [])
+              .map((t) => `<span class="text-xs font-semibold px-2.5 py-1 rounded bg-paperAlt text-resistance">#${escapeHtml(t)}</span>`)
+              .join('')}
+          </div>
+        `;
+
+        const isSlides = state.readerMode === 'slides';
+        dom.readerBody.classList.toggle('hidden', isSlides);
+        dom.readerSlidesView.classList.toggle('hidden', !isSlides);
+
+        dom.modeFullBtn.className = !isSlides
+          ? 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-resistance text-white transition-colors'
+          : 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-white text-resistance hover:bg-paperAlt transition-colors';
+
+        dom.modeSlidesBtn.className = isSlides
+          ? 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-alertRed text-white transition-colors'
+          : 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-accentYellow text-resistance hover:bg-alertRed hover:text-white transition-colors';
+
+        dom.readerParagraphs.innerHTML = '';
+        essay.paragraphs.forEach((para, idx) => {
+          const p = document.createElement('p');
+          if (idx === 0) p.className = 'lead-dropcap';
+          p.textContent = para;
+          dom.readerParagraphs.appendChild(p);
+        });
+
+        const refs = essay.references || [];
+        dom.readerReferences.innerHTML = `
+          <h2 class="font-display font-extrabold text-sm uppercase tracking-wider text-resistance mb-3">
+            Referensi &amp; Catatan
+          </h2>
+          <ul class="space-y-2 text-xs sm:text-sm text-muted list-disc pl-5">
+            ${refs.map((r) => `<li>${escapeHtml(r)}</li>`).join('')}
+          </ul>
+        `;
+
+        renderSlide(essay);
+
+        const others = ESSAYS.filter((e) => e.id !== essay.id).slice(0, 3);
+        dom.relatedItemsGrid.innerHTML = '';
+        others.forEach((rel) => {
+          const c = document.createElement('div');
+          c.className = 'rounded-2xl bg-white border-2 border-line hover:border-resistance p-5 flex flex-col justify-between';
+          c.innerHTML = `
+            <div>
+              <span class="text-[11px] font-display font-extrabold uppercase text-alertRed block mb-1">${escapeHtml(rel.rubric)}</span>
+              <h3 class="font-display font-extrabold text-base text-resistance mb-2">${escapeHtml(rel.title)}</h3>
+              <p class="text-xs text-muted line-clamp-3 leading-relaxed mb-4">${escapeHtml(rel.paragraphs[0] || '')}</p>
+            </div>
+            <button type="button" data-open-id="${escapeHtml(rel.id)}" class="text-left text-xs font-display font-extrabold uppercase text-resistance hover:text-alertRed">
+              Baca Esai &rarr;
+            </button>
+          `;
+          c.querySelector('[data-open-id]').addEventListener('click', () => setView('reader', rel.id));
+          dom.relatedItemsGrid.appendChild(c);
+        });
+      }
+
+      function bindEvents() {
+        dom.brandHomeBtn.addEventListener('click', () => {
+          state.activeRubric = 'Semua Esai';
+          state.searchQuery = '';
+          dom.searchInput.value = '';
+          dom.clearSearchBtn.classList.add('hidden');
+          setView('home');
+          renderRubrics();
+          renderHome();
+        });
+
+        dom.ctaTentangBtn.addEventListener('click', () => setView('about'));
+        dom.aboutBackBtn.addEventListener('click', () => setView('home'));
+        dom.backToListBtn.addEventListener('click', () => setView('home'));
+
+        dom.modeFullBtn.addEventListener('click', () => {
+          state.readerMode = 'full';
+          renderReader(state.selectedId);
+        });
+
+        dom.modeSlidesBtn.addEventListener('click', () => {
+          state.readerMode = 'slides';
+          renderReader(state.selectedId);
+        });
+
+        dom.prevSlideBtn.addEventListener('click', () => {
+          state.slideIndex -= 1;
+          const art = ESSAYS.find((e) => e.id === state.selectedId) || ESSAYS[0];
+          renderSlide(art);
+        });
+
+        dom.nextSlideBtn.addEventListener('click', () => {
+          state.slideIndex += 1;
+          const art = ESSAYS.find((e) => e.id === state.selectedId) || ESSAYS[0];
+          renderSlide(art);
+        });
+
+        dom.shareArticleBtn.addEventListener('click', () => {
+          const url = `${window.location.origin}${window.location.pathname}#teripang-${encodeURIComponent(state.selectedId || '')}`;
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = `${url}\nInstagram: ${INSTAGRAM_URL}`;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast('Tautan esai & @literasipangan disalin.');
+          } catch (_) {
+            showToast('Tautan: ' + url);
+          }
+        });
+
+        dom.searchInput.addEventListener('input', (e) => {
+          state.searchQuery = e.target.value || '';
+          dom.clearSearchBtn.classList.toggle('hidden', state.searchQuery.length === 0);
+          if (state.activeView !== 'home') setView('home');
+          renderHome();
+        });
+
+        dom.clearSearchBtn.addEventListener('click', () => {
+          state.searchQuery = '';
+          dom.searchInput.value = '';
+          dom.clearSearchBtn.classList.add('hidden');
+          renderHome();
+        });
+
+        const resetAll = () => {
+          state.activeRubric = 'Semua Esai';
+          state.searchQuery = '';
+          dom.searchInput.value = '';
+          dom.clearSearchBtn.classList.add('hidden');
+          renderRubrics();
+          renderHome();
+        };
+
+        dom.resetFiltersBtn.addEventListener('click', resetAll);
+        dom.emptyResetBtn.addEventListener('click', resetAll);
+
+        dom.prevQuoteBtn.addEventListener('click', () => {
+          state.quoteIndex -= 1;
+          renderQuote();
+        });
+
+        dom.nextQuoteBtn.addEventListener('click', () => {
+          state.quoteIndex += 1;
+          renderQuote();
+        });
+      }
+
+      window.addEventListener('DOMContentLoaded', () => {
+        if (dom.currentYear) dom.currentYear.textContent = String(new Date().getFullYear());
+        bindEvents();
+        renderMainNav();
+        renderRubrics();
+        renderRadarSidebar();
+        renderQuote();
+        renderHome();
+      });
+    })();
+  </script>
+</body>
+</html>
