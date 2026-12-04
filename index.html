@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Teripang (Literasi Pangan) — Dari Pangan, Lahir Kesadaran</title>
+  <title>Literasi Pangan (Teripang) — Dari Pangan, Lahir Kesadaran</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -115,7 +115,6 @@
           class="text-left group focus:outline-none inline-flex items-center gap-3 w-fit"
           title="Beranda Teripang (Literasi Pangan)"
         >
-          <!-- Logo Resmi Teripang (sesuai LOGO TRIPANG-01) -->
           <div class="w-11 h-11 shrink-0 rounded-xl bg-white border-2 border-resistance/15 flex items-center justify-center p-1.5 shadow-xs transition-transform duration-200 group-hover:scale-105">
             <svg
               class="w-full h-full"
@@ -157,18 +156,18 @@
               </span>
             </div>
             <p class="text-[11px] sm:text-xs font-semibold text-muted mt-0.5">
-              Dari Pangan, Lahir Kesadaran &bull; Kenyang Ide, Sehat Pikiran
+              Dari Pangan, Lahir Kesadaran &bull; Wacana, Daulat, Pangan
             </p>
           </div>
         </button>
 
         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full md:w-auto">
           <div class="relative w-full sm:w-64">
-            <label for="search-input" class="sr-only">Cari esai atau topik pangan</label>
+            <label for="search-input" class="sr-only">Cari esai, podcast, atau topik pangan</label>
             <input
               id="search-input"
               type="search"
-              placeholder="Cari MBG, udang, air, Sen, Jawa..."
+              placeholder="Cari MBG, udang, podcast, air..."
               class="w-full rounded-lg bg-paperAlt border-2 border-line pl-9 pr-8 py-2 text-xs sm:text-sm text-ink placeholder:text-muted/80 focus:outline-none focus:border-resistance focus:bg-white transition-colors"
             />
             <svg
@@ -210,7 +209,7 @@
           type="button"
           class="shrink-0 text-xs font-display font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-lg bg-accentYellow text-resistance border border-resistance hover:bg-alertRed hover:text-white hover:border-alertRed transition-colors"
         >
-          Tentang Teripang
+          Tentang
         </button>
       </nav>
     </div>
@@ -326,6 +325,169 @@
           </div>
         </aside>
       </div>
+
+      <!-- Kolom Podcast Teripang -->
+      <section id="podcast-section" aria-label="Kolom Podcast Teripang" class="mt-14 pt-10 border-t-2 border-resistance">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="sharp-badge inline-block bg-accentYellow text-resistance font-display font-black text-[11px] uppercase px-3 py-1 mb-2">
+              Podcast &amp; Diskusi
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl font-black text-resistance uppercase tracking-tight">
+              Kolom Podcast Teripang
+            </h2>
+          </div>
+          <p class="text-xs sm:text-sm text-muted max-w-md">
+            Obrolan santai tapi berbobot soal geopolitik dan perdagangan, agribisnis, serta food processing bareng akademisi, mahasiswa, dan praktisi.
+          </p>
+        </div>
+
+        <div id="podcast-active-banner" class="hidden rounded-2xl bg-resistance text-white p-5 sm:p-6 border-2 border-resistance mb-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="inline-block text-[11px] font-display font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded bg-alertRed text-white mb-2">
+                Catatan Episode Aktif
+              </span>
+              <h3 id="podcast-active-title" class="font-display text-lg sm:text-xl font-black text-accentYellow"></h3>
+              <p id="podcast-active-notes" class="text-xs sm:text-sm text-white/85 mt-1 leading-relaxed"></p>
+            </div>
+            <button
+              id="podcast-close-btn"
+              type="button"
+              class="px-3.5 py-2 rounded-lg bg-white/15 hover:bg-alertRed text-white text-xs font-display font-extrabold uppercase transition-colors"
+            >
+              Tutup Catatan
+            </button>
+          </div>
+        </div>
+
+        <div id="podcast-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </section>
+
+      <!-- Kolom Kirim Opini untuk Kontributor Luar -->
+      <section id="submit-opinion-section" aria-label="Kolom Kirim Opini" class="mt-14 pt-10 border-t-2 border-resistance">
+        <div class="rounded-2xl bg-white border-2 border-resistance p-6 sm:p-9 shadow-sm">
+          <div class="flex flex-wrap items-start justify-between gap-4 pb-6 mb-6 border-b border-line">
+            <div>
+              <span class="sharp-badge inline-block bg-alertRed text-white font-display font-black text-[11px] uppercase px-3 py-1 mb-2">
+                Kolom Opini &amp; Kontribusi
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl font-black text-resistance uppercase tracking-tight">
+                Kirim Naskah Opini ke Teripang
+              </h2>
+              <p class="text-xs sm:text-sm text-muted mt-1.5 max-w-2xl leading-relaxed">
+                Mahasiswa, peneliti, dosen, maupun siapa saja yang punya kegelisahan dan riset menarik seputar pangan, pertanian, dan food processing dapat menyiapkan dan mengirimkan naskah opini di sini.
+              </p>
+            </div>
+            <a
+              href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 px-4 py-2 rounded-lg bg-accentYellow text-resistance border border-resistance font-display font-extrabold text-xs uppercase tracking-wider hover:bg-resistance hover:text-white transition-colors"
+            >
+              DM / Info @literasipangan &rarr;
+            </a>
+          </div>
+
+          <form id="opinion-form" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div>
+              <label for="op-name" class="block text-xs font-display font-extrabold uppercase tracking-wider text-resistance mb-1.5">
+                Nama Penulis *
+              </label>
+              <input
+                id="op-name"
+                type="text"
+                required
+                placeholder="Contoh: Raka Pratama"
+                class="w-full rounded-xl bg-paperAlt border-2 border-line px-4 py-2.5 text-sm text-ink focus:outline-none focus:border-resistance focus:bg-white"
+              />
+            </div>
+
+            <div>
+              <label for="op-affiliation" class="block text-xs font-display font-extrabold uppercase tracking-wider text-resistance mb-1.5">
+                Afiliasi / Kampus / Komunitas *
+              </label>
+              <input
+                id="op-affiliation"
+                type="text"
+                required
+                placeholder="Contoh: Mahasiswa Teknologi Pangan / Peneliti / Umum"
+                class="w-full rounded-xl bg-paperAlt border-2 border-line px-4 py-2.5 text-sm text-ink focus:outline-none focus:border-resistance focus:bg-white"
+              />
+            </div>
+
+            <div>
+              <label for="op-topic" class="block text-xs font-display font-extrabold uppercase tracking-wider text-resistance mb-1.5">
+                Fokus Topik Opini
+              </label>
+              <select
+                id="op-topic"
+                class="w-full rounded-xl bg-paperAlt border-2 border-line px-4 py-2.5 text-sm text-ink focus:outline-none focus:border-resistance focus:bg-white"
+              >
+                <option value="Kebijakan & Keamanan Pangan">Kebijakan &amp; Keamanan Pangan</option>
+                <option value="Pertanian, Padi, Jagung & Sawit">Pertanian, Padi, Jagung &amp; Sawit</option>
+                <option value="Food Processing & Rantai Pasok">Food Processing &amp; Rantai Pasok</option>
+                <option value="Geopolitik & Ekonomi Pangan">Geopolitik &amp; Ekonomi Pangan</option>
+                <option value="Budaya & Kosmologi Pangan">Budaya &amp; Kosmologi Pangan</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="op-title" class="block text-xs font-display font-extrabold uppercase tracking-wider text-resistance mb-1.5">
+                Judul Naskah Opini *
+              </label>
+              <input
+                id="op-title"
+                type="text"
+                required
+                placeholder="Tulis judul opini yang tajam dan argumentatif"
+                class="w-full rounded-xl bg-paperAlt border-2 border-line px-4 py-2.5 text-sm text-ink focus:outline-none focus:border-resistance focus:bg-white"
+              />
+            </div>
+
+            <div class="md:col-span-2">
+              <label for="op-body" class="block text-xs font-display font-extrabold uppercase tracking-wider text-resistance mb-1.5">
+                Ringkasan / Naskah Opini *
+              </label>
+              <textarea
+                id="op-body"
+                rows="5"
+                required
+                placeholder="Tuliskan argumen utama, konteks data/lapangan, atau draf naskah opini Anda..."
+                class="w-full rounded-xl bg-paperAlt border-2 border-line px-4 py-3 text-sm text-ink focus:outline-none focus:border-resistance focus:bg-white"
+              ></textarea>
+            </div>
+
+            <div class="md:col-span-2 flex flex-wrap items-center justify-between gap-3 pt-2">
+              <p class="text-xs text-muted">
+                Klik <strong>Siapkan &amp; Salin Naskah</strong> untuk menyalin format naskah siap kirim ke redaksi / DM <strong>@literasipangan</strong>.
+              </p>
+              <button
+                type="submit"
+                class="px-5 py-2.5 rounded-xl bg-alertRed text-white font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider hover:bg-alertRedDark transition-colors"
+              >
+                Siapkan &amp; Salin Naskah
+              </button>
+            </div>
+          </form>
+
+          <div id="opinion-preview-box" class="hidden mt-6 pt-6 border-t-2 border-dashed border-resistance bg-resistanceSoft rounded-2xl p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-display font-extrabold uppercase text-resistance">
+                Format Naskah Siap Kirim (Tersalin ke Clipboard)
+              </span>
+              <button
+                id="opinion-close-preview"
+                type="button"
+                class="text-xs font-bold text-alertRed hover:underline"
+              >
+                Tutup
+              </button>
+            </div>
+            <pre id="opinion-formatted-text" class="whitespace-pre-wrap text-xs text-ink font-sans leading-relaxed bg-white p-4 rounded-xl border border-line"></pre>
+          </div>
+        </div>
+      </section>
     </div>
 
     <article id="reader-view" class="hidden">
@@ -436,6 +598,7 @@
       </section>
     </article>
 
+    <!-- Bagian Tentang Sesuai Permintaan -->
     <section id="about-view" class="hidden">
       <div class="mb-6">
         <button
@@ -450,34 +613,71 @@
 
       <div class="reader-measure mx-auto bg-white border-2 border-resistance rounded-2xl p-6 sm:p-10 shadow-sm">
         <span class="sharp-badge inline-block bg-accentYellow text-resistance font-display font-extrabold text-xs uppercase tracking-wider px-3 py-1 mb-3">
-          Tentang Teripang
+          Profil Redaksi
         </span>
-        <h1 class="font-display text-2xl sm:text-4xl font-black text-resistance mb-3">
-          Teripang (Literasi Pangan)
+        <h1 class="font-display text-2xl sm:text-4xl font-black text-resistance mb-6 pb-4 border-b-2 border-resistance">
+          Tentang Literasi Pangan (Teripang)
         </h1>
-        <p class="font-display font-bold text-base sm:text-lg text-alertRed mb-6 pb-6 border-b-2 border-resistance">
-          "Dari Pangan, Lahir Kesadaran &bull; Wacana, Daulat, Pangan"
-        </p>
 
         <div class="essay-prose">
           <p class="lead-dropcap">
-            Teripang (Literasi Pangan) adalah ruang baca dan wacana kritis mengenai pangan, pertanian, ekologi, geopolitik sumber daya, serta budaya konsumsi dari hulu ke hilir.
+            Pangan itu urusannya tidak sesederhana nasi hangat di piring atau kopi hitam sebelum mulai mikir. Di balik setiap suapan, ada kebijakan negara, rantai pasok yang rumit, geopolitik perdagangan, nasib petani di lahan, sampai proses panjang di dapur industri. Sayangnya, obrolan soal ini sering kali terjebak di dua kutub: terlalu teknis dan kaku ala laporan penelitian, atau terlalu dangkal dan lewat begitu saja di linimasa.
           </p>
           <p>
-            Seluruh tulisan di halaman ini menghadirkan analisis dari sembilan naskah pilihan—mulai dari tata kelola program makan bergizi gratis, rantai pasok global, diplomasi kuliner, hak akses pangan ala Amartya Sen, hingga kosmologi pangan Nusantara—lengkap dengan daftar pustaka dan ringkasan 10 slide.
+            Literasi Pangan (Teripang) hadir untuk menjembatani celah itu. Kami adalah media dan ruang diskusi yang membahas isu pangan, pertanian, dan food processing—dari lahan sampai ke meja makan—khususnya bagi mahasiswa, akademisi, dan insan intelektual yang ingin melihat persoalan pangan secara lebih jernih dan menyeluruh.
+          </p>
+          <p>
+            Kami tidak ingin tampil kaku dan menggurui, tapi juga tidak asal bunyi. Gaya kami intelektual, tajam, dan sesekali agresif menyentil persoalan yang memang layak dikritisi—mulai dari kebijakan pangan, program strategis nasional, komoditas seperti padi, jagung, dan sawit, hingga tantangan masa depan sistem pangan kita. Bagi kami, membaca isu pangan seharusnya bikin kepala ikut kerja, bukan cuma bikin perut kenyang.
+          </p>
+          <p>
+            Lewat tulisan opini, analisis berbasis riset, podcast, seminar, dan diskusi terbuka, kami mengajak pembaca bergeser dari konsumen pangan yang pasif menjadi pemikir dan konsumen yang kritis. Karena buat kami, urusan perut dan urusan nalar itu saling terkait.
+          </p>
+          <p class="font-display font-extrabold text-resistance">
+            Dari pangan, lahir kesadaran. Wacana, Daulat, Pangan.
           </p>
         </div>
 
-        <div class="mt-6 pt-6 border-t border-line flex flex-wrap items-center justify-between gap-3">
-          <span class="text-xs font-bold text-resistance">Instagram Resmi: @literasipangan</span>
-          <a
-            href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
-            target="_blank"
-            rel="noopener noreferrer"
-            class="px-4 py-2 rounded-lg bg-alertRed text-white font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRedDark transition-colors"
-          >
-            Kunjungi Instagram @literasipangan &rarr;
-          </a>
+        <div class="mt-8 pt-6 border-t-2 border-resistance">
+          <h2 class="font-display text-xl font-black text-resistance uppercase mb-4">
+            Rubrik &amp; Ruang Gerak
+          </h2>
+          <ul class="space-y-3 text-sm sm:text-base text-ink leading-relaxed">
+            <li class="bg-paperAlt border border-line rounded-xl p-4">
+              <strong class="font-display text-resistance">Opini:</strong> Bedah historis, kritik kebijakan dan program pemerintah, serta tantangan pangan ke depan dengan sudut pandang tajam dan argumentatif.
+            </li>
+            <li class="bg-paperAlt border border-line rounded-xl p-4">
+              <strong class="font-display text-resistance">Podcast &amp; Diskusi:</strong> Obrolan santai tapi berbobot soal geopolitik dan perdagangan, agribisnis, serta food processing bareng akademisi, mahasiswa, dan praktisi.
+            </li>
+            <li class="bg-paperAlt border border-line rounded-xl p-4">
+              <strong class="font-display text-resistance">Kolaborasi &amp; Ruang Publik:</strong> Bekerja sama dengan kampus, organisasi mahasiswa pertanian, komunitas, dan narasumber akademis untuk membawa isu pangan keluar dari ruang kelas ke perbincangan yang lebih luas.
+            </li>
+          </ul>
+        </div>
+
+        <div class="mt-8 pt-6 border-t-2 border-resistance">
+          <h2 class="font-display text-xl font-black text-resistance uppercase mb-3">
+            Redaksi &amp; Kolaborasi
+          </h2>
+          <div class="essay-prose mb-4">
+            <p class="mb-3">
+              Teripang tumbuh dari kerja kolektif, kurasi gagasan, dan kolaborasi. Kami membuka ruang bagi mahasiswa, peneliti, dosen, maupun siapa saja yang punya kegelisahan dan riset menarik seputar dunia pangan untuk ikut menulis, berdiskusi, atau berkolaborasi.
+            </p>
+            <p class="mb-0">
+              Punya naskah opini, ide diskusi, atau ajakan kerja sama? Silakan sapa kami lewat kanal resmi Literasi Pangan (Teripang).
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-line">
+            <span class="text-xs font-bold text-resistance">Kanal Resmi: @literasipangan</span>
+            <a
+              href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-4 py-2 rounded-lg bg-alertRed text-white font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRedDark transition-colors"
+            >
+              Sapa Redaksi di @literasipangan &rarr;
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -499,10 +699,10 @@
             <span class="text-xs font-bold px-2 py-0.5 rounded bg-alertRed text-white uppercase">Literasi Pangan</span>
           </div>
           <p class="text-xs font-bold text-accentYellow mb-3">
-            "Dari Pangan, Lahir Kesadaran &bull; Kenyang Ide, Sehat Pikiran"
+            "Dari Pangan, Lahir Kesadaran &bull; Wacana, Daulat, Pangan"
           </p>
           <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
-            Arsip esai dan literasi pangan untuk membaca realitas di balik piring, lahan, kebijakan, dan budaya konsumsi.
+            Arsip esai, kolom podcast, ruang kirim opini, dan literasi pangan untuk membaca realitas di balik piring, lahan, kebijakan, dan budaya konsumsi.
           </p>
         </div>
 
@@ -516,7 +716,7 @@
             <span>Instagram @literasipangan</span>
             <span aria-hidden="true">&rarr;</span>
           </a>
-          <p class="text-xs text-white/65">&copy; <span id="current-year">2026</span> Teripang (Literasi Pangan).</p>
+          <p class="text-xs text-white/65">&copy; <span id="current-year">2026</span> Literasi Pangan (Teripang).</p>
         </div>
       </div>
     </div>
@@ -534,6 +734,36 @@
         'Keamanan & Kebijakan Pangan',
         'Geopolitik & Ekonomi Pangan',
         'Budaya & Kosmologi Pangan'
+      ];
+
+      const PODCAST_EPISODES = [
+        {
+          id: 'ep-01-dapur-dan-kebijakan',
+          episodeLabel: 'EPISODE 01',
+          duration: '28 Menit',
+          title: 'Dari Dapur Publik ke Meja Kebijakan: Mengapa Keamanan Pangan Tak Boleh Basa-Basi?',
+          guest: 'Diskusi Redaksi Teripang & Mahasiswa Teknologi Pangan',
+          summary: 'Membahas urgensi risk assessment, standar higienitas, dan posisi petani lokal dalam rantai pasok pangan publik.',
+          notes: 'Poin bahasan: pencegahan kontaminasi di dapur skala besar, transparansi pengawasan mutu, dan dampak harga bahan baku bagi petani.'
+        },
+        {
+          id: 'ep-02-selera-dan-algoritma',
+          episodeLabel: 'EPISODE 02',
+          duration: '34 Menit',
+          title: 'Selera di Bawah Kendali Algoritma: Masihkah Kita Memilih Apa yang Kita Makan?',
+          guest: 'Obrolan Budaya Konsumsi & Media Digital',
+          summary: 'Menelusuri bagaimana tren visual media sosial memengaruhi preferensi rasa, pangan olahan, dan narasi kuliner lokal.',
+          notes: 'Poin bahasan: pergeseran makna makanan dari warisan budaya menjadi konten visual serta cara merawat selera yang sadar.'
+        },
+        {
+          id: 'ep-03-air-dan-kedaulatan',
+          episodeLabel: 'EPISODE 03',
+          duration: '31 Menit',
+          title: 'Air, Lahan, dan Kedaulatan: Saat Pangan Menjadi Cermin Kekuasaan',
+          guest: 'Bedah Geopolitik & Ekonomi Politik Pangan',
+          summary: 'Mengaitkan tekanan sumber daya air, akses pangan warga rentan, dan pentingnya kedaulatan pangan yang berkeadilan.',
+          notes: 'Poin bahasan: ketergantungan infrastruktur sumber daya, hak akses (entitlement) pangan, dan ketahanan ekosistem lokal.'
+        }
       ];
 
       const ESSAYS = [
@@ -958,7 +1188,8 @@
         selectedId: null,
         readerMode: 'full',
         slideIndex: 0,
-        quoteIndex: 0
+        quoteIndex: 0,
+        activePodcastId: null
       };
 
       const dom = {
@@ -976,6 +1207,22 @@
         feedCount: document.getElementById('feed-count'),
         contentFeed: document.getElementById('content-feed'),
         emptyState: document.getElementById('empty-state'),
+        podcastSection: document.getElementById('podcast-section'),
+        podcastGrid: document.getElementById('podcast-grid'),
+        podcastActiveBanner: document.getElementById('podcast-active-banner'),
+        podcastActiveTitle: document.getElementById('podcast-active-title'),
+        podcastActiveNotes: document.getElementById('podcast-active-notes'),
+        podcastCloseBtn: document.getElementById('podcast-close-btn'),
+        submitOpinionSection: document.getElementById('submit-opinion-section'),
+        opinionForm: document.getElementById('opinion-form'),
+        opName: document.getElementById('op-name'),
+        opAffiliation: document.getElementById('op-affiliation'),
+        opTopic: document.getElementById('op-topic'),
+        opTitle: document.getElementById('op-title'),
+        opBody: document.getElementById('op-body'),
+        opinionPreviewBox: document.getElementById('opinion-preview-box'),
+        opinionFormattedText: document.getElementById('opinion-formatted-text'),
+        opinionClosePreview: document.getElementById('opinion-close-preview'),
         radarList: document.getElementById('radar-list'),
         quoteText: document.getElementById('quote-text'),
         quoteAuthor: document.getElementById('quote-author'),
@@ -1025,6 +1272,22 @@
         setTimeout(() => toast.remove(), 3200);
       }
 
+      function copyTextSafe(text, doneMsg) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(doneMsg);
+        } catch (_) {
+          showToast('Silakan salin manual dari kotak pratinjau.');
+        }
+      }
+
       function setView(viewName, id = null) {
         state.activeView = viewName;
         if (id) {
@@ -1045,7 +1308,7 @@
       }
 
       function renderMainNav() {
-        const items = ['Beranda', 'Esai', 'Tentang'];
+        const items = ['Beranda', 'Esai', 'Podcast', 'Kirim Opini', 'Tentang'];
         dom.mainNav.innerHTML = '';
         items.forEach((label) => {
           const isActive =
@@ -1062,11 +1325,72 @@
           btn.addEventListener('click', () => {
             if (label === 'Tentang') {
               setView('about');
+            } else if (label === 'Podcast') {
+              setView('home');
+              setTimeout(() => {
+                dom.podcastSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }, 60);
+            } else if (label === 'Kirim Opini') {
+              setView('home');
+              setTimeout(() => {
+                dom.submitOpinionSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }, 60);
             } else {
               setView('home');
             }
           });
           dom.mainNav.appendChild(btn);
+        });
+      }
+
+      function renderPodcasts() {
+        dom.podcastGrid.innerHTML = '';
+        PODCAST_EPISODES.forEach((ep) => {
+          const card = document.createElement('div');
+          card.className =
+            'rounded-2xl bg-white border-2 border-line hover:border-resistance p-5 sm:p-6 flex flex-col justify-between transition-all';
+          card.innerHTML = `
+            <div>
+              <div class="flex items-center justify-between gap-2 text-xs mb-3">
+                <span class="font-display font-extrabold uppercase px-2.5 py-0.5 rounded bg-alertRed text-white">
+                  ${escapeHtml(ep.episodeLabel)}
+                </span>
+                <span class="font-mono font-bold text-resistance">${escapeHtml(ep.duration)}</span>
+              </div>
+              <h3 class="font-display text-base sm:text-lg font-extrabold text-resistance leading-snug mb-2">
+                ${escapeHtml(ep.title)}
+              </h3>
+              <p class="text-xs font-semibold text-muted mb-3">${escapeHtml(ep.guest)}</p>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed mb-4">${escapeHtml(ep.summary)}</p>
+            </div>
+            <div class="pt-3 border-t border-line/80 flex items-center justify-between gap-2">
+              <button
+                type="button"
+                data-pod-id="${escapeHtml(ep.id)}"
+                class="text-xs font-display font-extrabold uppercase px-3 py-1.5 rounded-lg bg-accentYellow text-resistance hover:bg-resistance hover:text-white transition-colors"
+              >
+                Catatan Episode
+              </button>
+              <a
+                href="${escapeHtml(INSTAGRAM_URL)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-display font-extrabold uppercase text-alertRed hover:underline"
+              >
+                Diskusi IG &rarr;
+              </a>
+            </div>
+          `;
+
+          card.querySelector('[data-pod-id]').addEventListener('click', () => {
+            state.activePodcastId = ep.id;
+            dom.podcastActiveTitle.textContent = `${ep.episodeLabel} — ${ep.title}`;
+            dom.podcastActiveNotes.textContent = ep.notes;
+            dom.podcastActiveBanner.classList.remove('hidden');
+            showToast(`Catatan ${ep.episodeLabel} dibuka.`);
+          });
+
+          dom.podcastGrid.appendChild(card);
         });
       }
 
@@ -1088,6 +1412,26 @@
           });
           dom.rubricFilters.appendChild(btn);
         });
+
+        const podBtn = document.createElement('button');
+        podBtn.type = 'button';
+        podBtn.textContent = 'Podcast';
+        podBtn.className =
+          'text-xs font-display font-extrabold px-3 py-1 rounded-full bg-accentYellow text-resistance border border-resistance hover:bg-resistance hover:text-white transition-colors';
+        podBtn.addEventListener('click', () => {
+          dom.podcastSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        dom.rubricFilters.appendChild(podBtn);
+
+        const opBtn = document.createElement('button');
+        opBtn.type = 'button';
+        opBtn.textContent = 'Kirim Opini';
+        opBtn.className =
+          'text-xs font-display font-extrabold px-3 py-1 rounded-full bg-resistance text-white hover:bg-alertRed transition-colors';
+        opBtn.addEventListener('click', () => {
+          dom.submitOpinionSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        dom.rubricFilters.appendChild(opBtn);
 
         const hasFilter = state.activeRubric !== 'Semua Esai' || state.searchQuery.trim() !== '';
         dom.resetFiltersBtn.classList.toggle('hidden', !hasFilter);
@@ -1404,6 +1748,38 @@
         dom.aboutBackBtn.addEventListener('click', () => setView('home'));
         dom.backToListBtn.addEventListener('click', () => setView('home'));
 
+        dom.podcastCloseBtn.addEventListener('click', () => {
+          state.activePodcastId = null;
+          dom.podcastActiveBanner.classList.add('hidden');
+        });
+
+        dom.opinionForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = (dom.opName.value || '').trim();
+          const aff = (dom.opAffiliation.value || '').trim();
+          const topic = dom.opTopic.value || 'Kebijakan & Keamanan Pangan';
+          const title = (dom.opTitle.value || '').trim();
+          const body = (dom.opBody.value || '').trim();
+
+          const formatted = [
+            'KIRIM OPINI — LITERASI PANGAN (TERIPANG)',
+            `Nama Penulis : ${name}`,
+            `Afiliasi      : ${aff}`,
+            `Fokus Topik   : ${topic}`,
+            `Judul Opini   : ${title}`,
+            '--- NASKAH ---',
+            body
+          ].join('\n');
+
+          dom.opinionFormattedText.textContent = formatted;
+          dom.opinionPreviewBox.classList.remove('hidden');
+          copyTextSafe(formatted, 'Format naskah opini disalin ke clipboard.');
+        });
+
+        dom.opinionClosePreview.addEventListener('click', () => {
+          dom.opinionPreviewBox.classList.add('hidden');
+        });
+
         dom.modeFullBtn.addEventListener('click', () => {
           state.readerMode = 'full';
           renderReader(state.selectedId);
@@ -1428,19 +1804,7 @@
 
         dom.shareArticleBtn.addEventListener('click', () => {
           const url = `${window.location.origin}${window.location.pathname}#teripang-${encodeURIComponent(state.selectedId || '')}`;
-          try {
-            const ta = document.createElement('textarea');
-            ta.value = `${url}\nInstagram: ${INSTAGRAM_URL}`;
-            ta.style.position = 'fixed';
-            ta.style.opacity = '0';
-            document.body.appendChild(ta);
-            ta.select();
-            document.execCommand('copy');
-            document.body.removeChild(ta);
-            showToast('Tautan esai & @literasipangan disalin.');
-          } catch (_) {
-            showToast('Tautan: ' + url);
-          }
+          copyTextSafe(`${url}\nInstagram: ${INSTAGRAM_URL}`, 'Tautan esai & @literasipangan disalin.');
         });
 
         dom.searchInput.addEventListener('input', (e) => {
@@ -1485,6 +1849,7 @@
         bindEvents();
         renderMainNav();
         renderRubrics();
+        renderPodcasts();
         renderRadarSidebar();
         renderQuote();
         renderHome();
