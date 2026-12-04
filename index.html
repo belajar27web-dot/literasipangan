@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Teripang (Literasi Pangan) — Dari Pangan, Lahir Kesadaran</title>
 
-  <!-- Google Fonts: Poppins & Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -13,7 +12,6 @@
     rel="stylesheet"
   />
 
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -102,14 +100,12 @@
 </head>
 <body class="min-h-screen flex flex-col selection:bg-accentYellow selection:text-resistance">
 
-  <!-- Toast / Notifikasi -->
   <div
     id="toast-container"
     class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm w-full px-4 sm:px-0"
     aria-live="polite"
   ></div>
 
-  <!-- HEADER & NAVIGASI -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b-2 border-resistance">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="py-3.5 flex flex-col md:flex-row md:items-center md:justify-between gap-3 border-b border-line">
@@ -128,7 +124,6 @@
               xmlns="http://www.w3.org/2000/svg"
               aria-hidden="true"
             >
-              <!-- Bentuk daun/lengkungan luar ke tangkai bawah kiri -->
               <path
                 d="M27 81 V43 C27 25 39 18 57 18 H72 V44 C72 57 63 63 53 63 C43 63 38 56 38 48 C38 40 44 34 52 33"
                 stroke="#14376D"
@@ -136,14 +131,12 @@
                 stroke-linecap="round"
                 stroke-linejoin="round"
               />
-              <!-- Garis mendatar tengah -->
               <path
                 d="M39 71 H72"
                 stroke="#14376D"
                 stroke-width="6.5"
                 stroke-linecap="round"
               />
-              <!-- Garis mendatar bawah menyambung lengkung kiri -->
               <path
                 d="M27 81 C31 79 36 78 43 78 H72"
                 stroke="#14376D"
@@ -223,9 +216,7 @@
     </div>
   </header>
 
-  <!-- KONTEN UTAMA -->
   <main id="app-root" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-    <!-- BERANDA / DAFTAR ESAI -->
     <div id="home-view">
       <section id="hero-section" aria-label="Esai Pilihan Utama" class="mb-10"></section>
 
@@ -337,7 +328,6 @@
       </div>
     </div>
 
-    <!-- HALAMAN BACA ESAI -->
     <article id="reader-view" class="hidden">
       <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
         <button
@@ -386,13 +376,11 @@
 
         <div id="reader-author-box" class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-line"></div>
 
-        <!-- Mode Esai Penuh -->
         <div id="reader-body">
           <div id="reader-paragraphs" class="essay-prose"></div>
           <div id="reader-references" class="mt-8 pt-6 border-t-2 border-resistance bg-paperAlt rounded-2xl p-5 sm:p-6"></div>
         </div>
 
-        <!-- Mode 10 Slide -->
         <div id="reader-slides-view" class="hidden space-y-5">
           <div class="flex items-center justify-between bg-resistance text-white px-4 py-3 rounded-xl">
             <span class="text-xs font-display font-extrabold uppercase tracking-wider text-accentYellow">
@@ -448,7 +436,6 @@
       </section>
     </article>
 
-    <!-- TENTANG TERIPANG -->
     <section id="about-view" class="hidden">
       <div class="mb-6">
         <button
@@ -477,7 +464,7 @@
             Teripang (Literasi Pangan) adalah ruang baca dan wacana kritis mengenai pangan, pertanian, ekologi, geopolitik sumber daya, serta budaya konsumsi dari hulu ke hilir.
           </p>
           <p>
-            Seluruh tulisan di halaman ini menghadirkan analisis mendalam dari sembilan naskah pilihan—mulai dari tata kelola program makan bergizi gratis, rantai pasok global, diplomasi kuliner, hak akses pangan ala Amartya Sen, hingga kosmologi pangan Nusantara—lengkap dengan daftar pustaka dan ringkasan 10 slide.
+            Seluruh tulisan di halaman ini menghadirkan analisis dari sembilan naskah pilihan—mulai dari tata kelola program makan bergizi gratis, rantai pasok global, diplomasi kuliner, hak akses pangan ala Amartya Sen, hingga kosmologi pangan Nusantara—lengkap dengan daftar pustaka dan ringkasan 10 slide.
           </p>
         </div>
 
@@ -496,7 +483,6 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer class="bg-resistance text-white border-t-4 border-accentYellow mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/15">
@@ -597,7 +583,7 @@
           id: 'udang-radioaktif-aman-yang-membahayakan',
           rubric: 'Keamanan & Kebijakan Pangan',
           isHero: false,
-          title: 'Udang Radioaktif: \'Aman\' yang Membahayakan',
+          title: "Udang Radioaktif: 'Aman' yang Membahayakan",
           subtitle: 'TULISAN KERESAHAN KESEKIAN',
           author: 'Penulis Esai Teripang',
           role: 'Keamanan Pangan & Ekspor Perikanan',
@@ -622,7 +608,7 @@
             'Food & Drugs Administration (2020). CPG Sec. 555.880 Guidance Levels for Radionuclides in Domestic and Imported Foods. https://www.fda.gov/food/process-contaminants-food/supporting-document-guidance-levels-radionuclides-domestic-and-imported-foods'
           ],
           slides: [
-            { tag: 'SLIDE 1 • JUDUL', heading: 'Udang Radioaktif: \'Aman\' yang Membahayakan', body: 'Bedah kasus deteksi Cesium-137 pada ekspor udang beku, traceability, dan komunikasi risiko.' },
+            { tag: 'SLIDE 1 • JUDUL', heading: "Udang Radioaktif: 'Aman' yang Membahayakan", body: 'Bedah kasus deteksi Cesium-137 pada ekspor udang beku, traceability, dan komunikasi risiko.' },
             { tag: 'SLIDE 2 • ISI 1', heading: 'Penarikan & Pemulangan Kontainer', body: 'Deteksi Cs-137 memicu tindakan pengawasan dan pemulangan kontainer dari pasar AS.' },
             { tag: 'SLIDE 3 • ISI 2', heading: 'Angka Ambang vs Keberadaan Kontaminan', body: 'Kadar terukur berada di bawah ambang bahaya akut, namun munculnya radionuklida tetap menjadi persoalan serius.' },
             { tag: 'SLIDE 4 • ISI 3', heading: 'Dampak Pada Komoditas Ekspor', body: 'Kredibilitas ekspor udang dan rantai pasok pangan teruji oleh transparansi investigasi.' },
@@ -661,7 +647,7 @@
           ],
           references: [
             'Chao, S. (2022). Gastrocolonialism: the intersections of race, food, and development in West Papua. The International Journal of Human Rights, 26(5), 811-832.',
-            'Pertiwi, S. A., Muda, M. B., & Osman, N. (2023). EXPLORING THE LEGAL DIMENSIONS OF CULINARY DIPLACY: PERSPECTIVES FROM INDONESIA\'S GASTRO DIPLOMACY INITIATIVES. Russian Law Journal, 11(4), 704-716.',
+            "Pertiwi, S. A., Muda, M. B., & Osman, N. (2023). EXPLORING THE LEGAL DIMENSIONS OF CULINARY DIPLOMACY: PERSPECTIVES FROM INDONESIA'S GASTRO DIPLOMACY INITIATIVES. Russian Law Journal, 11(4), 704-716.",
             'McMichael, P. (2013). Food regimes and agrarian questions (pp. 21-60). Halifax: Fernwood Publishing.'
           ],
           slides: [
@@ -791,12 +777,12 @@
             'Dalam konteks inilah peringatan Professor Jiang terdengar lebih masuk akal. Konflik antara Iran, Amerika Serikat, dan Israel mungkin tidak hanya menentukan keseimbangan kekuatan militer di Timur Tengah, tetapi juga menentukan siapa yang dapat mengendalikan sumber daya paling mendasar bagi kehidupan: air. Dan jika infrastruktur air itu runtuh, maka bukan hanya geopolitik yang berubah, melainkan juga kemungkinan keberlangsungan kota-kota modern di gurun Timur Tengah.'
           ],
           references: [
-            'Turkiye Today. Iran\'s possible attacks on Gulf desalination plants may devastate the region. https://www.turkiyetoday.com/region/irans-possible-attacks-on-gulf-desalination-plants-may-devastate-the-region-3215639',
+            "Turkiye Today. Iran's possible attacks on Gulf desalination plants may devastate the region. https://www.turkiyetoday.com/region/irans-possible-attacks-on-gulf-desalination-plants-may-devastate-the-region-3215639",
             'Al Jazeera (2023). World Water Day: Mapping water stress across the Middle East. https://www.aljazeera.com/news/2023/3/22/world-water-day-mapping-water-stress-across-the-middle-east',
             'Predictive History (YouTube). https://www.youtube.com/watch?v=jIS2eB-rGv0&t=266s',
             'Zawya. Middle East set for surge in demand for desalinated water. https://www.zawya.com/en/business/energy/middle-east-set-for-surge-in-demand-for-desalinated-water-ssu7yhz2',
             'TIME. Water Is the New Oil in the Gulf. https://time.com/6556469/water-new-oil-gulf',
-            'Fortune (2026). Iran War: It\'s Not the Oil, It\'s the Water. https://fortune.com/2026/03/05/iran-war-its-not-the-oil-its-the-water',
+            "Fortune (2026). Iran War: It's Not the Oil, It's the Water. https://fortune.com/2026/03/05/iran-war-its-not-the-oil-its-the-water",
             'Middle East Policy Council (2024). UN World Water Development Report 2024. https://mepc.org/commentaries/un-world-water-development-report-2024/'
           ],
           slides: [
@@ -1021,7 +1007,7 @@
       };
 
       function escapeHtml(str) {
-        return String(str)
+        return String(str || '')
           .replace(/&/g, '&amp;')
           .replace(/</g, '&lt;')
           .replace(/>/g, '&gt;')
@@ -1152,7 +1138,7 @@
             </h1>
             <p class="text-xs sm:text-sm font-bold text-accentYellow mb-3">${escapeHtml(hero.subtitle)}</p>
             <p class="text-sm sm:text-base text-white/85 max-w-3xl leading-relaxed mb-6">
-              ${escapeHtml(hero.paragraphs[0] || '')}
+              ${escapeHtml((hero.paragraphs && hero.paragraphs[0]) || '')}
             </p>
 
             <div class="flex flex-wrap items-center justify-between gap-4 pt-5 border-t border-white/15">
@@ -1194,7 +1180,7 @@
         filtered.forEach((essay) => {
           const card = document.createElement('div');
           card.className = 'rounded-2xl bg-white border-2 border-line hover:border-resistance p-5 sm:p-6 transition-all';
-          const excerpt = essay.paragraphs[0] || '';
+          const excerpt = (essay.paragraphs && essay.paragraphs[0]) || '';
           card.innerHTML = `
             <div class="flex flex-wrap items-center gap-2 text-xs mb-2.5">
               <span class="font-display font-extrabold uppercase px-2.5 py-0.5 rounded bg-resistance text-white">
@@ -1364,7 +1350,7 @@
           : 'px-3 py-1.5 text-xs font-display font-extrabold uppercase tracking-wider bg-accentYellow text-resistance hover:bg-alertRed hover:text-white transition-colors';
 
         dom.readerParagraphs.innerHTML = '';
-        essay.paragraphs.forEach((para, idx) => {
+        (essay.paragraphs || []).forEach((para, idx) => {
           const p = document.createElement('p');
           if (idx === 0) p.className = 'lead-dropcap';
           p.textContent = para;
@@ -1392,7 +1378,7 @@
             <div>
               <span class="text-[11px] font-display font-extrabold uppercase text-alertRed block mb-1">${escapeHtml(rel.rubric)}</span>
               <h3 class="font-display font-extrabold text-base text-resistance mb-2">${escapeHtml(rel.title)}</h3>
-              <p class="text-xs text-muted line-clamp-3 leading-relaxed mb-4">${escapeHtml(rel.paragraphs[0] || '')}</p>
+              <p class="text-xs text-muted line-clamp-3 leading-relaxed mb-4">${escapeHtml((rel.paragraphs && rel.paragraphs[0]) || '')}</p>
             </div>
             <button type="button" data-open-id="${escapeHtml(rel.id)}" class="text-left text-xs font-display font-extrabold uppercase text-resistance hover:text-alertRed">
               Baca Esai &rarr;
@@ -1494,7 +1480,7 @@
         });
       }
 
-      window.addEventListener('DOMContentLoaded', () => {
+      function initApp() {
         if (dom.currentYear) dom.currentYear.textContent = String(new Date().getFullYear());
         bindEvents();
         renderMainNav();
@@ -1502,7 +1488,13 @@
         renderRadarSidebar();
         renderQuote();
         renderHome();
-      });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initApp);
+      } else {
+        initApp();
+      }
     })();
   </script>
 </body>
