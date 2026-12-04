@@ -403,4 +403,252 @@
         <div id="reader-body" class="essay-prose"></div>
 
         <!-- Daftar Referensi Esai -->
-        <div id="reader-references-box" class="hidden mt-8 pt
+        <div id="reader-references-box" class="hidden mt-8 pt-6 border-t border-line bg-paperAlt rounded-2xl p-5 sm:p-6">
+          <h3 class="font-display text-xs font-extrabold uppercase tracking-wider text-resistance mb-3">
+            Referensi &amp; Sumber Kajian
+          </h3>
+          <ul id="reader-references-list" class="space-y-2 text-xs text-muted leading-relaxed break-words"></ul>
+        </div>
+
+        <!-- Mode Ringkasan 10 Slide -->
+        <div id="reader-slides-view" class="hidden space-y-5">
+          <div class="flex items-center justify-between bg-resistance text-white px-4 py-3 rounded-xl">
+            <span class="text-xs font-display font-extrabold uppercase tracking-wider text-accentYellow">
+              Ringkasan Kurasi 10 Slide
+            </span>
+            <span id="slide-counter-label" class="text-xs font-mono font-bold">Slide 1 / 10</span>
+          </div>
+
+          <div id="slide-card" class="rounded-2xl bg-white border-2 border-resistance p-6 sm:p-8 shadow-sm min-h-[260px] flex flex-col justify-between"></div>
+
+          <div class="flex items-center justify-between gap-3">
+            <button
+              id="prev-slide-btn"
+              type="button"
+              class="px-4 py-2 rounded-lg border-2 border-resistance bg-white text-resistance font-display font-bold text-xs uppercase hover:bg-paperAlt transition-colors"
+            >
+              &larr; Sebelumnya
+            </button>
+
+            <div id="slide-dots" class="flex items-center gap-1.5 flex-wrap justify-center"></div>
+
+            <button
+              id="next-slide-btn"
+              type="button"
+              class="px-4 py-2 rounded-lg bg-alertRed text-white font-display font-bold text-xs uppercase hover:bg-alertRedDark transition-colors"
+            >
+              Berikutnya &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Kotak Tautan ke Instagram @literasipangan di akhir esai -->
+        <div class="mt-10 pt-6 border-t border-line flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-resistanceSoft border-2 border-resistance/20 p-5 rounded-2xl">
+          <div>
+            <p class="text-xs font-display font-extrabold uppercase tracking-wider text-alertRed">Lanjutkan Diskusi di Instagram</p>
+            <p class="text-xs sm:text-sm text-muted mt-0.5">Lihat unggahan dan diskusi terkait di akun resmi <strong>@literasipangan</strong>.</p>
+          </div>
+          <a
+            href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+            class="shrink-0 px-4 py-2 rounded-lg bg-resistance text-white font-display font-bold text-xs uppercase hover:bg-alertRed transition-colors"
+          >
+            Kunjungi @literasipangan &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- Rekomendasi Terkait -->
+      <section aria-label="Esai Terkait" class="mt-14 pt-10 border-t-2 border-resistance">
+        <h2 class="font-display text-xl sm:text-2xl font-extrabold text-resistance uppercase mb-6">
+          Esai &amp; Wacana Terkait
+        </h2>
+        <div id="related-items-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </section>
+    </article>
+
+    <!-- TAMPILAN TENTANG & KOLABORASI -->
+    <section id="about-view" class="hidden">
+      <div class="mb-6">
+        <button
+          id="about-back-btn"
+          type="button"
+          class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-resistance hover:text-alertRed transition-colors py-1.5 px-3.5 rounded-lg bg-paperAlt border border-resistance"
+        >
+          <span>&larr;</span>
+          <span>Kembali ke Beranda</span>
+        </button>
+      </div>
+
+      <div class="reader-measure mx-auto bg-white border-2 border-resistance rounded-2xl p-6 sm:p-10 shadow-sm">
+        <span class="sharp-badge inline-block bg-accentYellow text-resistance font-display font-extrabold text-xs uppercase tracking-wider px-3 py-1 mb-3">
+          Brand Positioning &amp; Manifesto
+        </span>
+        <h1 class="font-display text-2xl sm:text-4xl font-black text-resistance mb-3">
+          Teripang (Literasi Pangan)
+        </h1>
+        <p class="font-display font-bold text-base sm:text-lg text-alertRed mb-6 pb-6 border-b-2 border-resistance">
+          "Wacana, Daulat, Pangan — Dari Pangan, Lahir Kesadaran"
+        </p>
+
+        <div class="essay-prose">
+          <p class="lead-dropcap">
+            Teripang (Literasi Pangan) adalah media yang memfokuskan perhatian pada isu pangan, pertanian, agribisnis, geopolitik perdagangan, hingga <em>food processing</em>—dari lahan sampai meja makan—untuk mahasiswa, akademisi, dan insan intelektual.
+          </p>
+          <p>
+            Kami membawa karakter intelektual, kritis, dan tajam tanpa terjebak bahasa kaku, mendorong pembaca bertransformasi dari konsumen pangan yang pasif menjadi konsumen dan warga yang kritis.
+          </p>
+          <blockquote>
+            "Pangan, tumbuhlah melawan. Kenyang ide, sehat pikiran."
+          </blockquote>
+        </div>
+
+        <div class="mt-8 pt-6 border-t-2 border-resistance bg-resistanceSoft rounded-2xl p-5 sm:p-6">
+          <h2 class="font-display font-extrabold text-lg text-resistance mb-1">
+            Kirim Naskah Opini atau Ajukan Kolaborasi
+          </h2>
+          <p class="text-xs sm:text-sm text-muted mb-4">
+            Alur kurasi Teripang: <strong>Tulisan masuk &rarr; Penyuntingan/Kurasi &rarr; 10 Slide &amp; Desain &rarr; Publikasi</strong>.
+          </p>
+
+          <form id="pitch-form" class="space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="pitch-name" class="block text-xs font-bold text-resistance mb-1">Nama &amp; Afiliasi</label>
+                <input id="pitch-name" type="text" required placeholder="Nama lengkap / Kampus / Instansi" class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance" />
+              </div>
+              <div>
+                <label for="pitch-channel" class="block text-xs font-bold text-resistance mb-1">Kanal / Fokus Isu</label>
+                <select id="pitch-channel" class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance">
+                  <option value="Opini — Kritik Program Pemerintah">Opini — Kritik Program Pemerintah</option>
+                  <option value="Opini — Historis">Opini — Historis</option>
+                  <option value="Opini — Pangan & Tantangan Masa Depan">Opini — Pangan &amp; Tantangan Masa Depan</option>
+                  <option value="Podcast / Diskusi">Podcast / Diskusi Akademis</option>
+                  <option value="Kolaborasi Event / Kampus">Kolaborasi Event / Kampus / Ormawa</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="pitch-idea" class="block text-xs font-bold text-resistance mb-1">Judul / Ringkasan Gagasan</label>
+              <textarea id="pitch-idea" rows="3" required placeholder="Tuliskan sudut pandang utama, data/isu yang disorot, atau rencana kolaborasi..." class="w-full rounded-lg bg-white border border-line px-3 py-2 text-sm focus:outline-none focus:border-resistance"></textarea>
+            </div>
+            <button type="submit" class="px-5 py-2.5 rounded-lg bg-alertRed text-white font-display font-extrabold text-xs uppercase tracking-wider hover:bg-alertRedDark transition-colors">
+              Siapkan Draf Kiriman Redaksi
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-resistance text-white border-t-4 border-accentYellow mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/15">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="font-display font-black text-2xl uppercase text-white">Teripang</span>
+            <span class="text-xs font-bold px-2 py-0.5 rounded bg-alertRed text-white uppercase">Literasi Pangan</span>
+          </div>
+          <p class="text-xs font-bold text-accentYellow mb-3">
+            "Dari Pangan, Lahir Kesadaran &bull; Wacana, Daulat, Pangan"
+          </p>
+          <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
+            Media analisis isu pangan, pertanian, agribisnis, geopolitik perdagangan, dan <em>food processing</em> dari lahan sampai meja makan.
+          </p>
+        </div>
+
+        <div class="md:col-span-4">
+          <h3 class="text-xs font-display font-extrabold uppercase tracking-widest text-accentYellow mb-3">Kanal &amp; Tautan</h3>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            <li><button type="button" data-footer-nav="Opini" class="text-white/85 hover:text-accentYellow font-medium">Opini (Historis, Kritik Kebijakan, Masa Depan)</button></li>
+            <li><button type="button" data-footer-nav="Podcast" class="text-white/85 hover:text-accentYellow font-medium">Podcast (Geopolitik, Agribisnis, Food Processing)</button></li>
+            <li><button type="button" data-footer-nav="Konferensi & Event" class="text-white/85 hover:text-accentYellow font-medium">Konferensi, Seminar &amp; Diskusi Terbuka</button></li>
+            <li>
+              <a
+                href="https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw=="
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-accentYellow hover:underline font-bold"
+              >
+                Instagram @literasipangan &rarr;
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3">
+          <h3 class="text-xs font-display font-extrabold uppercase tracking-widest text-accentYellow mb-3">Redaksi &amp; Kolaborasi</h3>
+          <p class="text-xs text-white/80 leading-relaxed mb-3">
+            Kirim opini, ajakan diskusi kampus, atau kolaborasi riset pangan bersama Teripang.
+          </p>
+          <button
+            id="footer-collab-btn"
+            type="button"
+            class="text-xs font-display font-extrabold uppercase tracking-wider bg-accentYellow text-resistance px-3 py-1.5 rounded-lg hover:bg-alertRed hover:text-white transition-colors"
+          >
+            Kirim Opini &rarr;
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/65">
+        <p>&copy; <span id="current-year">2026</span> Teripang (Literasi Pangan). Kenyang Ide, Sehat Pikiran.</p>
+        <p>Dari lahan sampai meja makan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const INSTAGRAM_URL =
+        'https://www.instagram.com/literasipangan?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==';
+
+      const MAIN_NAV_ITEMS = ['Semua', 'Opini', 'Podcast', 'Konferensi & Event', 'Tentang'];
+      const OPINI_SUBCHANNELS = [
+        'Semua Opini',
+        'Historis',
+        'Kritik Program Pemerintah',
+        'Pangan & Tantangan Masa Depan'
+      ];
+
+      const RADAR_TOPICS = [
+        { label: 'Program Makan Bergizi Gratis (MBG)', query: 'MBG' },
+        { label: 'Keamanan Pangan & Udang Cs-137', query: 'radioaktif' },
+        { label: 'Gastro-Kolonialisme & Algoritma', query: 'algoritma' },
+        { label: 'Kosmologi Jawa & Filosofi Makan', query: 'kosmologi' },
+        { label: 'Geopolitik Air & Rantai Pasok Global', query: 'air' }
+      ];
+
+      const QUOTES = [
+        {
+          text: 'Kalau negara gagal menjamin makan bergizi yang aman, maka jargon “bergizi” itu tidak lebih dari sekadar nama program, kosong makna, dan berbahaya bagi masa depan bangsa.',
+          author: 'Makan Gratis, Racun Gratis — Teripang'
+        },
+        {
+          text: 'Di meja makan global, orang miskin kalah bukan karena makanan habis, tapi karena akses mereka dirampas oleh sistem.',
+          author: 'Amartya Sen: Kenapa Orang Miskin Kalah di Meja Makan'
+        },
+        {
+          text: 'Algoritma adalah penjajah yang bekerja dalam sunyi: tanpa kekerasan, tanpa deklarasi, dan tanpa kita sadari.',
+          author: 'Buzzer Angkringan — Teripang'
+        },
+        {
+          text: 'Jika minyak adalah sumber kekuatan abad ke-20, maka air mungkin akan menjadi sumber kerentanan abad ke-21.',
+          author: 'Krisis Sumber Air Timur Tengah — Teripang'
+        },
+        {
+          text: 'Mangan iku sembahyang: setiap butir nasi membawa jejak relasi yang panjang antara manusia, alam, dan Yang Ilahi.',
+          author: 'Kosmologi Jawa — Teripang'
+        }
+      ];
+
+      const ITEMS = [
+        {
+          id: 'makan-gratis-racun-gratis',
+          type: 'Opini',
+          subchannel: 'Kritik Program Pemerintah',
+          isHero:
